@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Language Lab: B2 First exam preparation, interactive writing workshops and English grammar guides.">
-<title>Language Lab | B2 First &amp; English Grammar</title>
+<meta name="description" content="Language Lab: English exam preparation, interactive lessons and grammar guides organised by CEFR level.">
+<title>Language Lab | English resources by level</title>
 <style>
 :root{--paper:#f5f1e8;--card:#fffdf7;--ink:#202a30;--accent:#a33f27;--blue:#174b60;--deep:#172d38;--line:#c9c5ba;--muted:#59636a;--side-width:264px;font-size:20px}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-width:0;overflow-wrap:anywhere}
@@ -44,26 +44,93 @@ main{padding:clamp(18px,3vw,36px)}
 .resources{grid-template-columns:1fr;gap:0}.resource{gap:.18rem;padding:.6rem .15rem .65rem}.resource h3{font-size:1.04rem;line-height:1.25}.resource p{font-size:.8rem;line-height:1.4}.resource .arrow{font-size:.95rem}.foot{font-size:.7rem;padding:.5rem 0 0}
 @media(min-width:1101px){main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(20px,3vw,38px)}.hero,.foot{grid-column:1/-1}.catalogue{margin-bottom:.6rem}}
 @media(max-width:650px){main{padding:16px 14px}.hero{margin-bottom:.75rem;padding-bottom:.55rem}.hero h1{font-size:1.8rem}.hero p:last-child{font-size:.84rem}.catalogue{margin-bottom:.65rem}.section-title h2{font-size:1rem}.resource{padding:.45rem .1rem;gap:.12rem}.resource h3{font-size:.94rem}.resource p{font-size:.76rem;line-height:1.35}.foot{font-size:.65rem}}
+
+/* CEFR catalogue. Responsive to both the available width and chosen text size. */
+main{display:block}
+#level-catalogue{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:.9rem clamp(20px,3vw,38px);align-items:start}
+#level-catalogue .catalogue{min-width:0;margin:0 0 .4rem;scroll-margin-top:12px}
+#level-catalogue .section-title{align-items:flex-start;flex-wrap:wrap;gap:.15rem .5rem}
+#level-catalogue .section-title h2{font-size:1.28rem}
+.level-name{font:500 .75rem/1.35 system-ui,sans-serif;color:var(--muted);margin-left:.45rem}
+#level-catalogue .resources{grid-template-columns:1fr}
+#level-catalogue .resource-label{font-size:.59rem;letter-spacing:.055em}
+#level-catalogue .resource{padding:.55rem .15rem .65rem}
+.side-level-link{display:block;color:#b7c8ce;text-decoration:none;padding:7px 12px 4px;font:700 11px/1.45 system-ui,sans-serif;letter-spacing:.07em;text-transform:uppercase}
+.side-level-link:hover,.side-level-link:focus-visible{color:white;background:#284754}
+.foot{margin-top:.7rem}
+@media(max-width:650px){#level-catalogue{grid-template-columns:1fr;gap:.6rem}#level-catalogue .section-title h2{font-size:1.12rem}.level-name{font-size:.7rem}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to resources</a>
-<header class="topbar"><div class="top-inner"><strong class="brand">LANGUAGE LAB / B2</strong><div class="controls"><button type="button" id="menu" aria-controls="contents" aria-expanded="false">Contents</button><button type="button" id="sm" aria-label="Decrease text size">A−</button><button type="button" id="lg" aria-label="Increase text size">A+</button></div></div></header>
+<header class="topbar"><div class="top-inner"><strong class="brand">LANGUAGE LAB</strong><div class="controls"><button type="button" id="menu" aria-controls="contents" aria-expanded="false">Contents</button><button type="button" id="sm" aria-label="Decrease text size">A−</button><button type="button" id="lg" aria-label="Increase text size">A+</button></div></div></header>
 <div class="top-rule"></div>
 <div id="shade" hidden aria-hidden="true"></div>
-<aside id="contents" aria-label="Site navigation" hidden><div class="side-head"><div><strong>LANGUAGE LAB / B2</strong><div>Resources</div></div><button class="side-close" id="close" type="button" aria-label="Close contents">×</button></div><nav class="side-scroll" aria-label="Guides"><div class="side-label">Home</div><a class="side-link" href="index.html" aria-current="page">All resources</a><div class="side-label">Exam preparation &amp; writing</div><a class="side-link" href="key-word-transformations.html">Key Word Transformations</a><a class="side-link" href="essay.html">Essay Writing</a><a class="side-link" href="B2_First_for_Schools_Writing_Reference.html">B2 First for Schools – Writing Reference</a><a class="side-link" href="B2_First_Writing_Reference.html">B2 First – Writing Reference</a><a class="side-link" href="C1_Advanced_Writing_Reference.html">C1 Advanced – Writing Reference</a><a class="side-link" href="B2Reported_Speech_and_Report.html">Reported Speech &amp; Report Writing</a><div class="side-label">Grammar guides</div><a class="side-link" href="tense-building-blocks.html">Tense Building Blocks</a><a class="side-link" href="english-articles.html">English Articles</a><a class="side-link" href="active-passive-voice.html">Active and Passive Voice</a><a class="side-link" href="Expressions_Movement_1.html">Expressions of Movement 1 – Where is it?</a><a class="side-link" href="Expressions_Movement_2.html">Expressions of Movement 2 – Where is it going?</a><a class="side-link" href="Expressions_Movement_3.html">Expressions of Movement 3 – How do I get there?</a></nav><div class="side-foot">12 learning resources</div></aside>
+<aside id="contents" aria-label="Site navigation" hidden><div class="side-head"><div><strong>LANGUAGE LAB</strong><div>Resources</div></div><button class="side-close" id="close" type="button" aria-label="Close contents">×</button></div><nav class="side-scroll" aria-label="Guides" id="level-nav"><div class="side-label">Home</div><a class="side-link" href="index.html" aria-current="page">All resources</a></nav><div class="side-foot" id="resource-count">12 learning resources</div></aside>
 <main id="main">
-<section class="hero" aria-labelledby="home-title"><p class="eyebrow">English learning resources</p><h1 id="home-title">Language Lab</h1><p>Choose a grammar guide, interactive lesson or B2 First exam practice resource.</p></section>
-<section class="catalogue" aria-labelledby="exam"><div class="section-title"><h2 id="exam">Exam preparation &amp; writing</h2><span>6 resources</span></div><div class="resources"><a class="resource" href="key-word-transformations.html"><h3>Key Word Transformations<span aria-hidden="true" class="arrow">→</span></h3><p>B2 First Part 4: a solving method, worked examples and patterns.</p></a><a class="resource" href="essay.html"><h3>Essay Writing<span aria-hidden="true" class="arrow">→</span></h3><p>B2 First Writing Part 1: task analysis, structure, grammar and editing.</p></a><a class="resource" href="B2_First_for_Schools_Writing_Reference.html"><h3>B2 First for Schools – Writing Reference<span aria-hidden="true" class="arrow">→</span></h3><p>All writing genres, annotated model answers, language banks and exam checklists.</p></a><a class="resource" href="B2_First_Writing_Reference.html"><h3>B2 First – Writing Reference<span aria-hidden="true" class="arrow">→</span></h3><p>Standard B2 First exam: essays, articles, reviews, emails, letters and reports, with annotated model answers and language banks.</p></a><a class="resource" href="C1_Advanced_Writing_Reference.html"><h3>C1 Advanced – Writing Reference<span aria-hidden="true" class="arrow">→</span></h3><p>C1-specific essay, proposal, report, review and correspondence guidance, annotated models, precision language banks and a contextual writing toolkit.</p></a><a class="resource" href="B2Reported_Speech_and_Report.html"><h3>Reported Speech &amp; Report Writing<span aria-hidden="true" class="arrow">→</span></h3><p>Reported speech, Part 4 transformations and B2 First report writing.</p></a></div></section>
-<section class="catalogue" aria-labelledby="grammar"><div class="section-title"><h2 id="grammar">Grammar guides</h2><span>6 resources</span></div><div class="resources"><a class="resource" href="tense-building-blocks.html"><h3>Tense Building Blocks<span aria-hidden="true" class="arrow">→</span></h3><p>Time, aspect, auxiliaries, negatives and questions.</p></a><a class="resource" href="english-articles.html"><h3>English Articles<span aria-hidden="true" class="arrow">→</span></h3><p>When to use a, an, the or no article.</p></a><a class="resource" href="active-passive-voice.html"><h3>Active and Passive Voice<span aria-hidden="true" class="arrow">→</span></h3><p>How to form and use the active and passive voice.</p></a><a class="resource" href="Expressions_Movement_1.html"><h3>Expressions of Movement 1 – Where is it?<span aria-hidden="true" class="arrow">→</span></h3><p>A2–B1 adults: prepositions of place, interactive speaking tasks and a navigation challenge.</p></a><a class="resource" href="Expressions_Movement_2.html"><h3>Expressions of Movement 2 – Where is it going?<span aria-hidden="true" class="arrow">→</span></h3><p>A2–B1 adults: prepositions of movement, animated examples, Mr Bean cooperative retelling and a station navigation challenge.</p></a><a class="resource" href="Expressions_Movement_3.html"><h3>Expressions of Movement 3 – How do I get there?<span aria-hidden="true" class="arrow">→</span></h3><p>A2–B1 adults: route vocabulary, listening practice, independent sentence formation and cooperative navigation.</p></a></div></section>
-<footer class="foot">Return to Home from any guide to browse all resources.</footer>
+<section class="hero" aria-labelledby="home-title"><p class="eyebrow">English learning resources</p><h1 id="home-title">Language Lab</h1><p>Find interactive lessons, grammar guides and exam preparation resources at your English level.</p></section>
+<!-- Resource catalogue: add one card per resource below, using data-levels="A2", "B1", "B2", "C1", "C2" or a space-separated combination. Empty levels are omitted automatically from the catalogue and navigation. -->
+<div id="level-catalogue">
+<section class="catalogue" id="resource-inventory" aria-labelledby="inventory-title"><div class="section-title"><h2 id="inventory-title">All resources</h2></div><div class="resources">
+<a class="resource" href="key-word-transformations.html" data-levels="B2"><span class="resource-label">Exam preparation &amp; writing</span><h3>Key Word Transformations<span aria-hidden="true" class="arrow">→</span></h3><p>B2 First Part 4: a solving method, worked examples and patterns.</p></a>
+<a class="resource" href="essay.html" data-levels="B2"><span class="resource-label">Exam preparation &amp; writing</span><h3>Essay Writing<span aria-hidden="true" class="arrow">→</span></h3><p>B2 First Writing Part 1: task analysis, structure, grammar and editing.</p></a>
+<a class="resource" href="B2_First_for_Schools_Writing_Reference.html" data-levels="B2"><span class="resource-label">Exam preparation &amp; writing</span><h3>B2 First for Schools – Writing Reference<span aria-hidden="true" class="arrow">→</span></h3><p>All writing genres, annotated model answers, language banks and exam checklists.</p></a>
+<a class="resource" href="B2_First_Writing_Reference.html" data-levels="B2"><span class="resource-label">Exam preparation &amp; writing</span><h3>B2 First – Writing Reference<span aria-hidden="true" class="arrow">→</span></h3><p>Standard B2 First exam: essays, articles, reviews, emails, letters and reports, with annotated model answers and language banks.</p></a>
+<a class="resource" href="C1_Advanced_Writing_Reference.html" data-levels="C1"><span class="resource-label">Exam preparation &amp; writing</span><h3>C1 Advanced – Writing Reference<span aria-hidden="true" class="arrow">→</span></h3><p>C1-specific essay, proposal, report, review and correspondence guidance, annotated models, precision language banks and a contextual writing toolkit.</p></a>
+<a class="resource" href="B2Reported_Speech_and_Report.html" data-levels="B2"><span class="resource-label">Exam preparation &amp; writing</span><h3>Reported Speech &amp; Report Writing<span aria-hidden="true" class="arrow">→</span></h3><p>Reported speech, Part 4 transformations and B2 First report writing.</p></a>
+<a class="resource" href="tense-building-blocks.html" data-levels="B2"><span class="resource-label">Grammar reference</span><h3>Tense Building Blocks<span aria-hidden="true" class="arrow">→</span></h3><p>Time, aspect, auxiliaries, negatives and questions.</p></a>
+<a class="resource" href="english-articles.html" data-levels="B2"><span class="resource-label">Grammar reference</span><h3>English Articles<span aria-hidden="true" class="arrow">→</span></h3><p>When to use a, an, the or no article.</p></a>
+<a class="resource" href="active-passive-voice.html" data-levels="B2"><span class="resource-label">Grammar reference</span><h3>Active and Passive Voice<span aria-hidden="true" class="arrow">→</span></h3><p>How to form and use the active and passive voice.</p></a>
+<a class="resource" href="Expressions_Movement_1.html" data-levels="A2 B1"><span class="resource-label">Interactive lesson · A2–B1</span><h3>Expressions of Movement 1 – Where is it?<span aria-hidden="true" class="arrow">→</span></h3><p>A2–B1 adults: prepositions of place, interactive speaking tasks and a navigation challenge.</p></a>
+<a class="resource" href="Expressions_Movement_2.html" data-levels="A2 B1"><span class="resource-label">Interactive lesson · A2–B1</span><h3>Expressions of Movement 2 – Where is it going?<span aria-hidden="true" class="arrow">→</span></h3><p>A2–B1 adults: prepositions of movement, animated examples, Mr Bean cooperative retelling and a station navigation challenge.</p></a>
+<a class="resource" href="Expressions_Movement_3.html" data-levels="A2 B1"><span class="resource-label">Interactive lesson · A2–B1</span><h3>Expressions of Movement 3 – How do I get there?<span aria-hidden="true" class="arrow">→</span></h3><p>A2–B1 adults: route vocabulary, listening practice, independent sentence formation and cooperative navigation.</p></a>
+</div></section>
+</div>
+<footer class="foot">Resources covering more than one level appear in each relevant section. Return to Home from any guide to browse all resources.</footer>
 </main>
 <script>
 (function(){
+const cefr=[['A2','Elementary'],['B1','Intermediate'],['B2','Upper-intermediate'],['C1','Advanced'],['C2','Proficiency']];
+const catalogue=document.getElementById('level-catalogue'),inventory=document.getElementById('resource-inventory'),nav=document.getElementById('level-nav');
+const resources=[...inventory.querySelectorAll('.resource[data-levels]')];
+const groups=cefr.map(([level,name])=>({level,name,cards:resources.filter(card=>(card.dataset.levels||'').trim().split(/\s+/).includes(level))})).filter(group=>group.cards.length);
+const groupedCards=new Set(groups.flatMap(group=>group.cards));
+if(groups.length){
+ const fragment=document.createDocumentFragment(),navFragment=document.createDocumentFragment();
+ for(const {level,name,cards} of groups){
+  const section=document.createElement('section');section.className='catalogue';section.id='level-'+level.toLowerCase();section.setAttribute('aria-labelledby','heading-'+level);
+  const title=document.createElement('div');title.className='section-title';
+  const heading=document.createElement('h2');heading.id='heading-'+level;heading.textContent=level;
+  const levelName=document.createElement('small');levelName.className='level-name';levelName.textContent=name;heading.append(levelName);
+  const count=document.createElement('span');count.textContent=cards.length+' '+(cards.length===1?'resource':'resources');title.append(heading,count);
+  const list=document.createElement('div');list.className='resources';
+  const groupNav=document.createElement('a');groupNav.className='side-level-link';groupNav.href='#'+section.id;groupNav.textContent=level+' · '+name;navFragment.append(groupNav);
+  for(const card of cards){
+   list.append(card.cloneNode(true));
+   const link=document.createElement('a');link.className='side-link';link.href=card.getAttribute('href');
+   const h=card.querySelector('h3').cloneNode(true);h.querySelectorAll('.arrow').forEach(el=>el.remove());link.textContent=h.textContent.trim();navFragment.append(link);
+  }
+  section.append(title,list);fragment.append(section);
+ }
+ // Keep unclassified resources visible if a future card is missing a valid level.
+ const unclassified=[...inventory.querySelectorAll('.resource')].filter(card=>!groupedCards.has(card));
+ if(unclassified.length){
+  const section=inventory.cloneNode(false);section.id='unclassified';section.setAttribute('aria-labelledby','unclassified-title');
+  const title=document.createElement('div');title.className='section-title';const heading=document.createElement('h2');heading.id='unclassified-title';heading.textContent='Other resources';title.append(heading);
+  const list=document.createElement('div');list.className='resources';
+  const groupNav=document.createElement('a');groupNav.className='side-level-link';groupNav.href='#unclassified';groupNav.textContent='Other resources';navFragment.append(groupNav);
+  for(const card of unclassified){list.append(card.cloneNode(true));const link=document.createElement('a');link.className='side-link';link.href=card.getAttribute('href');const h=card.querySelector('h3').cloneNode(true);h.querySelectorAll('.arrow').forEach(el=>el.remove());link.textContent=h.textContent.trim();navFragment.append(link)}
+  section.append(title,list);fragment.append(section);
+ }
+ catalogue.replaceChildren(fragment);nav.append(navFragment);
+ const total=resources.length+unclassified.filter(card=>!resources.includes(card)).length;
+ document.getElementById('resource-count').textContent=total+' learning '+(total===1?'resource':'resources');
+}
 const root=document.documentElement,menu=document.getElementById('contents'),shade=document.getElementById('shade'),toggle=document.getElementById('menu'),close=document.getElementById('close'),wide=matchMedia('(min-width:901px)');let open=false,font=20;
 try{let n=Number(localStorage.getItem('language-lab-text-size'));if(n>=16&&n<=34)font=n}catch(e){}
 function size(n){font=Math.max(16,Math.min(34,n));root.style.fontSize=font+'px';try{localStorage.setItem('language-lab-text-size',String(font))}catch(e){}}
 function setOpen(value,returnFocus=false){open=value;root.classList.toggle('menu-open',value);menu.hidden=!value;shade.hidden=!value||wide.matches;toggle.setAttribute('aria-expanded',String(value));toggle.textContent=value?'Hide contents':'Contents';if(value&&!wide.matches){menu.setAttribute('role','dialog');menu.setAttribute('aria-modal','true');close.focus({preventScroll:true})}else{menu.removeAttribute('role');menu.removeAttribute('aria-modal')}if(!value&&returnFocus)toggle.focus({preventScroll:true})}
+nav.addEventListener('click',e=>{const link=e.target.closest('a[href^="#"]');if(link&&!wide.matches){setOpen(false);const target=document.getElementById(link.getAttribute('href').slice(1));if(target){e.preventDefault();target.scrollIntoView({block:'start'});history.replaceState(null,'',link.getAttribute('href'));const h=target.querySelector('h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true})}}}});
 toggle.onclick=()=>setOpen(!open);close.onclick=()=>setOpen(false,true);shade.onclick=()=>setOpen(false,true);document.getElementById('sm').onclick=()=>size(font-2);document.getElementById('lg').onclick=()=>size(font+2);
 document.addEventListener('keydown',e=>{if(!open)return;if(e.key==='Escape'){e.preventDefault();setOpen(false,true)}else if(e.key==='Tab'&&!wide.matches){const controls=[...menu.querySelectorAll('button,a[href]')];const first=controls[0],last=controls[controls.length-1];if(e.shiftKey&&(document.activeElement===first||!menu.contains(document.activeElement))){e.preventDefault();last.focus()}else if(!e.shiftKey&&(document.activeElement===last||!menu.contains(document.activeElement))){e.preventDefault();first.focus()}}});
 if(wide.addEventListener)wide.addEventListener('change',()=>setOpen(wide.matches));else wide.addListener(()=>setOpen(wide.matches));
