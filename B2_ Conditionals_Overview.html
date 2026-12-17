@@ -1,0 +1,1699 @@
+<!doctype html>
+<html lang="en-GB" data-theme="paper-light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Conditionals: From Understanding to Independent Control | B2 Language Lab</title>
+
+<!-- Baseline Editorial Styles -->
+<script type="text/plain" id="css-editorial">
+:root{--size:24px;--paper:#f7f5ee;--ink:#232d2b;--muted:#56645d;--line:#c9cfc4;--accent:#235b54;--dark:#173d38;--pale:#e3eee7;--white:#fffdf7}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:var(--size)/1.48 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--paper);color:var(--ink);overflow-wrap:anywhere}button,select{font:inherit;cursor:pointer}button,select,a{touch-action:manipulation}button{color:var(--ink);background:var(--white);border:1px solid var(--control-border,#9ca69c);border-radius:3px;padding:7px 12px;min-height:40px}button:hover{border-color:var(--accent);background:var(--pale)}button:disabled{color:var(--disabled-ink,#59635c);background:var(--disabled-bg,#e6e7df);cursor:default}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--focus-editorial,#b76a32);outline-offset:3px}a{color:var(--accent);text-underline-offset:.19em}header{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}.topbar{max-width:1440px;margin:auto;display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:10px clamp(12px,3.5vw,48px);font-size:14px}.brand{font-weight:800;letter-spacing:.11em;margin-right:auto;white-space:nowrap;color:var(--dark-text,var(--dark))}.tools{display:flex;gap:6px;flex-wrap:wrap;align-items:center;min-width:0}.tools button,.tools select{font:600 14px/1.3 system-ui,sans-serif;min-height:36px;padding:5px 9px}.tools select{max-width:min(290px,100%);min-width:0;background:var(--white);color:var(--ink);border:1px solid var(--control-border,#9ca69c);border-radius:3px}.progress{height:4px;background:var(--progress-track,#e2e4db)}.progress>div{height:100%;background:var(--accent);transition:width .2s}main{max-width:1440px;margin:auto;padding:clamp(20px,4vw,56px) clamp(16px,5vw,76px) 30px;min-height:calc(100vh - 160px)}.eyebrow{font:750 .59em/1.45 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}.screenhead{margin-bottom:clamp(18px,3vw,38px)}h1{font:600 2.05em/1.12 Georgia,"Times New Roman",serif;letter-spacing:-.035em;margin:0 0 .35em;max-width:32ch}h2{font-size:1.15em;line-height:1.3;margin:0 0 .55em}p{margin:0 0 .65em}.subtitle{font-size:.86em;color:var(--muted);max-width:85ch}.layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}.layout>*{min-width:0}.feature{background:var(--dark);color:var(--on-dark,#fffdf7);padding:clamp(18px,3vw,38px);border-left:6px solid var(--accent)}.feature .eyebrow{color:var(--feature-kicker,#d0e6d9)}.feature a{color:var(--on-dark,#fffdf7)}.feature p:last-child{margin-bottom:0}.section{border-top:2px solid var(--accent);padding-top:16px}.lead{font-family:Georgia,serif;font-size:1.32em;line-height:1.4}.small{font-size:.72em;color:var(--muted)}.feature .small{color:var(--feature-muted,#dce8df)}.stages{border-top:2px solid var(--accent)}.stage{display:grid;grid-template-columns:2.3em 1fr;gap:12px;padding:.75em 0;border-bottom:1px solid var(--line);align-items:start}.stage .num{font:600 1.25em/1.2 Georgia,serif;color:var(--accent)}.stage strong{display:block;margin-bottom:.15em}.stage p{font-size:.86em;margin:0;color:var(--muted)}.takeaway{margin-top:24px;padding:14px 18px;background:var(--pale);border-left:3px solid var(--accent);font-size:.88em}.navigation{max-width:1440px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px clamp(16px,5vw,76px);border-top:1px solid var(--line);font-size:14px}.navigation button{font:600 14px/1.3 system-ui,sans-serif;min-height:42px}.primary{background:var(--dark);color:var(--on-dark,#fffdf7);border-color:var(--dark-text,var(--dark))}.primary:hover{background:var(--accent);color:var(--on-accent,white)}.navcenter{color:var(--muted);text-align:center;font-variant-numeric:tabular-nums}.keyboard{font-size:11px;display:block}.hidden{display:none!important}.topic-links{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.topic-links button{font-size:.76em}@media(min-width:1000px) and (min-height:700px){main{min-height:calc(100vh - 140px)}}@media(max-width:700px){.topbar{padding:8px 12px;gap:7px}.brand{width:100%;font-size:11px}.tools{width:100%}.tools select{flex:1;max-width:100%}.layout{grid-template-columns:1fr;gap:8px}.stage{grid-template-columns:1.6em 1fr}.keyboard{display:none}h1{font-size:1.7em}.subtitle{font-size:.82em}main{min-height:0}.feature{border-left-width:4px}}@media(max-width:365px){.tools button{padding:5px 7px;font-size:12px}.tools select{font-size:12px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</script>
+<style id="profile-css"></style>
+
+<!-- Shell & Structure Styles -->
+<style id="bridge-css">
+:root,
+html[data-theme="paper-light"] {
+  --side-width: 264px;
+  --side-bg: #e9ece5;
+  --side-line: #cdd4ce;
+  --side-active: #d0dfd4;
+  --side-accent: #23594f;
+  --side-text: #202b30;
+  --side-muted: #52635d;
+  --side-hover: #dce5dc;
+  --side-control-border: #aeb9af;
+  --surface: #fffdf7;
+  --soft: #e3eee7;
+  --muted-text: #56645d;
+  --corner: 3px;
+  --ui: 'Open Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --bad: #9b382b;
+  --bad-bg: #fbeee8;
+  --ok: #23594f;
+  --amber: #8a551d;
+}
+
+[hidden]{display:none!important}
+*{box-sizing:border-box}
+html{overflow-x:hidden}
+body{overflow-wrap:break-word;display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
+button,select,input,textarea{max-width:100%;font-family:inherit}
+button{touch-action:manipulation}
+button:disabled{opacity:.48;cursor:default}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--focus,#a77b31);outline-offset:2px}
+main{min-width:0;flex:1}
+main section{display:block}
+main h1,main h2,main h3{overflow-wrap:break-word}
+main a{color:var(--accent)}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:fixed;left:8px;top:8px;z-index:50;transform:translateY(-200%);background:var(--surface);padding:10px;color:var(--accent)}
+.skip:focus{transform:none}
+
+#app-header{position:sticky;top:0;z-index:10}
+#app-header .size-controls{display:inline-flex;align-items:center;gap:3px;white-space:nowrap}
+#app-header .size-controls button{flex:none}
+#app-header .size-value{min-width:48px;font-variant-numeric:tabular-nums}
+#app-header .tools{min-width:0}
+#app-header .tools select{min-width:0}
+#app-header .tools button{white-space:nowrap}
+
+.app-footer{max-width:1440px;margin:0 auto;width:100%;padding:12px clamp(16px,5vw,76px);border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:8px;font:14px/1.35 var(--ui)}
+.app-footer button{font:600 14px/1.3 var(--ui);min-height:42px;padding:7px 12px;flex:none}
+.app-footer .position{color:var(--muted-text);text-align:center;flex:1;min-width:0;font-variant-numeric:tabular-nums}
+.app-footer .next{margin:0}
+.app-footer .shortcut{display:block;font-size:11px}
+
+.meta-line{color:var(--accent);font-size:.72em;letter-spacing:.11em;text-transform:uppercase;font-weight:700;margin-bottom:.6em}
+.lesson-head{margin-bottom:1em}
+.lesson-head .instruction{color:var(--muted-text);font-size:1em;line-height:1.48;max-width:85ch}
+.compact-row{display:flex;align-items:center;gap:.45em;flex-wrap:wrap}
+.spread-row{justify-content:space-between}
+.subtle{font-size:.83em;color:var(--muted-text)}
+.quiet-btn{color:var(--accent);border:1px solid transparent;background:transparent}
+.quiet-btn:hover{background:var(--soft);border-color:var(--line)}
+.actions{display:flex;gap:.45em;flex-wrap:wrap;align-items:center;margin:.9em 0}
+.actions button,.roundbar button,.timer-controls button{font-size:.85em;min-height:38px}
+.actions button[aria-expanded=true],button[aria-pressed=true]{border-color:var(--accent);background:var(--soft);color:var(--accent)}
+.primary[aria-pressed=true]{color:var(--accent);background:var(--soft)}
+.paper-panel{border:1px solid var(--line);background:var(--surface);border-radius:var(--corner);padding:clamp(.8em,2vw,1.35em);min-width:0}
+.task-panel{border-top:3px solid var(--accent)}
+.section-rule{border-top:2px solid var(--accent);padding-top:.6em}
+
+.guide-common{margin:0 0 .9em;border:1px solid var(--line);border-left:3px solid var(--accent);background:var(--surface);border-radius:var(--corner);padding:.65em .8em}
+.guide-common .guide-title{font-size:.85em;font-weight:700;color:var(--accent);margin:0}
+.guide-common ol{padding:0;margin:.5em 0 0;list-style:none;counter-reset:g;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6em}
+.guide-common li{counter-increment:g;display:flex;gap:.45em;font-size:.86em;line-height:1.42;border-right:1px solid var(--line);padding-right:.45em}
+.guide-common li:last-child{border:0}
+.guide-common li::before{content:counter(g);font-weight:700;color:var(--accent);font-size:.83em;flex:none}
+.guide-common button{font-size:.76em;min-height:32px;padding:.3em .55em}
+.large-prompt{font-size:1.3em;line-height:1.4;font-weight:650;margin:.4em 0;overflow-wrap:anywhere}
+.model-box,.answer-box{border-left:3px solid var(--accent);background:var(--soft);padding:.65em .85em;margin:.65em 0}
+.model-box p:last-child,.answer-box p:last-child{margin-bottom:0}
+.feedback{border-left:3px solid var(--accent);padding:.5em .75em;background:var(--soft);margin:.55em 0;font-size:.9em}
+.feedback.bad{border-color:var(--bad);background:var(--bad-bg);color:var(--bad)}
+.feedback.good{color:var(--ok)}
+.teacher-note{margin-top:1.5em;padding:.7em 1em;border-top:1px solid var(--line);background:var(--teacher-bg,#f0eee6);font-size:.9em}
+.teacher-note p{margin:.45em 0 0}
+
+/* Contents Drawer - Sliding Dock with Solid Background */
+#contents-drawer {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: var(--side-width);
+  max-width: calc(100vw - 44px);
+  height: 100vh;
+  height: 100dvh;
+  max-height: 100dvh;
+  z-index: 300;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 0;
+  background: var(--side-bg, #e9ece5) !important;
+  border: 0;
+  border-right: 1px solid var(--side-line, #cdd4ce);
+  color: var(--side-text, #202b30);
+  font: 14px/1.45 'Open Sans', system-ui, sans-serif;
+  box-shadow: none;
+  transform: translateX(-100%);
+  transition: transform 0.22s ease-out, visibility 0.22s ease-out;
+  visibility: hidden;
+}
+html.menu-open #contents-drawer {
+  transform: translateX(0);
+  visibility: visible;
+}
+#contents-drawer *{min-width:0;overflow-wrap:anywhere}
+#contents-drawer .drawer-head{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:13px 12px;border-bottom:1px solid var(--side-line, #cdd4ce);flex:none}
+#contents-drawer .drawer-brand{font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--side-accent, #23594f);text-transform:uppercase}
+#contents-drawer #contents-title{display:block;font:700 16px/1.25 'Open Sans',system-ui,sans-serif;margin:3px 0 0}
+#contents-drawer .drawer-close{font:600 14px/1.3 system-ui,sans-serif;min-height:36px;margin:0;padding:5px 8px;background:transparent;border:1px solid var(--side-control-border,#aeb9af);color:var(--side-text, #202b30);flex:none}
+#contents-drawer .drawer-scroll{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding:9px 0 18px;scrollbar-width:thin}
+#contents-drawer .drawer-label{font:700 10px/1.4 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:11px 12px 5px;color:var(--side-muted, #52635d)}
+#contents-drawer details{margin:0;padding:0;border:0}
+#contents-drawer summary{font:650 12px/1.45 system-ui,sans-serif;cursor:pointer;padding:9px 12px;min-height:40px;border-top:1px solid var(--side-line, #cdd4ce);color:var(--side-text, #202b30);list-style-position:inside}
+#contents-drawer summary::marker{color:var(--side-accent, #23594f)}
+#contents-drawer .drawer-link{display:block;width:100%;text-align:left;background:transparent;border:0;border-left:3px solid transparent;border-radius:0;margin:0;padding:9px 11px 9px 14px;min-height:40px;font:14px/1.4 system-ui,sans-serif;color:var(--side-text, #202b30)}
+#contents-drawer .drawer-link[aria-current=step],#contents-drawer .drawer-link[aria-current=page]{background:var(--side-active, #d0dfd4);border-left-color:var(--side-accent, #23594f);font-weight:700}
+#contents-drawer .drawer-link:hover,#contents-drawer summary:hover{background:var(--side-hover,#dce5dc)}
+#contents-drawer a.drawer-link{text-decoration:none}
+#contents-drawer .drawer-collection{border-bottom:1px solid var(--side-line, #cdd4ce);padding-bottom:10px;margin-bottom:8px}
+#contents-drawer .drawer-number{color:var(--side-muted, #52635d);font:12px/1.35 system-ui,sans-serif;display:inline-block;min-width:25px;margin-right:4px;font-variant-numeric:tabular-nums}
+#contents-drawer .drawer-count{flex:none;padding:10px 12px;border-top:1px solid var(--side-line, #cdd4ce);font:12px/1.35 system-ui,sans-serif;color:var(--side-muted, #52635d);font-variant-numeric:tabular-nums}
+#contents-drawer .drawer-actions{padding:10px 12px;border-top:1px solid var(--side-line, #cdd4ce)}
+#contents-drawer .drawer-actions button{font:14px/1.35 system-ui,sans-serif;width:100%;min-height:38px}
+#contents-shade{position:fixed;inset:0;z-index:299;background:#0005;cursor:pointer}
+
+/* Desktop Docking: Reduces & shifts content width */
+@media(min-width:901px){
+  body {
+    transition: padding-left 0.22s ease-out;
+  }
+  html.menu-open body {
+    padding-left: var(--side-width);
+  }
+  #contents-shade {
+    display: none !important;
+  }
+}
+@media(max-width:900px){
+  html.menu-open body{overflow:hidden}
+  #contents-drawer{box-shadow:5px 0 18px #172d3833}
+}
+
+/* Reference Dialog */
+#referenceDialog{padding:0;border:1px solid var(--dialog-border,#65747a);color:var(--ink);background:var(--paper);width:min(94vw,840px);max-width:94vw;max-height:92vh;max-height:92dvh;overflow:hidden;font:var(--content-size)/1.48 system-ui,sans-serif;box-shadow:0 12px 48px #173d3833}
+#referenceDialog[open]{display:flex;flex-direction:column}
+#referenceDialog::backdrop{background:#173d38b8}
+.ref-toolbar{background:var(--dark);color:white;padding:10px 14px;display:flex;align-items:center;flex-wrap:wrap;gap:7px;flex:none;font:14px/1.3 system-ui,sans-serif}
+.ref-toolbar strong{margin-right:auto;font-size:15px}
+.ref-controls{display:flex;gap:5px;flex-wrap:wrap}
+.ref-toolbar button,.ref-toolbar select{font:14px/1.3 system-ui,sans-serif;color:white;background:var(--dark);border:1px solid var(--ref-control-border,#a9b8bf);min-height:38px;padding:5px 9px;border-radius:3px}
+.ref-toolbar select{flex:1;min-width:0;max-width:100%}
+.ref-topic-label{font-weight:600}
+.ref-body{overflow:auto;overscroll-behavior:contain;padding:clamp(12px,3vw,30px);min-height:0;overflow-wrap:anywhere}
+.ref-body h2{font-family:Georgia,serif;font-size:1.35em;line-height:1.16;color:var(--accent);margin:0 0 .6em}
+.ref-body h3{font-size:1em;margin:1em 0 .4em}
+.ref-body p{margin:0 0 .65em}
+.ref-body ul{padding-left:1.2em;margin:.4em 0 .8em}
+.ref-body li{margin:.35em 0}
+.ref-sample{border-left:3px solid var(--accent);padding:.5em .65em;background:var(--white);margin:.65em 0}
+</style>
+
+<!-- Themes Configuration -->
+<style id="theme-css">
+:root{color-scheme:light;--connector:#a7b5a9}
+
+html[data-theme="paper-light"]{
+  color-scheme:light;
+  --paper:#f7f5ee;--white:#fffdf7;--ink:#232d2b;--muted:#56645d;--line:#c9cfc4;--accent:#235b54;--dark:#173d38;--dark-text:#173d38;--pale:#e3eee7;
+  --side-bg:#e9ece5;--side-text:#202b30;--side-muted:#52635d;--side-line:#cdd4ce;--side-active:#d0dfd4;--side-accent:#23594f;--side-hover:#dce5dc;--side-control-border:#aeb9af;
+  --progress-track:#e2e4db;--note-bg:#f3efe3;--teacher-bg:#f0eee6;
+}
+html[data-theme="pure-white"]{
+  color-scheme:light;
+  --paper:#ffffff;--white:#ffffff;--ink:#171d20;--muted:#4a5558;--line:#a8b2b1;--accent:#205b53;--dark:#173d38;--dark-text:#173d38;--pale:#e9f4f0;
+  --side-bg:#f1f5f3;--side-text:#171d20;--side-muted:#4a5558;--side-line:#bcc9c3;--side-active:#d9eae1;--side-accent:#205b53;--side-hover:#e4ede8;
+  --note-bg:#f7f2e5;--teacher-bg:#f4f5f3;--progress-track:#e0e6e3;
+}
+html[data-theme="warm-cream"]{
+  color-scheme:light;
+  --paper:#f3eddf;--white:#fbf5e8;--ink:#30271e;--muted:#65574a;--line:#c4b8a4;--accent:#735133;--dark:#493522;--dark-text:#493522;--pale:#e9ddc9;
+  --side-bg:#e9e0cf;--side-text:#30271e;--side-muted:#65574a;--side-line:#c4b8a4;--side-active:#d9c9b0;--side-accent:#735133;--side-hover:#e0d3bd;
+  --note-bg:#eee0c4;--teacher-bg:#eae0d0;--progress-track:#ded2be;
+}
+html[data-theme="soft-mint"]{
+  color-scheme:light;
+  --paper:#eaf4ef;--white:#f5fbf7;--ink:#182e27;--muted:#465f55;--line:#a6c1b3;--accent:#205e4e;--dark:#143e33;--dark-text:#143e33;--pale:#d7eae0;
+  --side-bg:#deeee5;--side-text:#182e27;--side-muted:#465f55;--side-line:#afc9ba;--side-active:#c7e2d3;--side-accent:#205e4e;--side-hover:#cee5d9;
+  --note-bg:#f0eddd;--teacher-bg:#dceae2;--progress-track:#c9ded2;
+}
+html[data-theme="slate-dark"]{
+  color-scheme:dark;
+  --paper:#111827;--white:#1c2638;--ink:#f1f5f9;--muted:#c1ccda;--line:#607086;--accent:#9fe2cb;--dark:#253952;--dark-text:#bcebdc;--pale:#2c453f;
+  --side-bg:#162131;--side-text:#f1f5f9;--side-muted:#c1ccda;--side-line:#607086;--side-active:#304a4c;--side-accent:#9fe2cb;--side-control-border:#8696aa;--side-hover:#293b50;
+  --control-border:#8798af;--progress-track:#334155;--focus:#ffd18a;--on-dark:#f8fafc;--on-accent:#11251f;--bad:#ffb8ad;--bad-bg:#4a292c;--ok:#a4efc0;
+  --teacher-bg:#243045;--dialog-border:#8798af;--ref-control-border:#a3b8cd;
+}
+html[data-theme="high-contrast"]{
+  color-scheme:dark;
+  --paper:#000000;--white:#000000;--ink:#ffffff;--muted:#ffffff;--line:#ffffff;--accent:#ffe600;--dark:#000000;--dark-text:#ffe600;--pale:#302b00;
+  --side-bg:#000000;--side-text:#ffffff;--side-muted:#ffffff;--side-line:#ffffff;--side-active:#302b00;--side-accent:#ffe600;--side-control-border:#ffffff;--side-hover:#302b00;
+  --control-border:#ffffff;--progress-track:#333333;--focus:#ffe600;--on-dark:#ffffff;--on-accent:#000000;--bad:#ffb3b3;--bad-bg:#260000;--ok:#adffb8;
+  --teacher-bg:#000000;--dialog-border:#ffffff;--ref-control-border:#ffe600;
+}
+</style>
+
+<style id="mobile-css">
+:root{--reading-base:24px}
+@media (max-width:700px){
+ :root{--reading-base:clamp(18px,calc(14px + 1.5vw),22px)}
+ #app-header .topbar{padding:7px 10px;gap:5px}
+ #app-header .brand{width:100%;font-size:11px;margin:0}
+ #main{padding:16px 12px 18px}
+ #main h1{font-size:1.65em}
+ #app-footer.app-footer{padding:7px 10px}
+}
+</style>
+
+<style id="compact-controls-css">
+:is(#app-header) .tools{display:flex;align-items:center;gap:4px}
+:is(#app-header) .theme-inline{display:flex;align-items:center;gap:3px}
+:is(#app-header) .tools .theme-toggle{width:36px;min-width:36px;padding:4px}
+:is(#app-header) .theme-strip{display:flex;align-items:center;gap:3px;animation:theme-unfold .18s ease-out}
+:is(#app-header) .theme-strip[hidden]{display:none!important}
+:is(#app-header) .tools .theme-chip{width:34px;min-height:36px;padding:2px;border:1px solid transparent;background:transparent}
+:is(#app-header) .theme-mini{display:grid;place-items:center;width:28px;height:28px;border:1px solid var(--swatch-border);border-radius:3px;background:var(--swatch-bg);color:var(--swatch-ink);font:700 13px/1 system-ui,sans-serif}
+:is(#app-header) .tools .theme-chip[aria-pressed=true]{border:2px solid var(--accent);background:var(--pale)}
+@keyframes theme-unfold{from{opacity:0;transform:translateX(-7px)}to{opacity:1;transform:translateX(0)}}
+</style>
+
+<style id="single-row-toolbar-css">
+#app-header .topbar{container-type:inline-size;display:flex;flex-flow:row nowrap;align-items:center;gap:8px;padding:8px clamp(8px,2vw,24px);--tool-w:36px;--tool-gap:3px;--size-value-w:48px}
+#app-header .topbar .brand{display:block;white-space:nowrap;margin-right:auto;font:800 14px/1.3 system-ui,sans-serif;letter-spacing:.11em}
+#app-header .topbar .tools{display:flex;flex:0 0 auto;flex-flow:row nowrap;align-items:center;gap:var(--tool-gap);margin-left:auto}
+#app-header .topbar .tools .tool-compact{display:inline-flex;align-items:center;justify-content:center;gap:5px;width:var(--tool-w);min-width:var(--tool-w);padding:3px;white-space:nowrap}
+#app-header .topbar .tools .tool-label{display:none}
+#app-header .topbar .tools svg{width:19px;height:19px}
+#app-header .topbar .tools .theme-swap{display:flex;align-items:center}
+#app-header .topbar .tools .theme-swap .size-controls button{width:var(--tool-w);min-width:var(--tool-w);padding:2px}
+#app-header .topbar .tools .theme-swap .size-controls .size-value{width:var(--size-value-w);min-width:var(--size-value-w);text-align:center}
+#app-header .topbar[data-fit=wide] .tools .tool-compact:not(.fullscreen-icon){width:auto;padding:5px 8px}
+#app-header .topbar[data-fit=wide] .tools .tool-label{display:inline}
+@media(max-width:540px){#app-header .topbar .brand{display:none}}
+</style>
+
+<!-- Interactive Workshop Specific Styles -->
+<style id="workshop-components-css">
+.practice-list{display:grid;gap:.7em}
+.practice-item{border:1px solid var(--line);background:var(--surface);border-radius:var(--corner);padding:clamp(.75em,1.5vw,1.1em)}
+.practice-item .compact-row{align-items:baseline;gap:.6em}
+.practice-question{font-weight:600;margin:0 0 .4em;min-width:0;font-size:1.1em;font-family:Georgia,serif}
+.table-wrap{overflow-x:auto;margin:1em 0;border:1px solid var(--line);background:var(--surface);border-radius:var(--corner)}
+.table-wrap table{width:100%;border-collapse:collapse;font-size:.9em;text-align:left}
+.table-wrap th,.table-wrap td{padding:.65em .8em;border-bottom:1px solid var(--line)}
+.table-wrap th{background:var(--pale);font-size:.76em;text-transform:uppercase;letter-spacing:.06em}
+.table-wrap tr:last-child td{border-bottom:none}
+.budget-meter{border:1px solid var(--line);border-radius:3px;padding:1em;background:var(--surface);margin:1em 0}
+.budget-meter.over-budget{border-color:var(--bad);background:var(--bad-bg)}
+.budget-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.6em;margin:1em 0}
+.budget-item{display:flex;align-items:flex-start;gap:.6em;padding:.65em;border:1px solid var(--line);border-radius:3px;background:var(--paper);cursor:pointer}
+.budget-item input[type="checkbox"]{width:20px;height:20px;margin-top:2px;accent-color:var(--accent)}
+.opt-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.5em;margin-top:.6em}
+.opt-btn{text-align:left;font-size:.9em;padding:.55em .75em;line-height:1.35;border-radius:var(--corner)}
+.opt-btn.correct{background:var(--good-bg,#e8f5e9)!important;border-color:var(--good,#166534)!important;color:var(--good,#166534)!important;font-weight:700}
+.opt-btn.wrong{background:var(--bad-bg,#fbeee8)!important;border-color:var(--bad,#9b382b)!important;color:var(--bad,#9b382b)!important}
+.kmg-buttons{display:flex;gap:4px;margin:.4em 0}
+.kmg-btn{font-weight:700;min-width:38px;min-height:36px;padding:4px}
+.kmg-btn.active{background:var(--accent);color:var(--white);border-color:var(--accent)}
+.trans-input{padding:.4em .6em;border:1px solid var(--line);background:var(--paper);border-radius:var(--corner);font-size:1em;min-width:220px;flex:1}
+.trans-input:focus{outline:none;border-color:var(--accent)}
+.trans-input.correct{border-color:var(--ok);background:var(--soft)}
+.checklist-grid{display:grid;gap:.5em;margin:1em 0}
+.checklist-item{display:flex;align-items:flex-start;gap:.6em;padding:.6em;border:1px solid var(--line);background:var(--surface);border-radius:3px;cursor:pointer}
+.checklist-item input{width:19px;height:19px;margin-top:2px;accent-color:var(--accent)}
+</style>
+<style id="answer-interaction-css">
+/* Keep controls readable within every existing theme. */
+html[data-theme]{--surface:var(--white);--soft:var(--pale);--muted-text:var(--muted);--content-size:var(--size)}
+.exercise-section{margin-top:1.55em;min-width:0}
+.exercise-section:first-child{margin-top:0}
+.exercise-heading{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:.45em;margin-bottom:.5em}
+.exercise-heading h2{margin:.25em 0;flex:1 1 12em}
+.exercise-heading .actions{margin:0}
+.exercise-heading button{font-size:.7em}
+.quiz-item{min-width:0;scroll-margin-top:70px}
+.quiz-item .practice-question{white-space:pre-line;font-weight:600;line-height:1.55}
+.gap-sentence{line-height:2.1!important;font-size:1.05em}
+.answer-field-wrap{position:relative;min-width:0;max-width:100%}
+.inline-field{display:inline-flex;vertical-align:baseline;align-items:center;gap:3px;max-width:100%;margin:.12em .12em;white-space:normal}
+.block-field{display:block;margin:.5em 0}
+.answer-field{padding:.34em .5em;background:var(--paper);color:var(--ink);border:1.5px solid var(--control-border,#83948a);border-radius:var(--corner);font:500 1em/1.35 var(--ui);min-height:44px;min-width:0;max-width:100%;width:100%;vertical-align:middle}
+.answer-field::placeholder{color:var(--muted);opacity:.85}
+.inline-field .answer-field{width:min(var(--gap-width,18ch),100%);flex:0 1 auto;max-width:100%}
+.inline-field select.answer-field{width:auto;max-width:min(100%,17em);font-size:.92em}
+.block-field select.answer-field{width:auto;max-width:100%;font-size:.88em}
+textarea.answer-field{display:block;min-height:5em;resize:vertical;font-weight:400}
+.field-label{display:block;margin:.35em 0;font-size:.81em;color:var(--muted);font-weight:650;line-height:1.45}
+.answer-field.right{border-color:var(--ok);background:var(--pale)}
+.answer-field.wrong{border-color:var(--bad);background:var(--bad-bg)}
+.answer-field.missing{border-color:var(--amber)}
+.field-mark{flex:none;font:800 .85em/1 system-ui,sans-serif;min-width:1em;text-align:center;display:inline-block}
+.field-mark:empty{display:none}
+.field-mark.right,.answer-status.right{color:var(--ok)}
+.field-mark.wrong,.answer-status.wrong{color:var(--bad)}
+.field-mark.missing,.answer-status.missing{color:var(--muted)}
+.block-field .field-mark{position:absolute;right:.4em;bottom:.6em;pointer-events:none}
+.block-field select + .field-mark{position:static;margin-left:.4em}
+.answer-status{font-size:.82em;font-weight:650;margin:.45em 0;color:var(--muted)}
+.answer-status.review{font-weight:500}
+.answer-actions{margin:.55em 0 .25em}
+.answer-actions button,.review-actions button{font-size:.8em;min-height:42px}
+.model-text{white-space:pre-line;margin-top:.25em;overflow-wrap:anywhere}
+.review-actions .actions{margin:.3em 0}
+.review-actions button[data-val="right"][aria-pressed="true"]{border:2px solid var(--ok);color:var(--ok);background:var(--pale)}
+.review-actions button[data-val="wrong"][aria-pressed="true"]{border:2px solid var(--bad);color:var(--bad);background:var(--bad-bg)}
+.cloze-text{line-height:2.1}
+.cloze-gap{display:inline;white-space:normal}
+.cloze-gap .inline-field .answer-field{--gap-width:8ch!important}
+.inline-key{color:var(--accent);font-weight:700;font-size:.75em}
+.budget-summary{font-size:.82em;font-weight:700;color:var(--accent);padding:.25em .5em;border:1px solid var(--line);border-radius:3px}
+.over-budget .budget-summary{color:var(--bad);border-color:var(--bad)}
+.budget-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+#contents-drawer .drawer-actions{display:grid;gap:5px}
+@media(max-width:700px){.guide-common ol{grid-template-columns:1fr}.guide-common li{border-right:0;border-bottom:1px solid var(--line);padding:.35em 0}.exercise-heading{display:block}.exercise-heading .actions{margin:.4em 0}.answer-field{font-size:max(16px,.96em)}.budget-grid{grid-template-columns:1fr}}
+@media(max-width:460px){#app-header .topbar{--tool-w:29px;--tool-gap:2px;--size-value-w:42px;padding:6px 5px}#app-header .tools .theme-toggle{width:29px;min-width:29px}#app-header .tools .theme-chip{width:25px;min-width:25px;padding:1px}#app-header .tools .theme-mini{width:22px;height:24px;font-size:11px}#app-header .tools svg{width:17px;height:17px}}
+@media(max-width:350px){#app-header .topbar{--tool-w:27px;--size-value-w:38px}#app-header .tools .theme-toggle{width:27px;min-width:27px}#app-header .tools .theme-chip{width:22px;min-width:22px}#app-header .tools .theme-mini{width:19px;height:23px;font-size:10px}#app-header .tools .theme-strip{gap:1px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to lesson content</a>
+<header id="app-header"></header>
+<main id="main" tabindex="-1"></main>
+<footer id="app-footer" class="app-footer"></footer>
+<div id="contents-shade" hidden aria-hidden="true"></div>
+<aside id="contents-drawer" aria-labelledby="contents-title"></aside>
+<dialog id="referenceDialog" aria-labelledby="refTitle"><div class="ref-toolbar"><strong id="refTitle">Language reference</strong><div class="ref-controls"><button data-size="down" aria-label="Decrease reference text size">A−</button><button data-size="reset" data-size-value aria-label="Restore default text size">100%</button><button data-size="up" aria-label="Increase reference text size">A+</button><button data-action="close-reference">Close</button></div><label for="refTopic" class="ref-topic-label">Topic</label><select id="refTopic"></select></div><div id="refBody" class="ref-body" tabindex="0"></div></dialog>
+<dialog id="utility-dialog" aria-labelledby="utility-title"></dialog>
+<div id="announcement" class="sr-only" role="status" aria-live="polite"></div>
+
+<script>
+'use strict';
+/* =======================================================================
+   01 / LESSON CONFIGURATION & DATA REPOSITORY
+   ======================================================================= */
+const CONFIG = {
+  "title": "Conditionals: From Understanding to Independent Control",
+  "brand": "B2 First / Conditionals",
+  "level": "B2 / B2+",
+  "duration": "Self-paced Programme",
+  "storageId": "b2-conditionals-control-v1",
+  "profile": "editorial",
+  "demo": false,
+  "persistProgress": true,
+  "accentGroups": {},
+  "collectionLinks": [{"title": "All Language Lab resources", "href": "index.html"}]
+};
+
+const PAGES = [
+  {
+    "id": "home",
+    "type": "home",
+    "group": "Overview",
+    "kicker": "B2 / B2+ · Self-Paced Learning Programme",
+    "title": "Conditionals: Understanding to Control",
+    "intro": "A complete programme to develop accurate, flexible, and independent use of conditional language.",
+    "lead": "Move on not just because an exercise is finished, but because you understand what each structure communicates.",
+    "goals": "Develop solid independent control of the six core conditional patterns, master modal result nuances, eliminate recurring clause errors, and apply conditional thinking in spontaneous communication and exam tasks.",
+    "groupDescriptions": {
+      "Foundations": "Diagnostic check, core conditional architecture, and zero conditionals.",
+      "Core Conditionals": "First, second, third, and mixed conditionals with perspective control.",
+      "Beyond Basics": "Connectors (unless, provided that, in case), complex verb forms, and the 16-item error clinic.",
+      "Exam & Application": "B2 First key word transformations, festival contingency rescue, and final assessment."
+    },
+    "teacher": "Aim: develop independent control of first, second and third conditional meanings in spontaneous speech. Treat zero and mixed conditionals as reference or extension. Expect accurate structure and appropriate meaning rather than mastery in one lesson. Keep teacher guide private; cover reference during stages 5–7."
+  },
+
+  /* MODULE 0: Diagnostic Assessment */
+  {
+    "id": "mod0",
+    "type": "diagnostic",
+    "group": "Foundations",
+    "kicker": "Module 0 · Diagnostic Check",
+    "title": "Initial Diagnostic Assessment",
+    "intro": "Complete these tasks without consulting a grammar reference to establish what you can already produce independently.",
+    "guide": [
+      "Exercise 0A: Complete the sentences with the correct verb forms.",
+      "Exercise 0B: Express the situation in one natural conditional sentence.",
+      "Exercise 0C: Contrast the speaker's meaning between the two sentences.",
+      "Check each response and note recurring errors."
+    ],
+    "ex0A": [
+      { "id": "0a_1", "text": "1. If people __________ (not get) enough sleep, they often __________ (find) it difficult to concentrate.", "ans": "don't get; find" },
+      { "id": "0a_2", "text": "2. If the weather __________ (improve) tomorrow, we __________ (go) for a walk.", "ans": "improves; will go" },
+      { "id": "0a_3", "text": "3. If I __________ (have) more confidence, I __________ (speak) English more often.", "ans": "had; would speak" },
+      { "id": "0a_4", "text": "4. If we __________ (leave) earlier yesterday, we __________ (not miss) the beginning of the film.", "ans": "had left; wouldn't have missed" },
+      { "id": "0a_5", "text": "5. If I __________ (accept) that job last year, I __________ (live) abroad now.", "ans": "had accepted; would be living" },
+      { "id": "0a_6", "text": "6. If he __________ (be) more responsible in general, he __________ (not forget) the appointment yesterday.", "ans": "were / was; wouldn't have forgotten" }
+    ],
+    "ex0B": [
+      { "id": "0b_1", "text": "1. My phone battery usually runs out when I use it all day.", "model": "If I use my phone all day, the battery usually runs out." },
+      { "id": "0b_2", "text": "2. I might finish work early tomorrow. In that case, I plan to go swimming.", "model": "If I finish work early tomorrow, I'll go swimming." },
+      { "id": "0b_3", "text": "3. I cannot play the piano, but I would love to have that ability.", "model": "If I could play the piano, I'd love to play some of my favourite songs." },
+      { "id": "0b_4", "text": "4. I forgot to save my work yesterday, so I lost everything.", "model": "If I'd saved my work yesterday, I wouldn't have lost everything." },
+      { "id": "0b_5", "text": "5. I did not learn to drive when I was younger, which limits my independence today.", "model": "If I'd learnt to drive when I was younger, I'd be more independent today." },
+      { "id": "0b_6", "text": "6. I am generally quite indecisive. Because of this, I missed an opportunity last week.", "model": "If I were less indecisive, I might not have missed that opportunity last week." }
+    ],
+    "ex0C": {
+      "pair": ["If I get the job, I'll move to London.", "If I got the job, I'd move to London."],
+      "explanation": "Both sentences can refer to the future. The first presents getting the job as an open, practical possibility. The second imagines getting it more hypothetically or remotely. Neither guarantees that the speaker will get the job."
+    },
+    "teacher": "Check individual responses after an independent attempt."
+  },
+
+  /* MODULE 1: Understanding Conditionals */
+  {
+    "id": "mod1",
+    "type": "understanding",
+    "group": "Foundations",
+    "kicker": "Module 1 · Core Meaning",
+    "title": "Understanding Conditional Meaning",
+    "intro": "A conditional establishes a relationship between a condition and a consequence.",
+    "guide": [
+      "Condition = what needs to happen or be true (If I miss the train...).",
+      "Consequence = what happens, might happen or would happen (I'll take the bus).",
+      "Notice how one train situation can express six distinct communicative meanings."
+    ],
+    "trainMeanings": [
+      ["If I miss the train, I usually take the bus.", "A regular response to a recurring situation."],
+      ["If I miss the train tomorrow, I'll take the bus.", "A plan for a future possibility."],
+      ["If I missed the train tomorrow, I'd take the bus.", "A hypothetical response to an imagined future situation."],
+      ["If I'd caught the train yesterday, I wouldn't have been late.", "An alternative to what actually happened in the past."],
+      ["If I'd caught the train this morning, I'd be at work now.", "An imagined past event with a present consequence."],
+      ["If I were more organised, I wouldn't have missed the train yesterday.", "An imagined personal characteristic with a past consequence."]
+    ],
+    "ex1A": [
+      { "q": "1. If I had more free time, I'd exercise regularly.", "ans": "C. Imagine a different present situation." },
+      { "q": "2. If you leave ice cream in the sun, it melts.", "ans": "A. Describe a general consequence." },
+      { "q": "3. If she'd remembered my number, she'd have called me.", "ans": "D. Imagine an alternative past outcome." },
+      { "q": "4. If the shop is still open, I'll buy some bread.", "ans": "B. Make a plan for a real possibility." },
+      { "q": "5. If he weren't so impatient, he wouldn't have made that mistake yesterday.", "ans": "F. Connect an alternative general characteristic to the past." },
+      { "q": "6. If I'd studied medicine, I'd probably be a doctor now.", "ans": "E. Connect an alternative past to the present." }
+    ],
+    "ex1B": [
+      { "s": "1. If I'd known about the party, I'd have come.", "real": "Reality: The speaker did not know about the party and did not come." },
+      { "s": "2. If I spoke Japanese, I could understand this programme.", "real": "Reality: The speaker does not speak Japanese (or well enough) and cannot understand the programme." },
+      { "s": "3. If we'd bought that house, we'd be living near the sea now.", "real": "Reality: They did not buy the house and are not living near the sea now." },
+      { "s": "4. If he were more careful, he wouldn't have broken his phone.", "real": "Reality: He is generally not careful enough and broke his phone." },
+      { "s": "5. If it rains tomorrow, we'll stay at home.", "real": "Reality: Tomorrow's weather is uncertain. Staying at home is the plan if rain occurs." }
+    ]
+  },
+
+  /* MODULE 2: The Zero Conditional */
+  {
+    "id": "mod2",
+    "type": "zerocond",
+    "group": "Foundations",
+    "kicker": "Module 2 · General Consequences",
+    "title": "The Zero Conditional",
+    "intro": "Describes relationships that are generally true, predictable, or regularly observed.",
+    "guide": [
+      "Use: Scientific facts, routines/habits, rules/procedures, and cause-and-effect.",
+      "Typical structure: If + present simple, present simple.",
+      "If can often be replaced by when or whenever in these recurring situations."
+    ],
+    "ex2A": [
+      { "id": "2a_1", "text": "1. If food __________ (not receive) proper refrigeration, it __________ (go) off more quickly.", "ans": "doesn't receive; goes" },
+      { "id": "2a_2", "text": "2. If I __________ (spend) too long looking at a screen, my eyes __________ (begin) to hurt.", "ans": "spend; begin" },
+      { "id": "2a_3", "text": "3. If a password __________ (contain) spaces, the system __________ (not accept) it.", "ans": "contains; doesn't accept" },
+      { "id": "2a_4", "text": "4. If you __________ (mix) red and yellow paint, you __________ (get) orange.", "ans": "mix; get" },
+      { "id": "2a_5", "text": "5. If my neighbours __________ (make) too much noise, I __________ (find) it difficult to work.", "ans": "make; find" },
+      { "id": "2a_6", "text": "6. If a customer __________ (want) a refund, they __________ (have to) provide proof of purchase.", "ans": "wants; have to" }
+    ],
+    "ex2B": [
+      { "p": "1. People spend more money than they earn. They get into financial difficulties.", "m": "If people spend more money than they earn, they get into financial difficulties." },
+      { "p": "2. I do not write things down. I tend to forget them.", "m": "If I don't write things down, I tend to forget them." },
+      { "p": "3. The printer runs out of paper. An error message appears.", "m": "If the printer runs out of paper, an error message appears." },
+      { "p": "4. Children receive encouragement. They often become more confident.", "m": "If children receive encouragement, they often become more confident." },
+      { "p": "5. Someone enters the wrong PIN three times. The machine blocks their card.", "m": "If someone enters the wrong PIN three times, the machine blocks their card." },
+      { "p": "6. I have something important to do the following day. I find it difficult to sleep.", "m": "If I have something important to do the following day, I find it difficult to sleep." }
+    ]
+  },
+
+  /* MODULE 3: The First Conditional */
+  {
+    "id": "mod3",
+    "type": "firstcond",
+    "group": "Core Conditionals",
+    "kicker": "Module 3 · Real Possibilities",
+    "title": "The First Conditional",
+    "intro": "Discuss situations that remain open possibilities, particularly in the future.",
+    "guide": [
+      "Use: Plans, predictions, warnings, offers, promises, and contingency instructions.",
+      "Structure: If + present form, will / modal (can, may, might, must) + base form / imperative.",
+      "Rule: In ordinary future conditions, avoid will after if (If it rains, not If it will rain). Will can occur in an indirect question (I don’t know if it will rain) or express willingness (If you’ll wait…)."
+    ],
+    "ex3A": [
+      { "id": "3a_1", "text": "1. If the parcel __________ (not arrive) by Friday, I __________ (contact) the company.", "ans": "doesn't arrive; will contact" },
+      { "id": "3a_2", "text": "2. Unless they __________ (reduce) the price, we __________ (not buy) it.", "ans": "reduce; won't buy" },
+      { "id": "3a_3", "text": "3. If you __________ (see) anything suspicious, __________ (tell) a member of staff.", "ans": "see; tell" },
+      { "id": "3a_4", "text": "4. We __________ (be able to) leave earlier if everyone __________ (finish) on time.", "ans": "will be able to; finishes" },
+      { "id": "3a_5", "text": "5. If the situation __________ (get) worse, they might __________ (cancel) the event.", "ans": "gets; cancel" },
+      { "id": "3a_6", "text": "6. If you __________ (not save) your work now, you could __________ (lose) everything.", "ans": "don't save; lose" }
+    ],
+    "partyPlans": [
+      { "prob": "Bad weather", "model": "If it rains, we'll move the party indoors." },
+      { "prob": "Guests arriving late", "model": "If some guests arrive late, they can join us when they get there." },
+      { "prob": "Insufficient food", "model": "If we run out of food, I'll order some pizzas." },
+      { "prob": "Problems with the music", "model": "If the speakers stop working, we can use my portable speaker." },
+      { "prob": "Someone cancelling last minute", "model": "If someone cancels at the last minute, we'll adjust the seating arrangements." },
+      { "prob": "Venue becoming unavailable", "model": "If the venue becomes unavailable, we might hold the party at my house." }
+    ]
+  },
+
+  /* MODULE 4: The Second Conditional */
+  {
+    "id": "mod4",
+    "type": "secondcond",
+    "group": "Core Conditionals",
+    "kicker": "Module 4 · Hypothetical Scenarios",
+    "title": "The Second Conditional",
+    "intro": "Step away from reality to consider an alternative situation in the present or future.",
+    "guide": [
+      "The past tense creates psychological distance from reality, not distance in time.",
+      "Structure: If + past simple, would / could / might + base form.",
+      "Were is common with all subjects (especially 'If I were you' for advice). Avoid 'would' in the if-clause."
+    ],
+    "ex4A": [
+      { "id": "4a_1", "text": "1. If I __________ (know) his address, I __________ (send) him an invitation.", "ans": "knew; would send" },
+      { "id": "4a_2", "text": "2. If public transport __________ (be) more reliable, I __________ (not drive) to work.", "ans": "were / was; wouldn't drive" },
+      { "id": "4a_3", "text": "3. What __________ you __________ (do) if someone __________ (offer) you a job abroad?", "ans": "would you do; offered" },
+      { "id": "4a_4", "text": "4. If she __________ (not be) so shy, she __________ (make) friends more easily.", "ans": "weren't / wasn't; would make" },
+      { "id": "4a_5", "text": "5. We could __________ (save) more money if we __________ (cook) at home more often.", "ans": "save; cooked" },
+      { "id": "4a_6", "text": "6. If you __________ (have) the opportunity to meet someone famous, who __________ you __________ (choose)?", "ans": "had; would you choose" }
+    ],
+    "ex4C": [
+      { "q": "1. 'My friend has stopped replying to my messages. I don't know why.'", "adv": "If I were you, I'd ask your friend whether something was wrong. If you spoke to them honestly, you might discover what's happened." },
+      { "q": "2. 'I want to improve my English, but I rarely use it outside lessons.'", "adv": "If I were you, I'd look for opportunities to speak English outside lessons. If you listened to podcasts daily, your comprehension would improve." },
+      { "q": "3. 'I've been offered two jobs and can't decide which one to accept.'", "adv": "If I were you, I'd compare the advantages and disadvantages of both jobs. If you listed your priorities, the choice would become clearer." },
+      { "q": "4. 'I always leave my homework until the last minute.'", "adv": "If I were you, I'd break my homework into smaller tasks. If you finished it earlier, you'd feel much less stressed." },
+      { "q": "5. 'I want to save money, but I keep buying things I don't need.'", "adv": "If I were you, I'd establish a monthly spending limit. If you avoided impulse purchases, you could save enough for a holiday." }
+    ]
+  },
+
+  /* MODULE 5: First vs Second Conditional */
+  {
+    "id": "mod5",
+    "type": "contrast5",
+    "group": "Core Conditionals",
+    "kicker": "Module 5 · Perspective Choice",
+    "title": "First vs Second: Choosing Perspective",
+    "intro": "The difference is not primarily about time. Both can refer to the future; perspective determines the form.",
+    "guide": [
+      "First Conditional: Open, practical possibility (If I get the job, I'll move to London).",
+      "Second Conditional: Imagined or remote possibility (If I got the job, I'd move to London).",
+      "Neither guarantees probability; the speaker chooses how to present the event."
+    ],
+    "ex5A": [
+      { "num": 1, "ctx": "You are planning tomorrow's journey.", "stem": "If the train __________ cancelled, I'll take the bus.", "opts": ["is", "were"], "ans": "is", "exp": "Practical future plan with real possibility." },
+      { "num": 2, "ctx": "Your friend is imagining a world without money.", "stem": "What would people do if money __________ exist?", "opts": ["doesn't", "didn't"], "ans": "didn't", "exp": "Hypothetical present situation contrary to reality." },
+      { "num": 3, "ctx": "You have applied for a university course and are discussing arrangements.", "stem": "If I __________ a place, I'll look for accommodation nearby.", "opts": ["get", "got"], "ans": "get", "exp": "Open, practical future plan." },
+      { "num": 4, "ctx": "You are not the head teacher, but discussing school changes.", "stem": "If I __________ the head teacher, I'd change the timetable.", "opts": ["am", "were"], "ans": "were", "exp": "Imagined position or role contrary to fact." },
+      { "num": 5, "ctx": "You expect a delivery this afternoon.", "stem": "If the package __________ arrive, I'll contact the seller.", "opts": ["doesn't", "didn't"], "ans": "doesn't", "exp": "Practical response to a possible contingency." },
+      { "num": 6, "ctx": "You are imagining life without any financial responsibilities.", "stem": "If I __________ any bills to pay, I'd travel more.", "opts": ["don't have", "didn't have"], "ans": "didn't have", "exp": "Imagined hypothetical circumstances." }
+    ],
+    "modelPairs": [
+      ["Promotion", "If I get promoted, I'll celebrate.", "If I got promoted, I'd have more responsibility."],
+      ["Moving abroad", "If I move abroad next year, I'll take language lessons.", "If I moved abroad, I'd probably choose somewhere warm."],
+      ["Winning", "If I win the competition, I'll share the prize.", "If I won a competition, I'd be incredibly surprised."],
+      ["Business", "If I start my business next year, I'll need an accountant.", "If I started my own business, I'd open a bookshop."],
+      ["Changing jobs", "If I change jobs, I'll tell my colleagues.", "If I changed jobs, I'd look for something more creative."]
+    ]
+  },
+
+  /* MODULE 6: The Third Conditional */
+  {
+    "id": "mod6",
+    "type": "thirdcond",
+    "group": "Core Conditionals",
+    "kicker": "Module 6 · Alternative Pasts",
+    "title": "The Third Conditional",
+    "intro": "Imagine an alternative version of an event that has already occurred and cannot be altered.",
+    "guide": [
+      "Use: Regret, criticism, missed opportunities, evaluation, and relief.",
+      "Structure: If + past perfect, would have / could have / might have + past participle.",
+      "Contractions: In 'If I'd known, I'd have helped', first 'd = had, second 'd = would."
+    ],
+    "ex6A": [
+      { "id": "6a_1", "text": "1. If we __________ (check) the forecast, we __________ (take) an umbrella.", "ans": "had checked; would have taken" },
+      { "id": "6a_2", "text": "2. If the driver __________ (notice) the sign, he __________ (not take) the wrong turning.", "ans": "had noticed; wouldn't have taken" },
+      { "id": "6a_3", "text": "3. I might __________ (recognise) her if I __________ (see) a photograph beforehand.", "ans": "have recognised; had seen" },
+      { "id": "6a_4", "text": "4. If they __________ (book) the hotel earlier, they could __________ (get) a better room.", "ans": "had booked; have got" },
+      { "id": "6a_5", "text": "5. What __________ you __________ (do) if you __________ (know) the truth at the time?", "ans": "would you have done; had known" },
+      { "id": "6a_6", "text": "6. If she __________ (not break) her glasses, she __________ (be able to) read the instructions.", "ans": "hadn't broken; would have been able to" }
+    ],
+    "alexStory": {
+      "text": "Alex overslept because he forgot to set his alarm. He left home in a hurry and forgot his wallet. He missed the bus, so he decided to walk. On the way, it started raining, but he had no umbrella. When he finally arrived at the office, he discovered that the meeting had been cancelled. He hadn't checked his emails that morning.",
+      "reconstructions": [
+        "If Alex had set his alarm, he wouldn't have overslept.",
+        "If he hadn't left home in a hurry, he wouldn't have forgotten his wallet.",
+        "If he'd caught the bus, he wouldn't have needed to walk.",
+        "If he'd taken an umbrella, he wouldn't have got soaked in the rain.",
+        "If he'd checked his emails before leaving, he would have discovered that the meeting was cancelled and saved the journey."
+      ]
+    }
+  },
+
+  /* MODULE 7: Mixed Conditionals */
+  {
+    "id": "mod7",
+    "type": "mixedcond",
+    "group": "Core Conditionals",
+    "kicker": "Module 7 · Time Connections",
+    "title": "Mixed Conditionals",
+    "intro": "Connect causes and consequences that refer to different points in time.",
+    "guide": [
+      "Pattern 1 (Past Condition → Present Result): If + past perfect, would + base form.",
+      "Pattern 2 (General Trait/State → Past Result): If + past simple, would have + past participle.",
+      "Notice time markers like 'now' in present consequences and enduring traits ('stubborn', 'fluent') in condition clauses."
+    ],
+    "ex7A": [
+      { "id": "7a_1", "text": "1. If I __________ (go) to bed earlier last night, I __________ (not be) so tired now.", "ans": "had gone; wouldn't be" },
+      { "id": "7a_2", "text": "2. If she __________ (accept) the scholarship, she __________ (study) abroad at the moment.", "ans": "had accepted; would be studying" },
+      { "id": "7a_3", "text": "3. We __________ (have) more money now if we __________ (not buy) that expensive television.", "ans": "would have; hadn't bought" },
+      { "id": "7a_4", "text": "4. If he __________ (pay) attention during the lessons, he __________ (understand) this topic better now.", "ans": "had paid; would understand" }
+    ],
+    "ex7C": [
+      { "id": "7c_1", "text": "1. If I __________ (be) better at maths, I __________ (help) you with your homework yesterday.", "ans": "were / was; would have helped" },
+      { "id": "7c_2", "text": "2. If she __________ (not be) so impatient, she __________ (wait) for the instructions.", "ans": "weren't / wasn't; would have waited" },
+      { "id": "7c_3", "text": "3. He could __________ (apply) for the job last month if he __________ (speak) English more fluently.", "ans": "have applied; spoke" },
+      { "id": "7c_4", "text": "4. If we __________ (live) closer to the city centre, we __________ (attend) the concert last night.", "ans": "lived; would have attended" }
+    ]
+  },
+
+  /* MODULE 8: Beyond the Basics */
+  {
+    "id": "mod8",
+    "type": "beyond",
+    "group": "Beyond Basics",
+    "kicker": "Module 8 · Conjunctions & Variations",
+    "title": "Beyond Basic Conditional Structures",
+    "intro": "Express restrictions, precautions, habits and formal inversions with precision.",
+    "guide": [
+      "Unless = except if / if not (Avoid double negatives: 'Unless you hurry', not '*Unless you don't hurry').",
+      "In case = as a precaution beforehand ('Take an umbrella in case it rains').",
+      "Provided (that) / As long as = only on the stated condition.",
+      "Formal inversions: Were I you..., Had I known..., Should you need..."
+    ],
+    "ex8A": [
+      { "q": "1. You won't be allowed to board __________ you have valid identification.", "ans": "unless", "opts": ["unless", "in case", "even if"] },
+      { "q": "2. I'll help you move house __________ I'm busy that weekend.", "ans": "unless", "opts": ["unless", "in case", "as long as"] },
+      { "q": "3. Take a charger with you __________ your battery runs out.", "ans": "in case", "opts": ["in case", "if", "provided"] },
+      { "q": "4. You can borrow my bicycle __________ you promise to lock it securely.", "ans": "provided that", "opts": ["provided that", "unless", "in case"] },
+      { "q": "5. __________ you discovered that your colleague was stealing, what would you do?", "ans": "Supposing", "opts": ["Supposing", "Provided", "Unless"] },
+      { "q": "6. You need to leave soon. __________, you'll miss your appointment.", "ans": "Otherwise", "opts": ["Otherwise", "Unless", "In case"] }
+    ],
+    "ex8E": [
+      { "orig": "If you should require further information, contact our office.", "lead": "Should", "ans": "you require further information, contact our office." },
+      { "orig": "If I had known about the closure, I would have taken another route.", "lead": "Had", "ans": "I known about the closure, I would have taken another route." },
+      { "orig": "If the proposal were to be accepted, the company would expand.", "lead": "Were", "ans": "the proposal to be accepted, the company would expand." },
+      { "orig": "Without her advice, I would have made the wrong decision.", "lead": "If it hadn't", "ans": "been for her advice, I would have made the wrong decision." }
+    ]
+  },
+
+  /* MODULE 9: Error Clinic */
+  {
+    "id": "mod9",
+    "type": "errorclinic",
+    "group": "Beyond Basics",
+    "kicker": "Module 9 · Clinical Analysis",
+    "title": "Error Clinic & Grammatical Control",
+    "intro": "16 sentences. Some are correct; others fail in form or communicative intention. Diagnose and repair them.",
+    "guide": [
+      "Decide whether each sentence is correct or flawed.",
+      "Identify the grammatical breakdown: unnecessary 'would' in if-clause, participle error, double negative, or clause mismatch.",
+      "Check your verdict and study the rationale."
+    ],
+    "items": [
+      { "s": "1. If I would have more money, I'd buy a better laptop.", "ok": false, "cor": "If I had more money, I'd buy a better laptop.", "exp": "Hypothetical condition clause uses past simple, not 'would'." },
+      { "s": "2. If she arrives late, we'll start without her.", "ok": true, "cor": "Correct as written.", "exp": "Standard first conditional for a real future possibility." },
+      { "s": "3. If we'd known about the discount, we would buy the tickets yesterday.", "ok": false, "cor": "If we'd known about the discount, we would have bought the tickets yesterday.", "exp": "Alternative past result requires would have + participle." },
+      { "s": "4. If he had went to bed earlier, he wouldn't be so tired now.", "ok": false, "cor": "If he had gone to bed earlier, he wouldn't be so tired now.", "exp": "Past participle 'gone' required after 'had', not 'went'." },
+      { "s": "5. Unless you don't leave now, you'll miss the bus.", "ok": false, "cor": "Unless you leave now, you'll miss the bus.", "exp": "Unless already includes negative meaning; avoid double negatives." },
+      { "s": "6. If my brother were more patient, he wouldn't have argued with the waiter yesterday.", "ok": true, "cor": "Correct as written.", "exp": "Mixed conditional: permanent trait influencing a past outcome." },
+      { "s": "7. If I will see him tomorrow, I'll give him your message.", "ok": false, "cor": "If I see him tomorrow, I'll give him your message.", "exp": "Present tense required in ordinary future if-clauses." },
+      { "s": "8. If you heat ice, it melts.", "ok": true, "cor": "Correct as written.", "exp": "Zero conditional for physical cause and effect." },
+      { "s": "9. If he had remembered his password, he could have logged in.", "ok": true, "cor": "Correct as written.", "exp": "Third conditional expressing past ability/opportunity." },
+      { "s": "10. If I knew about the meeting yesterday, I would have attended it.", "ok": false, "cor": "If I had known about the meeting yesterday, I would have attended it.", "exp": "Past counterfactual condition requires past perfect ('had known')." },
+      { "s": "11. If I were you, I wouldn't accept the offer.", "ok": true, "cor": "Correct as written.", "exp": "Subjunctive were in advice." },
+      { "s": "12. If I'd taken that job, I'd have more experience now.", "ok": true, "cor": "Correct as written.", "exp": "Mixed conditional: past action with present consequence." },
+      { "s": "13. If she had more time tomorrow, she will help us.", "ok": false, "cor": "If she had more time tomorrow, she would help us.", "exp": "Clause mismatch: hypothetical condition requires hypothetical result ('would')." },
+      { "s": "14. If I had realised you were coming, I would have prepare something.", "ok": false, "cor": "If I had realised you were coming, I would have prepared something.", "exp": "Past participle 'prepared' required after 'would have'." },
+      { "s": "15. Take an umbrella in case it rains.", "ok": true, "cor": "Correct as written.", "exp": "'In case' introduces a sensible precaution." },
+      { "s": "16. I wonder if she'll accept the invitation.", "ok": true, "cor": "Correct as written.", "exp": "'If' here introduces an indirect question meaning 'whether'; 'will' is valid." }
+    ]
+  },
+
+  /* MODULE 10: B2 First Exam Practice */
+  {
+    "id": "mod10",
+    "type": "exam10",
+    "group": "Exam & Application",
+    "kicker": "Module 10 · Exam Control",
+    "title": "B2 First-Style Practice",
+    "intro": "Cambridge B2 First key word transformations and open cloze.",
+    "guide": [
+      "Key Word Transformations: Complete the gap using 2 to 5 words, including the word in capitals.",
+      "Do not change the key word.",
+      "Open Cloze: Enter exactly one word per gap in the reflective text."
+    ],
+    "trans": [
+      { "orig": "I advise you to speak to the teacher.", "key": "WERE", "lead": "If", "tail": ", I'd speak to the teacher.", "ans": "I were you / I was you" },
+      { "orig": "You won't receive a refund if you don't have the receipt.", "key": "UNLESS", "lead": "You won't receive a refund", "tail": "the receipt.", "ans": "unless you have" },
+      { "orig": "I didn't know you were visiting, so I didn't prepare anything.", "key": "WOULD", "lead": "If I'd known you were visiting, I", "tail": "something.", "ans": "would have prepared" },
+      { "orig": "Without a car, I can't travel to work easily.", "key": "HAD", "lead": "If", "tail": ", I could travel to work easily.", "ans": "I had a car" },
+      { "orig": "I missed the train because I left home too late.", "key": "HAVE", "lead": "If I'd left home earlier, I", "tail": "the train.", "ans": "would not have missed / wouldn't have missed" },
+      { "orig": "You can use my computer, but you mustn't delete any files.", "key": "PROVIDED", "lead": "You can use my computer", "tail": "any files.", "ans": "provided you do not delete / provided that you don't delete" },
+      { "orig": "I didn't study geography at school, so I don't know much about the subject.", "key": "WOULD", "lead": "If I'd studied geography at school, I", "tail": "about the subject now.", "ans": "would know more" },
+      { "orig": "She is very shy, which is why she didn't introduce herself yesterday.", "key": "WERE", "lead": "If she", "tail": "shy, she would have introduced herself yesterday.", "ans": "were not so / weren't so" },
+      { "orig": "I suggest taking a jacket because it might get cold later.", "key": "CASE", "lead": "Take a jacket", "tail": "cold later.", "ans": "in case it gets" },
+      { "orig": "You must hurry or you will miss your flight.", "key": "OTHERWISE", "lead": "Hurry,", "tail": "your flight.", "ans": "otherwise you will miss" },
+      { "orig": "I won't change my decision, whether or not you complain.", "key": "EVEN", "lead": "I won't change my decision", "tail": "complain.", "ans": "even if you" },
+      { "orig": "I didn't charge my phone last night, so I can't use it now.", "key": "WOULD", "lead": "If I'd charged my phone last night, I", "tail": "use it now.", "ans": "would be able to" }
+    ],
+    "cloze": {
+      "gaps": ["would", "had", "will", "unless", "case", "were", "long", "if"],
+      "text": "When I was younger, I was offered the opportunity to spend a year abroad, but I decided not to go. Looking back, I often wonder how different my life (1) [would] be now if I had accepted the offer. If I (2) [had] gone, I might have learnt another language and met people from all over the world. These days, I've decided to look for similar opportunities. If I find a suitable programme, I (3) [will] definitely apply for it. However, I won't accept a place (4) [unless] I'm certain I can afford it. I'm also saving some money in (5) [case] I encounter unexpected expenses. My friends have been very supportive. One of them told me that if he (6) [were] in my position, he'd take the opportunity immediately. Another said she'd help me prepare the application as (7) [long] as I gave her enough notice. I'm determined to make the most of the opportunity this time, even (8) [if] things don't go exactly as planned."
+    }
+  },
+
+  /* MODULE 11: The Festival Rescue Simulation */
+  {
+    "id": "mod11",
+    "type": "festival11",
+    "group": "Exam & Application",
+    "kicker": "Module 11 · Communicative Application",
+    "title": "The Festival Rescue",
+    "intro": "You are the emergency adviser for a music festival taking place tomorrow. 3,000 visitors expected. Budget: £5,000.",
+    "guide": [
+      "Select contingency measures within your £5,000 limit.",
+      "Balance choices as new crisis updates are revealed.",
+      "Justify your plan: explain what will happen, what might happen, and what could have been prevented."
+    ],
+    "items": [
+      { "id": "cov", "name": "Covered area (protects from rain)", "cost": 2000 },
+      { "id": "gen", "name": "Backup generator (supplies power if main fails)", "cost": 1500 },
+      { "id": "act", "name": "Replacement headline act (standby performer)", "cost": 2000 },
+      { "id": "food", "name": "Extra food suppliers (increases variety/volume)", "cost": 1000 },
+      { "id": "bus", "name": "Extra buses (reduces transport queues)", "cost": 1000 }
+    ],
+    "revelations": [
+      { "title": "Update 1: Performer Crisis", "desc": "The main headliner never signed the contract and is refusing to appear. How could this have been avoided? What would you do now?", "model": "If the organisers had returned the contract on time, she would have confirmed. If I were you, I'd book the replacement act immediately." },
+      { "title": "Update 2: Weather & Power Warning", "desc": "Heavy squalls are predicted and the primary generator sputtered during soundcheck. What might happen if we do not act?", "model": "If the generator fails, the entire concert will stop. If it rains and we don't have a covered area, attendees will leave." },
+      { "title": "Update 3: Catering & Crowds", "desc": "Ticket sales surged to 5,000 overnight. Food stalls have supplies for only 2,000. How do you revise your plan?", "model": "If we don't hire extra food suppliers, people will complain. If we had an extra £1,000, we could arrange extra buses too." }
+    ]
+  },
+
+  /* MODULE 12: Final Assessment */
+  {
+    "id": "mod12",
+    "type": "assessment12",
+    "group": "Exam & Application",
+    "kicker": "Module 12 · Exit Assessment",
+    "title": "Final Assessment",
+    "intro": "Complete independently without consulting notes. Compare errors with Module 0.",
+    "guide": [
+      "Part 12A: Controlled construction.",
+      "Part 12B: Independent choice and production.",
+      "Review each response."
+    ],
+    "ex12A": [
+      { "id": "12a_1", "text": "1. If a plant __________ (not receive) enough sunlight, it often __________ (develop) poorly.", "ans": "doesn't receive; develops" },
+      { "id": "12a_2", "text": "2. If my appointment __________ (be) cancelled tomorrow, I __________ (go) into town instead.", "ans": "is; will go" },
+      { "id": "12a_3", "text": "3. If I __________ (have) a better memory, I __________ (find) learning vocabulary easier.", "ans": "had; would find" },
+      { "id": "12a_4", "text": "4. If we __________ (check) the opening hours yesterday, we __________ (not make) an unnecessary journey.", "ans": "had checked; wouldn't have made" },
+      { "id": "12a_5", "text": "5. If I __________ (choose) a different subject at university, I __________ (work) in a different field now.", "ans": "had chosen; would be working" },
+      { "id": "12a_6", "text": "6. If she __________ (be) more sociable in general, she __________ (introduce) herself to the other guests last night.", "ans": "were / was; would have introduced" }
+    ],
+    "ex12B": [
+      { "prompt": "1. I normally lose concentration when I work for too long without a break.", "model": "If I work for too long without a break, I normally lose concentration." },
+      { "prompt": "2. I may finish my assignment tonight. In that case, I intend to go out tomorrow.", "model": "If I finish my assignment tonight, I'll go out tomorrow." },
+      { "prompt": "3. I cannot afford a larger flat, but having one would give me space for a home office.", "model": "If I could afford a larger flat, I'd have space for a home office." },
+      { "prompt": "4. We forgot to reserve a table yesterday and had to wait an hour.", "model": "If we'd reserved a table yesterday, we wouldn't have had to wait an hour." },
+      { "prompt": "5. I did not attend an important training course last year, and I now lack the skills for a promotion.", "model": "If I'd attended the training course last year, I might have the skills necessary for a promotion now." },
+      { "prompt": "6. My colleague is generally careless, which contributed to her making an embarrassing mistake yesterday.", "model": "If my colleague weren't so careless, she might not have made that embarrassing mistake yesterday." }
+    ]
+  },
+
+  /* MODULE 13: Consolidation & Homework */
+  {
+    "id": "mod13",
+    "type": "homework13",
+    "group": "Exam & Application",
+    "kicker": "Module 13 · Mastery & Review",
+    "title": "Consolidation & Student Checklist",
+    "intro": "12 learning objectives checklist and spaced retrieval homework.",
+    "guide": [
+      "Review the 12 learning objectives. Check off each goal you can perform reliably.",
+      "Complete the spaced transformations in 13B.",
+      "Review the final teacher recommendation for ongoing practice."
+    ],
+    "checklist": [
+      "I can describe general consequences without confusing them with future predictions.",
+      "I can express real possibilities using appropriate present forms and modals.",
+      "I understand why past forms express hypothetical present or future situations.",
+      "I can distinguish an open possibility from a hypothetical one.",
+      "I can construct third conditionals using accurate past participles.",
+      "I can distinguish both common mixed conditional patterns.",
+      "I understand the differences between would, could and might in conditional results.",
+      "I can use unless, provided that, as long as, even if and in case appropriately.",
+      "I can recognise grammatically correct sentences that express the wrong intended meaning.",
+      "I can select appropriate conditionals independently when speaking and writing.",
+      "I can notice and correct my own errors.",
+      "I can still produce these structures accurately after several days without explicit practice."
+    ],
+    "hw13B": [
+      { "orig": "I don't have enough room at home to practise the drums.", "key": "HAD", "lead": "If", "tail": "at home, I could practise the drums.", "ans": "I had enough room" },
+      { "orig": "We didn't know the museum was free, so we bought tickets.", "key": "HAVE", "lead": "If we'd known the museum was free, we", "tail": "tickets.", "ans": "would not have bought / wouldn't have bought" },
+      { "orig": "I didn't take the opportunity to move abroad, so I still live here.", "key": "WOULD", "lead": "If I'd taken the opportunity to move abroad, I", "tail": "somewhere else now.", "ans": "would be living" },
+      { "orig": "You're welcome to stay, provided you help with the housework.", "key": "LONG", "lead": "You're welcome to stay", "tail": "with the housework.", "ans": "as long as you help" },
+      { "orig": "She is easily distracted, which is why she missed the announcement.", "key": "WERE", "lead": "If she", "tail": "easily distracted, she wouldn't have missed the announcement.", "ans": "were not so / weren't so" },
+      { "orig": "Take a photograph of the document because you might lose it.", "key": "CASE", "lead": "Take a photograph of the document", "tail": "it.", "ans": "in case you lose" },
+      { "orig": "We won't go ahead if we don't receive permission.", "key": "UNLESS", "lead": "We won't go ahead", "tail": "permission.", "ans": "unless we receive" },
+      { "orig": "I think you should tell him the truth.", "key": "WERE", "lead": "If", "tail": ", I'd tell him the truth.", "ans": "I were you / I was you" }
+    ]
+  }
+];
+
+/* Complete missing controlled-to-independent practice and repair ambiguous prompts. */
+const mod = n => PAGES.find(p=>p.id==='mod'+n);
+PAGES[0].teacher = 'Work through the modules at the student’s own pace. Use the zero, first, second, third and both mixed patterns as core material. Let the student attempt each task and compare with the answer key or model before offering help.';
+mod(0).guide[3]='Check individual responses; keep a note of recurring errors to revisit later.';
+mod(0).teacher='Ask for an independent attempt before showing answers. Note which conditional patterns need practice; compare them qualitatively with Module 12.';
+mod(0).ex0A[3].text="4. We missed the beginning of the film. If we __________ (leave) earlier yesterday, we __________ (not miss) it.";
+mod(0).ex0A[4].text="5. I turned down a job last year. If I __________ (accept) that job, I __________ (live) abroad now.";
+mod(0).ex0B[2].text='I cannot play the piano, but I would love to play my favourite songs.';
+mod(0).ex0B[2].model="If I could play the piano, I'd love to play my favourite songs.";
+mod(0).ex0A[2].text='3. I lack confidence. If I __________ (have) more confidence, I __________ (speak) English more often.';
+mod(3).ex3B=[
+ {prompt:'You might arrive late. In that case, call me. (Use an imperative.)',model:'If you arrive late, call me.'},
+ {prompt:'I may receive my salary tomorrow. Perhaps I will buy the tickets. (Use might.)',model:'If I receive my salary tomorrow, I might buy the tickets.'},
+ {prompt:'The hotel may offer free cancellation. That will make it possible to book now. (Use can.)',model:'If the hotel offers free cancellation, we can book now.'},
+ {prompt:'You might fail to wear protective glasses. You risk being injured. (Use could.)',model:"If you don't wear protective glasses, you could be injured."},
+ {prompt:'She may apologise. I intend to forgive her. (Use will.)',model:"If she apologises, I'll forgive her."},
+ {prompt:'The alarm may sound. Everyone is required to leave the building. (Use must.)',model:'If the alarm sounds, everyone must leave the building.'}
+];
+mod(4).ex4B=[
+ {prompt:'My flat has no balcony, so I cannot grow plants outside.',model:'If my flat had a balcony, I could grow plants outside.'},
+ {prompt:'I do not understand German, so I cannot read the original version.',model:'If I understood German, I could read the original version.'},
+ {prompt:'The city has very few cycle lanes, so not many people cycle to work.',model:'If the city had more cycle lanes, more people might cycle to work.'},
+ {prompt:'She lacks experience, so employers are reluctant to hire her.',model:'If she had more experience, employers would be more willing to hire her.'},
+ {prompt:'We live too far apart to meet regularly.',model:'If we lived closer together, we could meet regularly.'},
+ {prompt:'He spends too much time on social media, which is why he struggles to concentrate.',model:'If he spent less time on social media, he might find it easier to concentrate.'}
+];
+mod(5).practicePairs=[
+ ['getting a driving licence',"If I pass my test next week, I'll buy a car.","If I had a driving licence, I'd visit my friends more often."],
+ ['moving to a new school',"If I get a place at the new school, I'll buy the uniform.","If I moved to a new school, I'd be nervous at first."],
+ ['starting a band',"If we start a band this summer, we'll need somewhere to practise.","If I started a band, I'd play the guitar."],
+ ['winning a prize',"If I win the prize tomorrow, I'll celebrate with my family.","If I won a big prize, I'd probably travel abroad."],
+ ['learning another language',"If I enrol on the course, I'll study twice a week.","If I learnt another language, I'd have more opportunities."]
+];
+mod(6).ex6A[0].text='1. We got wet yesterday. If we __________ (check) the forecast, we __________ (take) an umbrella.';
+mod(6).ex6B=[
+ {prompt:'I did not charge my phone, so I could not call a taxi.',model:"If I'd charged my phone, I could have called a taxi."},
+ {prompt:'We did not realise admission was free, so we bought unnecessary tickets.',model:"If we'd realised admission was free, we wouldn't have bought unnecessary tickets."},
+ {prompt:'He failed to follow the instructions and damaged the equipment.',model:"If he'd followed the instructions, he might not have damaged the equipment."},
+ {prompt:'She turned down their offer and missed an excellent opportunity.',model:"If she hadn't turned down their offer, she wouldn't have missed an excellent opportunity."},
+ {prompt:'I was lucky to save the document before the computer crashed.',model:"If I hadn't saved the document before the computer crashed, I might have lost it."},
+ {prompt:'They did not compare prices, so they paid too much.',model:"If they'd compared prices, they might have paid less."}
+];
+mod(6).alexStory.reconstructions.splice(4,0,"If he'd caught the bus, he might have arrived at the office earlier.");
+mod(7).ex7A.push({id:'7a_5',text:'5. If I __________ (keep) my old phone, I could __________ (use) it as a spare now.',ans:'had kept; use'},{id:'7a_6',text:'6. They __________ (not be) lost now if they __________ (download) the map before leaving.',ans:"wouldn't be; had downloaded"});
+mod(7).ex7C.push({id:'7c_5',text:'5. If I __________ (not be) afraid of heights, I might __________ (join) you on the roller coaster yesterday.',ans:"weren't / wasn't; have joined"},{id:'7c_6',text:"6. If they __________ (know) how to swim, they could __________ (take part) in yesterday's competition.",ans:'knew; have taken part'});
+mod(7).ex7B=[
+ {prompt:'I did not study French at school. I cannot communicate with my French colleagues.',model:"If I'd studied French at school, I might be able to communicate with my French colleagues now."},
+ {prompt:'We moved to the city last year. We do not have a garden anymore.',model:"If we hadn't moved to the city last year, we'd still have a garden."},
+ {prompt:'She missed an important training session. She is struggling with the new software.',model:"If she hadn't missed the training session, she might not be struggling with the new software now."},
+ {prompt:'He forgot to set his alarm last night. He is not here now.',model:"If he'd set his alarm last night, he might be here now."},
+ {prompt:'I did not bring a jacket. I feel cold.',model:"If I'd brought a jacket, I wouldn't feel so cold."},
+ {prompt:'They spent all their savings last summer. They cannot afford a holiday this year.',model:"If they hadn't spent all their savings last summer, they might be able to afford a holiday this year."}
+];
+mod(7).ex7D=[
+ {prompt:'I am generally disorganised. Yesterday, I forgot to return an important phone call.',model:"If I were more organised, I wouldn't have forgotten to return the phone call yesterday."},
+ {prompt:'She is afraid of dogs. She refused to visit her friend’s house last weekend.',model:"If she weren't afraid of dogs, she would have visited her friend's house last weekend."},
+ {prompt:'He cannot drive. He was unable to collect us from the airport yesterday.',model:'If he could drive, he could have collected us from the airport yesterday.'},
+ {prompt:'I am not particularly adventurous. I turned down an unusual invitation last month.',model:'If I were more adventurous, I might have accepted that invitation last month.'},
+ {prompt:'My brother is very competitive. He argued with his friends after yesterday’s game.',model:"If my brother weren't so competitive, he might not have argued with his friends."},
+ {prompt:'We do not live near the coast. We could not join our friends at the beach yesterday.',model:'If we lived nearer the coast, we could have joined our friends at the beach yesterday.'}
+];
+mod(8).ex8A[1]={q:"2. I'll help you move house __________ I'm busy that weekend. (My help does not depend on my availability.)",ans:'even if',opts:['unless','even if','as long as'],exp:'Even if introduces a possible obstacle that will not change the result.'};
+mod(8).ex8A[2].q='3. Take a charger with you __________ your battery runs out later. (A precaution.)';
+mod(8).ex8A.push(
+ {q:'7. Students will receive a certificate __________ they complete all required assessments.',ans:'provided that',opts:['even if','provided that','unless']},
+ {q:"8. I'm going to apply for the job __________ my friend tries to discourage me.",ans:'even if',opts:['as long as','in case','even if'],exp:'The application will happen despite a possible obstacle.'},
+ {q:'9. Keep a copy of the receipt __________ you need to return the item later. (A precaution.)',ans:'in case',opts:['in case','unless','only if']},
+ {q:'10. You may enter this area __________ you have authorisation.',ans:'only if',opts:['unless','even if','only if']}
+);
+mod(8).ex8B=[
+ {prompt:"If you don't apologise, she won't forgive you. (Unless)",model:"Unless you apologise, she won't forgive you."},
+ {prompt:'You can stay at my house if you agree to follow the rules. (Provided)',model:'You can stay at my house provided that you agree to follow the rules.'},
+ {prompt:"Whether or not it rains, we're going camping. (Even if)",model:"We're going camping even if it rains."},
+ {prompt:'Take some cash because you might not be able to pay by card. (In case)',model:"Take some cash in case you can't pay by card."},
+ {prompt:"You must make a reservation, or you won't get a table. (Otherwise)",model:"You must make a reservation; otherwise, you won't get a table."},
+ {prompt:'Imagine that you discovered a hidden room in your house. What would you do? (Supposing)',model:'Supposing you discovered a hidden room in your house, what would you do?'}
+];
+mod(8).ex8E.push({orig:"Without my family's support, I wouldn't be able to continue studying.",lead:"If it weren't",ans:"for my family's support, I wouldn't be able to continue studying."});
+mod(9).items[9].s += ' (The speaker did not know about the meeting.)';
+mod(9).items[12].s += ' (The speaker is imagining a hypothetical situation.)';
+mod(9).meaningPractice=[
+ {prompt:"The speaker usually becomes tired after eating a large lunch. Rewrite: If I eat a large lunch, I'll get tired.", model:'If I eat a large lunch, I usually get tired.'},
+ {prompt:"The speaker is making a definite plan for tomorrow. Rewrite: If I saw Daniel tomorrow, I'd speak to him.", model:"If I see Daniel tomorrow, I'll speak to him."},
+ {prompt:"The speaker cannot speak Spanish and imagines possessing that ability. Rewrite: If I learn Spanish, I'll be able to work in Madrid.", model:"If I spoke Spanish, I'd be able to work in Madrid."},
+ {prompt:"The speaker wants to explain how yesterday's mistake is affecting them now. Rewrite: If I'd saved my document, I wouldn't have lost my work yesterday.", model:"If I'd saved my document yesterday, I'd still have my work now."},
+ {prompt:"The speaker is generally impatient, which contributed to a specific mistake yesterday. Rewrite: If I hadn't been impatient yesterday, I wouldn't have made that mistake.", model:"If I were less impatient, I wouldn't have made that mistake yesterday."},
+ {prompt:"Both the condition and result occurred yesterday. Rewrite: If I'd taken a taxi, I'd be at the airport now.", model:"If I'd taken a taxi yesterday, I'd have arrived at the airport in time."}
+];
+mod(10).trans[0].ans='I were you';
+mod(10).trans[5].ans="provided you do not delete / provided you don't delete";
+mod(13).hw13B[7].ans='I were you';
+mod(11).intro='You are organising tomorrow’s music festival. Select measures, explain your choices and revise your plan when new information arrives.';
+mod(11).guide=['Make a provisional spending plan within £5,000 and justify it using conditional language.','Save each plan before revealing the next update. Revise allocations if circumstances change.','Present and review a final recommendation. Include future possibilities, hypothetical alternatives and past decisions with present consequences.'];
+mod(11).revelations=[
+ {title:'Update 1 — The headline act has cancelled',desc:'The organisers failed to return the signed contract by the deadline, so the performer accepted another booking. A replacement act is available for £2,000.'},
+ {title:'Update 2 — Forecast and attendance change',desc:'The forecast is now dry, but 4,500 visitors are expected. Current food and transport arrangements may lead to long queues. The generator is still unreliable.'}
+];
+mod(11).finalModel="I would allocate £4,500 to the replacement performer, backup generator and extra food suppliers. If organisers fail to provide adequate facilities, visitors often become frustrated. If the main generator fails, the performances can continue. If we don't arrange additional buses, some visitors might experience long queues. If we had another £500, we could arrange the extra buses as well. If the organisers had returned the contract on time, the performer might not have cancelled. If they'd confirmed the performance earlier, we might have £2,000 more available now. If the organisers were generally more organised, they might not have missed the contract deadline.";
+mod(12).intro='Complete independently without consulting notes. Compare the types of errors you make here with your initial diagnostic.';
+mod(12).guide=['12A: Complete each sentence, then check both clauses.','12B: Select and produce the appropriate conditional independently.','12C: Explain each speaker’s intended meaning and time relationship.'];
+mod(12).ex12A[3].text="4. We made an unnecessary journey yesterday. If we __________ (check) the opening hours, we __________ (not make) it.";
+mod(12).ex12A[4].text="5. I regret my choice of university subject. If I __________ (choose) a different subject, I __________ (work) in a different field now.";
+mod(12).ex12A[2].text='3. I have a poor memory. If I __________ (have) a better memory, I __________ (find) learning vocabulary easier.';
+mod(12).ex12C=[
+ {prompt:"If I have time, I'll help.",model:'An open present or future condition and a future consequence; an offer depending on availability.'},
+ {prompt:"If I had time, I'd help.",model:'An imagined present condition and present or future consequence; the speaker imagines being available.'},
+ {prompt:"If I'd had time, I'd have helped.",model:'An imagined past condition and past consequence; the speaker was unable to help previously.'},
+ {prompt:"If I'd helped yesterday, you'd have less work to do now.",model:'Past condition, present consequence: earlier help would have reduced the workload now.'},
+ {prompt:"If I were more helpful in general, I'd have offered to help yesterday.",model:'An enduring characteristic and past consequence: a different attitude would have changed yesterday’s behaviour.'}
+];
+mod(13).intro='Learning-objectives checklist and spaced retrieval homework.';
+mod(13).journalModel="If I have a particularly busy week, I usually find it difficult to exercise. If I finish everything on Friday, I'll go for a walk on Saturday. If I had more control over my schedule, I'd feel less stressed. Yesterday, I forgot an important deadline. If I'd written it in my diary, I wouldn't have missed it. If I'd completed the task yesterday, I'd be able to relax this evening. If I were better at planning ahead, I probably wouldn't have made so many mistakes this week.";
+
+const REFERENCE = [
+  {
+    "id": "perspectives",
+    "title": "Core Conditional Patterns",
+    "html": "<h2>Core Patterns at a Glance</h2><div class=\"table-wrap\"><table><thead><tr><th>Conditional</th><th>Condition</th><th>Consequence</th><th>Main Purpose</th></tr></thead><tbody><tr><td><strong>Zero</strong></td><td>Present simple</td><td>Present simple</td><td>General truths, routines and physical laws.</td></tr><tr><td><strong>First</strong></td><td>Present simple</td><td>Will / can / might + base</td><td>Open possibilities and realistic future plans.</td></tr><tr><td><strong>Second</strong></td><td>Past simple</td><td>Would / could / might + base</td><td>Hypothetical present or remote future.</td></tr><tr><td><strong>Third</strong></td><td>Past perfect</td><td>Would have + participle</td><td>Alternative past counterfactuals.</td></tr><tr><td><strong>Mixed 1</strong></td><td>Past perfect</td><td>Would + base form</td><td>Past event with a present consequence.</td></tr><tr><td><strong>Mixed 2</strong></td><td>Past simple</td><td>Would have + participle</td><td>General trait/state with a past result.</td></tr></tbody></table></div>"
+  },
+  {
+    "id": "conjunctions",
+    "title": "Conjunctions: Unless, Provided that, In case",
+    "html": "<h2>Conditional Conjunctions</h2><ul><li><strong>Unless:</strong> Means <em>if not</em> / <em>except if</em> (e.g. <em>Unless you leave now, you'll be late</em>). Never follow with an unnecessary negative.</li><li><strong>In case:</strong> Expresses precaution beforehand (e.g. <em>Take an umbrella in case it rains</em>), unlike <em>if</em> which waits for the condition.</li><li><strong>Provided (that) / As long as:</strong> Emphasises a required restriction or permission.</li><li><strong>Even if:</strong> The consequence persists despite the condition.</li></ul>"
+  },
+  {
+    "id": "modals",
+    "title": "Modals in Result Clauses",
+    "html": "<h2>Result Clause Nuance</h2><ul><li><strong>will / would:</strong> Definite expectation or intention.</li><li><strong>can / could:</strong> Ability, opportunity or theoretical possibility.</li><li><strong>might / might have:</strong> Uncertain consequence.</li><li><strong>should have:</strong> Advisability or unfulfilled expectation.</li></ul>"
+  }
+];
+
+const REFERENCE_FOR_PAGE = {
+  "home": "perspectives",
+  "mod0": "perspectives",
+  "mod1": "perspectives",
+  "mod2": "perspectives",
+  "mod3": "modals",
+  "mod4": "perspectives",
+  "mod5": "perspectives",
+  "mod6": "perspectives",
+  "mod7": "perspectives",
+  "mod8": "conjunctions",
+  "mod9": "conjunctions",
+  "mod10": "conjunctions",
+  "mod11": "modals",
+  "mod12": "perspectives",
+  "mod13": "perspectives"
+};
+
+/* =======================================================================
+   02 / ENGINE & PERSISTENCE
+   ======================================================================= */
+const $ = id => document.getElementById(id);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const profile = 'editorial';
+
+const key = CONFIG.storageId + ':state:v1', prefKey = CONFIG.storageId + ':display:v1';
+function readStorage(k) { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch { return null; } }
+function writeStorage(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
+
+let states = CONFIG.persistProgress ? (readStorage(key) || {}) : {},
+    prefs = readStorage(prefKey) || {},
+    page = 0,
+    teacher = false,
+    scale = Number(prefs.scale) || 100,
+    guideOpen = {};
+
+// Preserve previous text responses if this version replaces a running presentation.
+for (const [moduleId,old] of Object.entries(states)) {
+  if (!old || typeof old!=='object') continue;
+  const add=(id,v)=>{if(v!==undefined && v!==null){old.responses??={};old.responses[id]??={values:[v]};}};
+  if(moduleId==='mod10'){
+    for(const [i,v] of Object.entries(old.transAnswers||{})) add('trans-'+(Number(i)+1),v);
+    for(const [i,v] of Object.entries(old.clozeInputs||{})) add('cloze-'+i,v);
+  }
+  if(moduleId==='mod13') for(const [i,v] of Object.entries(old.hwAnswers||{})) add('hw-'+(Number(i)+1),v);
+  if(moduleId==='mod5') for(const [i,v] of Object.entries(old.choices||{})) add('5a-'+i,v);
+  if(moduleId==='mod8') for(const [i,v] of Object.entries(old.choices8A||{})) if(i!=='1') add('8a-'+(Number(i)+1),v);
+  for(const k of ['scoresA','scoresB','transAnswers','clozeInputs','hwAnswers','choices','choices8A']) delete old[k];
+}
+
+const clamp = (n, min, max) => Math.min(max, Math.max(min, n));
+const pageData = () => PAGES[page];
+function state() { return states[pageData().id] ??= {}; }
+function save() { if (CONFIG.persistProgress) writeStorage(key, states); }
+function savePrefs() { prefs = { scale, profile, theme }; writeStorage(prefKey, prefs); }
+
+const THEMES = [
+  { id: 'paper-light', name: 'Paper Light', bg: '#f7f5ee', ink: '#232d2b', border: '#c9cfc4' },
+  { id: 'pure-white', name: 'Pure White', bg: '#ffffff', ink: '#171d20', border: '#a8b2b1' },
+  { id: 'warm-cream', name: 'Warm Cream', bg: '#f3eddf', ink: '#30271e', border: '#c4b8a4' },
+  { id: 'soft-mint', name: 'Soft Mint', bg: '#eaf4ef', ink: '#182e27', border: '#a6c1b3' },
+  { id: 'slate-dark', name: 'Slate Dark', bg: '#111827', ink: '#f1f5f9', border: '#607086' },
+  { id: 'high-contrast', name: 'High Contrast', bg: '#000000', ink: '#ffffff', border: '#ffe600' }
+];
+
+let theme = THEMES.some(t => t.id === prefs.theme) ? prefs.theme : 'paper-light',
+    themeOpen = false,
+    themeTransition = null;
+
+function themeLabel() { return THEMES.find(t => t.id === theme).name; }
+function syncTheme() {
+  document.documentElement.dataset.theme = theme;
+  document.querySelectorAll('[data-action="themes"]').forEach(b => {
+    b.title = 'Colour theme: ' + themeLabel();
+    b.setAttribute('aria-label', (themeOpen ? 'Hide' : 'Choose') + ' colour theme; current: ' + themeLabel());
+    b.setAttribute('aria-expanded', String(themeOpen));
+  });
+  document.querySelectorAll('[data-theme-choice]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.themeChoice === theme)));
+}
+
+function setTheme(id) {
+  if (!THEMES.some(t => t.id === id)) return;
+  theme = id;
+  syncTheme();
+  savePrefs();
+  announce('Theme: ' + themeLabel());
+}
+
+function themeControl() {
+  return `<div class="theme-inline" id="theme-inline"><button class="theme-toggle" data-action="themes" aria-controls="theme-options" aria-expanded="false" title="Colour theme" aria-label="Choose colour theme"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18h1.2a1.8 1.8 0 0 0 1.3-3.1 1.8 1.8 0 0 1 1.3-3.1H18a3 3 0 0 0 3-3A9 9 0 0 0 12 3Z"/><circle cx="7.6" cy="10" r=".8" fill="currentColor"/><circle cx="10.5" cy="6.8" r=".8" fill="currentColor"/><circle cx="15" cy="7.5" r=".8" fill="currentColor"/><circle cx="17.8" cy="11" r=".8" fill="currentColor"/></svg></button><div class="theme-swap">${sizeControls()}<div class="theme-strip" id="theme-options" role="group" aria-label="Colour and contrast themes" hidden>${THEMES.map(t => `<button class="theme-chip" data-theme-choice="${t.id}" title="${esc(t.name)}" aria-label="${esc(t.name)}" aria-pressed="${theme === t.id}" style="--swatch-bg:${t.bg};--swatch-ink:${t.ink};--swatch-border:${t.border}"><span class="theme-mini" aria-hidden="true">Aa</span></button>`).join('')}</div></div></div>`;
+}
+
+let toolbarObserver = null;
+function fitToolbar() {
+  const bar = document.querySelector('#app-header .topbar');
+  if (!bar) return;
+  const tools = bar.querySelector('.tools');
+  if (!tools) return;
+  const cs = getComputedStyle(bar), w = bar.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+  if (w <= 0) return;
+  bar.dataset.fit = w >= 880 ? 'wide' : w >= 560 ? 'normal' : w >= 380 ? 'compact' : 'tight';
+  const brand = bar.querySelector('.brand');
+  const needed = brand.getBoundingClientRect().width + tools.getBoundingClientRect().width + 12;
+  brand.style.display = (w >= needed && w >= 540) ? 'block' : 'none';
+}
+
+function watchToolbar() {
+  if (toolbarObserver) toolbarObserver.disconnect();
+  const bar = document.querySelector('#app-header .topbar');
+  if (!bar) return;
+  fitToolbar();
+  if (typeof ResizeObserver === 'function') {
+    toolbarObserver = new ResizeObserver(fitToolbar);
+    toolbarObserver.observe(bar);
+  }
+}
+window.addEventListener('resize', fitToolbar);
+
+function setThemeOpen(open, returnFocus = false) {
+  if (themeTransition) { themeTransition.cancel(); themeTransition = null; }
+  themeOpen = !!open;
+  const strip = $('theme-options'), toggle = document.querySelector('[data-action="themes"]');
+  if (!strip || !toggle) return;
+  const tools = toggle.closest('.tools'), sizes = tools.querySelector('.theme-swap .size-controls');
+  tools.classList.toggle('palette-open', themeOpen);
+  strip.hidden = !themeOpen;
+  sizes.hidden = themeOpen;
+  syncTheme();
+  fitToolbar();
+  if (returnFocus) toggle.focus({ preventScroll: true });
+}
+
+function openThemes() {
+  const next = !themeOpen, old = document.querySelector(next ? '#theme-inline .size-controls' : '#theme-options');
+  if (themeTransition || !old?.animate || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    setThemeOpen(next);
+    return;
+  }
+  const animation = old.animate([{ opacity: 1, transform: 'translateX(0)' }, { opacity: 0, transform: 'translateX(-8px)' }], { duration: 75, easing: 'ease-in', fill: 'forwards' });
+  themeTransition = animation;
+  animation.finished.then(() => {
+    if (themeTransition === animation) {
+      themeTransition = null;
+      animation.cancel();
+      setThemeOpen(next);
+    }
+  }).catch(() => {});
+}
+
+document.addEventListener('pointerdown', e => { if ((themeOpen || themeTransition) && !e.target.closest('#theme-inline')) setThemeOpen(false); });
+document.addEventListener('focusin', e => { if ((themeOpen || themeTransition) && !e.target.closest('#theme-inline')) setThemeOpen(false); });
+syncTheme();
+
+function announce(t) { $('announcement').textContent = t; }
+function groups() { return [...new Set(PAGES.map(p => p.group))]; }
+function setScale(n) {
+  scale = clamp(Math.round(n), 80, 160);
+  document.documentElement.style.setProperty('--scale', String(scale / 100));
+  document.documentElement.style.setProperty('--size', 'max(16px, calc(var(--reading-base, 24px) * ' + (scale / 100) + '))');
+  document.querySelectorAll('[data-size-value]').forEach(x => x.textContent = scale + '%');
+  document.querySelectorAll('[data-size="down"]').forEach(x => x.disabled = scale <= 80);
+  document.querySelectorAll('[data-size="up"]').forEach(x => x.disabled = scale >= 160);
+  savePrefs();
+}
+
+function sizeControls() {
+  return `<div class="size-controls" role="group" aria-label="Text size"><button data-size="down" aria-label="Decrease text size">A−</button><button class="size-value" data-size="reset" data-size-value aria-label="Restore default text size" title="Restore default text size">${scale}%</button><button data-size="up" aria-label="Increase text size">A+</button></div>`;
+}
+
+const TOOL_ICONS = {
+  contents: '<rect x="3" y="4" width="18" height="16" rx="1"/><path d="M9 4v16M12 9h6M12 13h6"/>',
+  reference: '<path d="M12 6C9 3 5 3 2 4v15c4-1 7 0 10 2 3-2 6-3 10-2V4c-3-1-7-1-10 2Zm0 0v15"/>',
+  teacher: '<rect x="3" y="3" width="18" height="14" rx="1"/><path d="M8 21h8M12 17v4M7 8h10M7 12h6"/>',
+  fullscreen: '<path d="M8 3H3v5M16 3h5v5M21 16v5h-5M8 21H3v-5"/>',
+  exitfullscreen: '<path d="M3 8h5V3M21 8h-5V3M16 21v-5h5M8 21v-5H3"/>'
+};
+function toolIcon(id) { return `<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${TOOL_ICONS[id]}</svg>`; }
+function toolLabel(id, label) { return toolIcon(id) + `<span class="tool-label">${label}</span>`; }
+
+function syncFullscreen() {
+  const b = document.querySelector('#app-header [data-action="fullscreen"]');
+  if (!b) return;
+  const active = !!document.fullscreenElement;
+  b.innerHTML = toolIcon(active ? 'exitfullscreen' : 'fullscreen');
+  b.title = active ? 'Exit full screen' : 'Full screen';
+}
+document.addEventListener('fullscreenchange', syncFullscreen);
+
+function buildChrome() {
+  const h = $('app-header');
+  h.innerHTML = `<div class="topbar"><span class="brand">${esc(CONFIG.brand.toUpperCase())}</span><div class="tools"><button id="menu-toggle" class="tool-compact" data-action="contents" aria-controls="contents-drawer" aria-expanded="${menuOpen}" title="Contents" aria-label="Contents">${toolLabel('contents', 'Contents')}</button>${themeControl()}<button class="tool-compact utility-tool" data-action="reference" aria-haspopup="dialog" title="Reference" aria-label="Reference">${toolLabel('reference', 'Reference')}</button><button class="tool-compact utility-tool" data-action="teacher" title="Teacher guidance" aria-label="Teacher guidance">${toolLabel('teacher', 'Teacher')}</button><button class="tool-compact utility-tool fullscreen-icon" data-action="fullscreen" title="Full screen" aria-label="Full screen" ${document.fullscreenEnabled ? '' : 'hidden'}>${toolIcon('fullscreen')}</button></div></div><div class="progress"><div id="progress"></div></div>`;
+  setScale(scale);
+  setThemeOpen(false);
+  syncFullscreen();
+  watchToolbar();
+}
+
+function updateChrome() {
+  document.querySelector('[data-action=teacher]')?.setAttribute('aria-pressed',String(teacher));
+  const progress = $('progress');
+  if (progress) progress.style.width = ((page + 1) / PAGES.length * 100) + '%';
+  $('app-footer').innerHTML = `<button data-action="prev" aria-keyshortcuts="ArrowLeft" ${page === 0 ? 'disabled' : ''}>← Previous</button><span class="position">${page + 1} / ${PAGES.length}<span class="shortcut">← / → to navigate</span></span><button class="primary next" data-action="next" aria-keyshortcuts="ArrowRight" ${page === PAGES.length - 1 ? 'disabled' : ''}>Next →</button>`;
+  setScale(scale);
+  syncMenu();
+}
+
+function go(id) {
+  const n = typeof id === 'number' ? id : PAGES.findIndex(p => p.id === id);
+  if (n < 0 || n >= PAGES.length) return;
+  page = n;
+  if (!wideMenu.matches) setMenu(false);
+  setThemeOpen(false);
+  render();
+  $('main').focus({ preventScroll: true });
+  window.scrollTo({ top: 0, behavior: 'instant' });
+}
+
+function resetStage() {
+  if (!confirm('Reset current activity progress?')) return;
+  delete states[pageData().id];
+  delete guideOpen[pageData().id];
+  save();
+  render();
+  announce('Activity reset');
+}
+
+function resetAll() {
+  if (!confirm('Reset the entire course, including answers and checklist?')) return;
+  states = {};
+  guideOpen = {};
+  teacher = false;
+  save();
+  go(0);
+  announce('Lesson reset');
+}
+
+/* Sidebar dock/overlay handling */
+const wideMenu = matchMedia('(min-width:901px)');
+let menuOpen = false, lastMenuPage = null;
+
+function buildMenu() {
+  const d = $('contents-drawer');
+  d.innerHTML = `<div class="drawer-head"><div><div class="drawer-brand">${esc(CONFIG.brand)}</div><strong id="contents-title">${esc(CONFIG.title)}</strong></div><button class="drawer-close" data-action="close-contents" aria-label="Close contents">Close</button></div><div class="drawer-scroll">${CONFIG.collectionLinks?.length ? `<nav class="drawer-collection" aria-label="Teaching resources"><div class="drawer-label">Collection</div>${CONFIG.collectionLinks.map(x => `<a class="drawer-link" href="${esc(x.href)}">${esc(x.title)}</a>`).join('')}</nav>` : ''}<div class="drawer-label">Modules</div><nav aria-label="Lesson sections">${groups().map(g => `<details data-menu-group="${esc(g)}" open><summary>${esc(g)}</summary>${PAGES.filter(p => p.group === g).map(p => `<button class="drawer-link" data-go="${esc(p.id)}"><span class="drawer-number">${String(PAGES.indexOf(p)).padStart(2, '0')}</span>${esc(p.title)}</button>`).join('')}</details>`).join('')}</nav><div class="drawer-actions"><button data-action="reset-stage">Reset current module</button><button data-action="reset-all">Reset entire course</button></div></div><div class="drawer-count" id="drawer-count"></div>`;
+}
+
+function syncMenu() {
+  const d = $('contents-drawer');
+  if (!$('drawer-count')) return;
+  const id = pageData().id;
+  lastMenuPage = id;
+  d.querySelectorAll('.drawer-link').forEach(b => {
+    if (b.dataset.go === id) b.setAttribute('aria-current', 'step');
+    else b.removeAttribute('aria-current');
+  });
+  $('drawer-count').textContent = `Module ${page} / ${PAGES.length - 1}`;
+}
+
+function setMenu(open, returnFocus = false) {
+  menuOpen = !!open;
+  const d = $('contents-drawer'), modal = open && !wideMenu.matches;
+  document.documentElement.classList.toggle('menu-open', open);
+  $('contents-shade').hidden = !modal;
+  const b = $('menu-toggle');
+  if (b) {
+    b.setAttribute('aria-expanded', String(open));
+    b.title = open ? 'Hide contents' : 'Show contents';
+    b.setAttribute('aria-label', b.title);
+  }
+  ['app-header', 'main', 'app-footer'].forEach(id => {
+    const el = $(id);
+    if (el) el.inert = modal;
+  });
+  if (modal) {
+    d.setAttribute('role', 'dialog');
+    d.setAttribute('aria-modal', 'true');
+    d.querySelector('.drawer-close')?.focus({ preventScroll: true });
+  } else {
+    d.removeAttribute('role');
+    d.removeAttribute('aria-modal');
+  }
+  if (!open && returnFocus) b?.focus({ preventScroll: true });
+  if (open) syncMenu();
+  setTimeout(fitToolbar, 250);
+}
+
+$('contents-shade').addEventListener('click', () => setMenu(false, true));
+if (wideMenu.addEventListener) wideMenu.addEventListener('change', () => setMenu(wideMenu.matches));
+
+/* Reference modal */
+let referenceReturnFocus = null;
+function renderReference(id) {
+  const entry = REFERENCE.find(x => x.id === id) || REFERENCE[0];
+  if (!entry) return;
+  $('refTopic').value = entry.id;
+  $('refBody').innerHTML = entry.html;
+  $('refBody').scrollTop = 0;
+}
+
+function openReference(id = REFERENCE_FOR_PAGE[pageData().id]) {
+  const d = $('referenceDialog');
+  renderReference(id);
+  if (!d.open) {
+    referenceReturnFocus = document.activeElement;
+    d.showModal();
+    $('refTopic').focus();
+  }
+}
+$('refTopic').innerHTML = REFERENCE.map(x => `<option value="${esc(x.id)}">${esc(x.title)}</option>`).join('');
+$('refTopic').addEventListener('change', e => renderReference(e.target.value));
+$('referenceDialog').addEventListener('close', () => { if (referenceReturnFocus?.isConnected) referenceReturnFocus.focus({ preventScroll: true }); });
+
+/* =======================================================================
+   03 / COMPONENT RENDERERS
+   ======================================================================= */
+const head = d => `<div class="lesson-head screenhead"><div class="meta-line">${esc(d.kicker || d.group)}</div><h1>${esc(d.title)}</h1>${d.intro ? `<p class="instruction">${esc(d.intro)}</p>` : ''}</div>`;
+function teacherNote(d) {
+  return d.teacher ? `<aside class="teacher-note" ${teacher ? '' : 'hidden'}><strong>Teacher Guidance</strong><p>${esc(d.teacher)}</p></aside>` : '';
+}
+function guide(d) {
+  if (!d.guide) return '';
+  const open = guideOpen[d.id] ?? !matchMedia('(max-width:700px)').matches;
+  return `<div class="guide-common"><div class="compact-row spread-row"><h2 class="guide-title">How to work through this section</h2><button class="quiet-btn" data-action="guide" aria-expanded="${open}">${open ? 'Hide instructions' : 'Show instructions'}</button></div><div ${open ? '' : 'hidden'}><ol>${d.guide.map(x => `<li>${esc(x)}</li>`).join('')}</ol></div></div>`;
+}
+
+/* Shared exercise engine. One saved response per question; no aggregate marks. */
+const questionBank = new Map();
+const answerState = (s, id) => ((s.responses ??= {})[id] ??= { values: [] });
+const tidy = v => String(v ?? '').trim().replace(/[‘’]/g, "'").replace(/\s+/g, ' ');
+function expand(v) {
+  return tidy(v).toLowerCase()
+    .replace(/\bwon't\b/g, 'will not').replace(/\bcan't\b/g, 'cannot')
+    .replace(/\bcannot\b/g, 'can not')
+    .replace(/\b(don|doesn|didn|isn|aren|wasn|weren|hadn|hasn|haven|wouldn|couldn|shouldn|mightn|mustn)\'t\b/g, (_, x) => x.slice(0,-1)+' not')
+    .replace(/\b(\w+)'ll\b/g, '$1 will').replace(/\b(\w+)'re\b/g, '$1 are')
+    .replace(/\b(\w+)'ve\b/g, '$1 have').replace(/\bi'm\b/g, 'i am')
+    .replace(/\b(\w+)'d (?=have\b)/g, '$1 would ')
+    .replace(/[.!?]+$/, '').trim();
+}
+function normalGap(v, expected = '') {
+  let a = expand(v);
+  // A contraction can be entered in a slot following its printed subject.
+  if (/^'ll\b/.test(a)) a = a.replace(/^'ll\b/, 'will');
+  if (/^'d\b/.test(a)) a = a.replace(/^'d\b/, /^had\b/.test(expand(expected)) ? 'had' : 'would');
+  return a;
+}
+const alternatives = v => String(v).split(/\s+\/\s+/).map(tidy);
+const sameAnswer = (value, accepts) => accepts.some(a => normalGap(value,a) === normalGap(a,a));
+const wordCount = v => expand(v).match(/[\p{L}\p{N}]+(?:[-'][\p{L}\p{N}]+)*/gu)?.length || 0;
+const modelText = spec => spec.model ?? spec.fields.map(f => f.accept?.join(' / ') ?? '').filter(Boolean).join(' · ');
+function register(spec) { questionBank.set(spec.id, spec); return spec; }
+function marksFor(spec,r) {
+  return spec.fields.map((f,i)=>{
+    const val = tidy(r.values[i]);
+    if (f.optional && !val) return null;
+    if (!val) return 'missing';
+    if (!f.accept) return null;
+    if (spec.key && f.kind !== 'select') {
+      const words = expand(val).toUpperCase().match(/[\p{L}\p{N}]+(?:[-'][\p{L}\p{N}]+)*/gu) || [];
+      if (wordCount(val) < 2 || wordCount(val) > 5 || !words.includes(spec.key.toUpperCase())) return 'wrong';
+    }
+    if (spec.oneWord && wordCount(val) !== 1) return 'wrong';
+    return sameAnswer(val,f.accept) ? 'right' : 'wrong';
+  });
+}
+function checkQuestion(spec, r) {
+  r.checked = true; r.review = null;
+  r.marks = marksFor(spec,r);
+  if (spec.free && tidy(r.values[0])) {
+    r.show = true;
+    if (spec.model && expand(r.values[0]) === expand(spec.model)) r.review = 'right';
+  }
+  if (spec.clinic) {
+    // The correction is a separate, open-ended task, not part of the verdict.
+    r.marks[1] = null;
+    if (tidy(r.values[0])) r.show = true;
+    if (!spec.ok && r.values[0] === 'Contains an error') {
+      if (!tidy(r.values[1])) r.marks[1] = 'missing';
+      else if (expand(r.values[1]) === expand(spec.correction)) { r.marks[1] = 'right'; r.review = 'right'; }
+    }
+  }
+}
+function statusFor(spec,r) {
+  if (!r.checked && !r.review) return ['', ''];
+  const marks = r.marks || [];
+  if (r.review === 'wrong' || marks.includes('wrong')) return ['wrong', spec.clinic && marks[0] === 'wrong' ? 'Incorrect diagnosis.' : 'Incorrect — revise your answer.'];
+  if (marks.includes('missing')) return ['missing', 'Complete the unanswered part before checking.'];
+  if (spec.free || (spec.clinic && !spec.ok && r.values[0] === 'Contains an error')) {
+    if (r.review === 'right') return ['right', 'Correct.'];
+    return ['review', 'Compare your response with the model, then mark it correct or incorrect.'];
+  }
+  return ['right','Correct.'];
+}
+const marker = (mark) => mark === 'right' ? '✓' : mark === 'wrong' ? '✗' : mark === 'missing' ? '–' : '';
+const markLabel = mark => mark === 'right' ? 'Correct' : mark === 'wrong' ? 'Incorrect' : mark === 'missing' ? 'Unanswered' : '';
+function fieldHTML(spec,r,i,inline=false) {
+  const f = spec.fields[i], current = r.values[i] ?? '', mark = r.marks?.[i];
+  const id = 'field-'+spec.id+'-'+i;
+  const label = f.label || (spec.fields.length > 1 ? 'Gap '+(i+1) : 'Your answer');
+  const attrs = `id="${id}" data-q="${esc(spec.id)}" data-field="${i}" aria-label="${esc(label)}" aria-invalid="${mark==='wrong'}" aria-describedby="mark-${id}" class="answer-field ${mark || ''}"`;
+  let input;
+  if (f.kind === 'textarea') input = `<label class="field-label" for="${id}">${esc(label)}</label><textarea ${attrs} rows="${f.rows || 3}" placeholder="Write your answer here…">${esc(current)}</textarea>`;
+  else if (f.kind === 'select') input = `<select ${attrs}><option value="">Choose…</option>${f.opts.map(x=>`<option value="${esc(x)}" ${current===x?'selected':''}>${esc(x)}</option>`).join('')}</select>`;
+  else {
+    const n = Math.max(6, Math.min(28, Math.max(...(f.accept || ['']).slice(0,2).map(x=>x.length))+2));
+    input = `<input ${attrs} type="text" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="…" style="--gap-width:${n+1}ch" value="${esc(current)}">`;
+  }
+  return `<${inline?'span':'div'} class="answer-field-wrap ${inline?'inline-field':'block-field'}">${input}<span class="field-mark ${mark || ''}" id="mark-${id}" title="${markLabel(mark)}" aria-label="${markLabel(mark)}">${marker(mark)}</span></${inline?'span':'div'}>`;
+}
+function statusHTML(spec,r) {
+  const [kind,msg] = statusFor(spec,r);
+  return `<div class="answer-status ${kind}" id="status-${spec.id}" role="status" ${msg?'':'hidden'}>${esc(msg)}</div>`;
+}
+function answerHTML(spec,r) {
+  const show = !!r.show;
+  const review = (spec.free && tidy(r.values[0])) || (spec.clinic && !spec.ok && r.values[0]==='Contains an error' && tidy(r.values[1]));
+  const keyText = modelText(spec);
+  return `<div class="answer-box" id="model-${spec.id}" ${show?'':'hidden'}>
+    <strong>${spec.free?'Model answer / guidance':'Answer'}</strong>
+    <div class="model-text">${esc(keyText)}</div>
+    ${spec.explanation?`<p class="subtle">${esc(spec.explanation)}</p>`:''}
+    ${review?`<div class="review-actions"><p class="subtle">Does your answer express the intended meaning accurately? Other valid wording is possible.</p><div class="actions"><button data-action="answer-review" data-q="${spec.id}" data-val="right" aria-pressed="${r.review==='right'}">✓ Correct</button><button data-action="answer-review" data-q="${spec.id}" data-val="wrong" aria-pressed="${r.review==='wrong'}">✗ Incorrect</button></div></div>`:''}
+  </div>`;
+}
+function renderQuestion(s,spec) {
+  register(spec);
+  const r = answerState(s,spec.id);
+  let body = '', i = 0;
+  if (spec.inline) {
+    body = esc(spec.prompt).replace(/_{3,}/g,()=>fieldHTML(spec,r,i++,true));
+    if(i!==spec.fields.length) throw Error('Gap count mismatch: '+spec.id);
+    body = `<p class="practice-question gap-sentence">${body}</p>`;
+  } else {
+    body = `<p class="practice-question">${esc(spec.prompt)}</p>${spec.fields.map((_,j)=>fieldHTML(spec,r,j,false)).join('')}`;
+  }
+  return `<div class="practice-item quiz-item" id="q-${spec.id}" data-question="${spec.id}">
+    ${spec.context?`<p class="subtle">${esc(spec.context)}</p>`:''}
+    ${spec.key?`<div class="meta-line">${esc(spec.key)}</div>`:''}
+    ${body}
+    <div class="actions answer-actions"><button class="primary" data-action="answer-check" data-q="${spec.id}">Check answer</button><button data-action="answer-reveal" data-q="${spec.id}" aria-expanded="${!!r.show}" aria-controls="model-${spec.id}">${r.show?'Hide answer':spec.free?'Show model':'Show answer'}</button></div>
+    ${statusHTML(spec,r)}${answerHTML(spec,r)}
+  </div>`;
+}
+function closedGroup(s,group,title,items) {
+  return `<section class="exercise-section"><div class="exercise-heading"><h2>${esc(title)}</h2><div class="actions"><button data-action="check-group" data-group="${group}">Check all</button><button data-action="reveal-group" data-group="${group}">Show / hide answers</button><button data-action="clear-group" data-group="${group}">Clear answers</button></div></div><div class="practice-list">${items.map(q=>renderQuestion(s,{...q,group})).join('')}</div></section>`;
+}
+function freeGroup(s,group,title,items) {
+  return `<section class="exercise-section"><h2>${esc(title)}</h2><p class="subtle">Write a response, then check it against the model. Mark other valid answers after comparing meaning and grammar.</p><div class="practice-list">${items.map((q,i)=>renderQuestion(s,{id:group+'-'+(i+1),group,prompt:q.prompt,model:q.model,free:true,fields:[{kind:'textarea',label:q.label || 'Your response',rows:q.rows || 3}]})).join('')}</div></section>`;
+}
+function gapFields(item) {
+  let parts = item.ans.split(';').map(x=>alternatives(x.trim()));
+  // In interrogatives the printed subject is NOT part of either gap.
+  const special = { '4a_3':[['would'],['do'],['offered']], '4a_6':[['had'],['would'],['choose']], '6a_5':[['would'],['have done'],['had known']] };
+  if (special[item.id]) parts = special[item.id];
+  const modalAlternatives = {
+    '0a_2':{1:['may go','might go','could go']}, '0a_3':{1:['could speak','might speak']},
+    '0a_4':{1:["might not have missed"]}, '0a_5':{1:['would live','could be living','might be living','might live','could live']},
+    '0a_6':{1:['might not have forgotten']},
+    '3a_1':{1:['must contact','can contact','may contact','might contact','could contact']}, '3a_4':{0:['should be able to','might be able to','may be able to']},
+    '4a_1':{1:['could send','might send']}, '4a_2':{1:['might not drive']}, '4a_4':{1:['could make','might make']},
+    '6a_1':{1:['could have taken','might have taken']},'6a_2':{1:['might not have taken']},'6a_4':{1:['have gotten']},'6a_6':{1:['might have been able to','could have been able to']},
+    '7a_1':{1:['might not be']},'7a_2':{1:['would study','could be studying','might be studying']},'7a_3':{0:['could have','might have']},'7a_4':{1:['could understand','might understand']},
+    '7c_1':{1:['could have helped','might have helped']},'7c_2':{1:['might have waited','could have waited']},'7c_4':{1:['could have attended','might have attended']},
+    '12a_2':{1:['may go','might go','could go']},'12a_3':{1:['might find','could find']},'12a_4':{1:['might not have made']},'12a_5':{1:['would work','could be working','might be working','might work','could work']},'12a_6':{1:['might have introduced','could have introduced']}
+  };
+  return parts.map((p,i)=>({kind:'text',accept:[...new Set([...p,...(modalAlternatives[item.id]?.[i] || [])])]}));
+}
+const gapSpec = item => ({id:item.id,prompt:item.text,inline:true,fields:gapFields(item)});
+const gapGroup = (s,id,title,items)=>closedGroup(s,id,title,items.map(gapSpec));
+const selectSpec = (id,prompt,opts,ans,context='',explanation='') => ({id,prompt,context,explanation,inline:/_{3,}/.test(prompt),fields:[{kind:'select',opts,accept:[ans]}],model:ans});
+function transGroup(s,group,title,items) {
+  return closedGroup(s,group,title,items.map((item,i)=>({id:group+'-'+(i+1),context:(i+1)+'. '+item.orig,key:item.key,prompt:item.lead+' __________'+(item.tail.startsWith(',')?'':' ')+item.tail,inline:true,fields:[{kind:'text',accept:alternatives(item.ans)}]})));
+}
+function clozeHTML(d,s) {
+  const opts = {1:['would','could','might'],2:['had'],3:['will'],4:['unless','until'],5:['case'],6:['were','was'],7:['long'],8:['if']};
+  let text = esc(d.cloze.text).replace(/\((\d+)\)\s*\[([^\]]+)\]/g,(m,n)=>{
+    const spec = register({id:'cloze-'+n,group:'cloze',oneWord:true,fields:[{kind:'text',label:'Cloze gap '+n,accept:opts[n]}]});
+    const r = answerState(s,spec.id);
+    return `<span class="cloze-gap" id="q-${spec.id}" data-question="${spec.id}"><span class="gap-number">(${n})</span> ${fieldHTML(spec,r,0,true)}${r.show?`<small class="inline-key">[${esc(modelText(spec))}]</small>`:''}</span>`;
+  });
+  return `<section class="exercise-section"><h2>Exercise 10B — Open Cloze: A Second Chance</h2><p class="subtle">Enter one word into each gap. Check all answers, then edit any marked incorrect.</p><article class="paper-panel cloze-text"><p>${text}</p></article><div class="actions"><button class="primary" data-action="check-group" data-group="cloze">Check open cloze</button><button data-action="reveal-group" data-group="cloze">Show / hide answers</button><button data-action="clear-group" data-group="cloze">Clear cloze</button></div></section>`;
+}
+const panel = content => '<div class="paper-panel">'+content+'</div>';
+const modelBox = content => '<div class="model-box">'+content+'</div>';
+const RENDERERS = {
+  home(d) {
+    const list = PAGES.slice(1);
+    return `<div class="layout"><div class="feature"><div class="eyebrow">${esc(d.kicker)}</div><p class="lead">${esc(d.lead)}</p><p class="small">${esc(d.goals)}</p></div><div class="stages">${groups().filter(g=>g!=='Overview').map((g,i)=>`<div class="stage"><span class="num">${String(i+1).padStart(2,'0')}</span><div><strong>${esc(g)}</strong><p>${esc(d.groupDescriptions?.[g] || list.filter(p=>p.group===g).length+' modules')}</p><button style="font-size:14px;margin-top:5px" data-go="${list.find(p=>p.group===g).id}">Open section →</button></div></div>`).join('')}</div></div><div class="topic-links"><button class="primary" data-go="${list[0].id}">Begin Programme →</button><button data-action="reference">Grammar reference</button></div>`;
+  },
+  diagnostic(d,s) {
+    return panel(gapGroup(s,'0a','Exercise 0A — Complete the sentences',d.ex0A)+
+      freeGroup(s,'0b','Exercise 0B — Say it in one sentence',d.ex0B.map(x=>({prompt:x.text,model:x.model})))+
+      freeGroup(s,'0c','Exercise 0C — Explain the difference',[{prompt:d.ex0C.pair.join('\n')+'\nHow does the speaker’s meaning change?',model:d.ex0C.explanation}]));
+  },
+  understanding(d,s) {
+    const opts = d.ex1A.map(x=>x.ans).sort();
+    return panel(`<h2>1.1 What is a conditional?</h2><p>A conditional establishes a relationship between a <strong>condition</strong> (what needs to be true) and a <strong>consequence</strong> (what happens or would happen).</p><div class="editorial-quote">Ask: Is it general or particular? Open or imagined? Which time applies to the condition and which to the consequence?</div><h2>1.2 One situation, six different meanings</h2><div class="table-wrap"><table><thead><tr><th>Sentence</th><th>What the speaker communicates</th></tr></thead><tbody>${d.trainMeanings.map(([sent,mean])=>`<tr><td><strong>${esc(sent)}</strong></td><td>${esc(mean)}</td></tr>`).join('')}</tbody></table></div>`+
+      closedGroup(s,'1a','Exercise 1A — Match the intention',d.ex1A.map((x,i)=>selectSpec('1a-'+(i+1),x.q,opts,x.ans)))+
+      freeGroup(s,'1b','Exercise 1B — Translate the meaning, not the words',d.ex1B.map(x=>({prompt:x.s,model:x.real}))));
+  },
+  zerocond(d,s) {
+    return panel('<h2>2.1 General Consequences &amp; Facts</h2><p>The zero conditional describes relationships that are generally true, predictable or regular. The speaker describes what normally happens whenever the condition is met.</p>'+modelBox('<strong>Typical structure:</strong> If + present simple, present simple.<br><em>If I drink coffee in the evening, I sleep badly.</em> (If can often be replaced by <em>when</em> or <em>whenever</em>.)')+
+      gapGroup(s,'2a','Exercise 2A — Control the form',d.ex2A)+freeGroup(s,'2b','Exercise 2B — Express the relationship',d.ex2B.map(x=>({prompt:x.p,model:x.m}))));
+  },
+  firstcond(d,s) {
+    return panel('<h2>3.1 Real Possibilities &amp; Contingencies</h2><p>Used to make plans, predict consequences, give warnings, make offers and give instructions.</p>'+modelBox('<strong>Structure:</strong> If + present form, will / can / may / might / must + base form (or imperative).<br><em>Important:</em> Avoid will in ordinary condition clauses (<em>If it rains</em>, not <em>If it will rain</em>).')+
+      gapGroup(s,'3a','Exercise 3A — Control the form',d.ex3A)+freeGroup(s,'3b','Exercise 3B — Choose the appropriate consequence',d.ex3B)+freeGroup(s,'3c','Exercise 3C — Party contingency plans',d.partyPlans.map(x=>({prompt:'Potential problem: '+x.prob,model:x.model}))));
+  },
+  secondcond(d,s) {
+    return panel('<h2>4.1 Hypothetical Present &amp; Future</h2><p>The past form creates psychological distance from reality, not distance in time.</p>'+modelBox('<strong>Structure:</strong> If + past simple, would / could / might + base form.<br><em>Were</em> is established for all subjects in careful/formal English: <em>If I were you...</em> Avoid <em>would</em> in ordinary hypothetical if-clauses.')+
+      gapGroup(s,'4a','Exercise 4A — Control the form',d.ex4A)+freeGroup(s,'4b','Exercise 4B — Change reality',d.ex4B)+freeGroup(s,'4c','Exercise 4C — Give advice (If I were you…)',d.ex4C.map(x=>({prompt:x.q,model:x.adv}))));
+  },
+  contrast5(d,s) {
+    return panel(`<h2>5.1 The Speaker’s Perspective</h2><p>Both first and second conditionals can refer to the future. First presents it as an open possibility; second presents it as a hypothetical one.</p><div class="table-wrap"><table><thead><tr><th>Topic</th><th>First conditional (Open plan)</th><th>Second conditional (Hypothetical)</th></tr></thead><tbody>${d.modelPairs.map(([top,c1,c2])=>`<tr><td><strong>${esc(top)}</strong></td><td>${esc(c1)}</td><td>${esc(c2)}</td></tr>`).join('')}</tbody></table></div>`+
+      closedGroup(s,'5a','Exercise 5A — Choose and explain',d.ex5A.map(x=>selectSpec('5a-'+x.num,x.stem,x.opts,x.ans,x.ctx,x.exp)))+
+      freeGroup(s,'5b','Exercise 5B — Same event, different perspective',d.practicePairs.map(([top,a,b])=>({prompt:'Write a first and a second conditional about: '+top,model:a+'\n'+b}))));
+  },
+  thirdcond(d,s) {
+    return panel('<h2>6.1 Alternative Pasts &amp; Regrets</h2><p>Mentally alter a past condition to imagine an alternative outcome that cannot be changed.</p>'+modelBox("<strong>Structure:</strong> If + past perfect, would have / could have / might have + past participle.<br>In <em>If I'd known, I'd have helped</em>, the first 'd = had and the second 'd = would.")+
+      gapGroup(s,'6a','Exercise 6A — Control the form',d.ex6A)+freeGroup(s,'6b','Exercise 6B — Reconstruct the past',d.ex6B)+freeGroup(s,'6c','Exercise 6C — The disastrous day',[{prompt:d.alexStory.text+'\nWrite six alternative past outcomes. Which change would have prevented the most problems?',model:d.alexStory.reconstructions.join('\n')+'\nChecking emails before leaving could have prevented the journey.',rows:8}]));
+  },
+  mixedcond(d,s) {
+    return panel('<h2>7.1 Past Condition → Present Result</h2><p>An alternative earlier event would change the present situation.</p>'+modelBox("<strong>Structure:</strong> If + past perfect, would + base form.<br><em>If I'd caught the bus this morning, I'd be at work now.</em> Both clauses refer to different times.")+
+      gapGroup(s,'7a','Exercise 7A — Past to present',d.ex7A)+freeGroup(s,'7b','Exercise 7B — Connect cause and effect',d.ex7B)+
+      '<h2 style="margin-top:1.6em">7.2 General Trait → Past Result</h2><p>The general quality or situation must also have been relevant when the past event occurred.</p>'+modelBox("<strong>Structure:</strong> If + past simple, would have + past participle.<br><em>If he weren't so stubborn, he wouldn't have made that mistake yesterday.</em>")+
+      gapGroup(s,'7c','Exercise 7C — General condition to past result',d.ex7C)+freeGroup(s,'7d','Exercise 7D — Identify the underlying condition',d.ex7D));
+  },
+  beyond(d,s) {
+    return panel('<h2>8.1 Conditional Conjunctions &amp; Precautions</h2><p>Choose the expression that matches the intended relationship.</p>'+
+      closedGroup(s,'8a','Exercise 8A — Select the expression',d.ex8A.map((x,i)=>selectSpec('8a-'+(i+1),x.q,x.opts,x.ans,'',x.exp || '')))+
+      freeGroup(s,'8b','Exercise 8B — Rewrite without changing the meaning',d.ex8B)+
+      closedGroup(s,'8e','Exercise 8E — Formal inversions and alternatives',d.ex8E.map((x,i)=>({id:'8e-'+(i+1),context:x.orig,prompt:'Begin with: '+x.lead,fields:[{kind:'textarea',label:'Continue the sentence after the words given',rows:2,accept:alternatives(x.ans)}],model:x.lead+' '+x.ans}))));
+  },
+  errorclinic(d,s) {
+    return panel('<p class="subtle">Choose whether each sentence is correct. If you think it contains an error, write a corrected sentence, then check your diagnosis and correction.</p>'+
+      closedGroup(s,'clinic','Exercise 9A — Error clinic',d.items.map((x,i)=>({id:'clinic-'+(i+1),prompt:x.s,clinic:true,ok:x.ok,correction:x.cor,fields:[{kind:'select',label:'Your diagnosis',opts:['Correct as written','Contains an error'],accept:[x.ok?'Correct as written':'Contains an error']},{kind:'textarea',label:'Corrected sentence (only if needed)',optional:true,rows:2}],model:(x.ok?'Correct as written.':x.cor),explanation:x.exp})))+freeGroup(s,'9b','Exercise 9B — Grammatically correct, but the wrong message',d.meaningPractice));
+  },
+  exam10(d,s) { return panel(transGroup(s,'trans','Exercise 10A — Key Word Transformations (2 to 5 words)',d.trans)+clozeHTML(d,s)); },
+  festival11(d,s) {
+    s.alloc ??= {}; s.stage ??= 0; s.plans ??= {}; s.notes ??= {};
+    const spent = d.items.reduce((sum,it)=>sum+(s.alloc[it.id]?it.cost:0),0), rem=5000-spent, over=rem<0, stage=Math.min(2,s.stage);
+    const money=n=>'£'+Math.abs(n).toLocaleString('en-GB');
+    return panel(`<h2>What you know before making the first plan</h2><ul><li>Tomorrow’s festival expects 3,000 visitors; core safety arrangements are already covered.</li><li>It might rain; the headline act has not confirmed; the generator has been unreliable.</li><li>Existing food and transport provision can serve 3,000 visitors.</li></ul><p>Choose provisional measures and justify them. You can revise them after each update, before making final bookings. You do not have to spend all the money.</p>
+    ${[0,1].filter(i=>s.plans[i]).map(i=>`<div class="model-box"><strong>${i===0?'Initial plan':'Plan after update 1'}:</strong> ${esc(d.items.filter(it=>s.plans[i].alloc[it.id]).map(it=>it.name.split(' (')[0]).join(', ') || 'No measures selected')} · ${money(s.plans[i].spent)}<div class="model-text">${esc(s.plans[i].notes || '')}</div></div>`).join('')}
+    ${d.revelations.slice(0,stage).map(rev=>`<div class="practice-item"><h2>${esc(rev.title)}</h2><p>${esc(rev.desc)}</p></div>`).join('')}
+    <div class="budget-meter ${over?'over-budget':''}"><div class="compact-row spread-row"><h2>${['Initial plan','Revise after update 1','Final plan'][stage]} · £5,000</h2><span class="budget-summary">Allocated: ${money(spent)} | ${over?'Over budget: '+money(rem):'Remaining: '+money(rem)}</span></div><p class="subtle">${over?'Revise your choices to stay within £5,000.':'Select the measures you would arrange.'}</p><div class="budget-grid">${d.items.map(it=>`<label class="budget-item"><input type="checkbox" data-action="budget-toggle" data-id="${it.id}" ${s.alloc[it.id]?'checked':''}><div><strong>${esc(it.name)}</strong><span class="subtle" style="display:block">${money(it.cost)}</span></div></label>`).join('')}</div></div>
+    <label class="field-label" for="festival-notes">${['Justify your initial choices. Explain likely consequences and what you would do with more money.','Explain how the cancellation changes your plan. What might have prevented it? How does that earlier error affect the situation now?','Present a final recommendation. Explain future consequences, remaining risks, what you would do with more money, an alternative past decision and its present result.'][stage]}</label><textarea id="festival-notes" class="answer-field" rows="5" data-action="festival-notes" placeholder="Write your recommendation here…">${esc(s.notes[stage] || '')}</textarea>
+    <div class="actions">${stage<2?`<button class="primary" data-action="festival-next" ${over?'disabled':''}>Save plan and reveal update ${stage+1}</button>`:`<button class="primary" data-action="festival-model" aria-expanded="${!!s.showFinal}" ${over?'disabled':''}>${s.showFinal?'Hide model':'Compare with model recommendation'}</button>`}<button data-action="festival-reset">Restart scenario</button></div>
+    ${stage===2&&s.showFinal?`<div class="answer-box"><strong>Possible final recommendation</strong><p>${esc(d.finalModel)}</p><p class="subtle">Other plans are valid if they stay within budget and you justify them using accurate conditional language.</p></div>`:''}`);
+  },
+  assessment12(d,s) {
+    return panel(gapGroup(s,'12a','12A — Accurate construction',d.ex12A)+freeGroup(s,'12b','12B — Independent choice',d.ex12B.map(x=>({prompt:x.prompt,model:x.model})))+
+      freeGroup(s,'12c','12C — Explain the choice',d.ex12C));
+  },
+  homework13(d,s) {
+    s.checks ??= {};
+    return panel(`<h2>Student Checklist</h2><p>Check off each objective when you can use it reliably.</p><div class="checklist-grid">${d.checklist.map((x,i)=>`<label class="checklist-item"><input type="checkbox" data-action="check-obj" data-idx="${i}" ${s.checks[i]?'checked':''}><span>${esc(x)}</span></label>`).join('')}</div>`+
+      transGroup(s,'hw','Homework 13B — Transformations',d.hw13B)+freeGroup(s,'13c','Homework 13C — Conditional journal',[{prompt:'Write a short reflection on your week. Include a regular consequence, a future plan, an imagined present, an alternative past, a past decision affecting the present and a general characteristic that affected a past event.',model:d.journalModel,rows:8}]));
+  }
+};
+
+function render() {
+  const d = pageData(), s = state();
+  questionBank.clear();
+  $('main').innerHTML = head(d) + guide(d) + (RENDERERS[d.type]?.(d, s) || '<p>Activity renderer missing.</p>') + teacherNote(d);
+  updateChrome();
+  save();
+}
+
+function rerender(b) {
+  const descriptor = b ? {...b.dataset} : null;
+  render();
+  if (descriptor?.action) {
+    const attrs = Object.entries(descriptor).map(([k,v])=>`[data-${k.replace(/[A-Z]/g,m=>'-'+m.toLowerCase())}="${CSS.escape(v)}"]`).join('');
+    $('main').querySelector(attrs)?.focus({preventScroll:true});
+  }
+}
+
+/* =======================================================================
+   04 / EVENT HANDLING DELEGATION
+   ======================================================================= */
+document.addEventListener('click', async e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  const d = pageData(), s = state(), a = b.dataset.action;
+
+  if (b.dataset.themeChoice) { setTheme(b.dataset.themeChoice); setThemeOpen(false, true); return; }
+  if (b.dataset.size) { setScale(b.dataset.size === 'reset' ? 100 : scale + (b.dataset.size === 'up' ? 10 : -10)); return; }
+  if (b.dataset.go !== undefined) { go(b.dataset.go); return; }
+
+  // Question actions: checking, model comparison and retrying, without totals.
+  if (['answer-check','answer-reveal','answer-review'].includes(a)) {
+    const spec = questionBank.get(b.dataset.q);
+    if(!spec) return;
+    const r = answerState(s,spec.id);
+    if(a==='answer-check') checkQuestion(spec,r);
+    else if(a==='answer-reveal') r.show=!r.show;
+    else {
+      r.review=b.dataset.val;
+      r.checked=true;
+      if(spec.clinic) {
+        r.marks=marksFor(spec,r);
+        r.marks[1]=r.review;
+      }
+    }
+    rerender(b); return;
+  }
+  if (['check-group','reveal-group','clear-group'].includes(a)) {
+    const list=[...questionBank.values()].filter(q=>q.group===b.dataset.group);
+    if(a==='clear-group' && !confirm('Clear answers and feedback in this exercise?')) return;
+    const show=list.some(q=>!answerState(s,q.id).show);
+    for(const spec of list) {
+      if(a==='clear-group') { delete s.responses[spec.id]; continue; }
+      const r=answerState(s,spec.id);
+      if(a==='check-group') checkQuestion(spec,r); else r.show=show;
+    }
+    rerender(b); return;
+  }
+  if (a==='festival-next') {
+    const spent=d.items.reduce((sum,it)=>sum+(s.alloc[it.id]?it.cost:0),0);
+    if(spent>5000 || s.stage>=2) return;
+    s.plans[s.stage]={alloc:{...s.alloc},notes:s.notes[s.stage]||'',spent};
+    s.stage++; rerender(b); return;
+  }
+  if (a==='festival-model') { s.showFinal=!s.showFinal; rerender(b); return; }
+  if (a==='festival-reset') {
+    if(confirm('Restart the scenario and clear your festival plans?')) { delete states[d.id]; render(); }
+    return;
+  }
+
+  // Chrome Navigation
+  switch (a) {
+    case 'themes': openThemes(); return;
+    case 'contents': setMenu(!menuOpen); return;
+    case 'close-contents': setMenu(false, true); return;
+    case 'reference': openReference(REFERENCE_FOR_PAGE[d.id]); return;
+    case 'close-reference': $('referenceDialog').close(); return;
+    case 'teacher':
+      teacher = !teacher;
+      document.querySelectorAll('.teacher-note').forEach(n => n.hidden = !teacher);
+      b.setAttribute('aria-pressed',String(teacher));
+      announce(teacher ? 'Teacher guidance visible' : 'Teacher guidance hidden');
+      return;
+    case 'prev': go(page - 1); return;
+    case 'next': go(page + 1); return;
+    case 'guide': guideOpen[d.id] = !(guideOpen[d.id] ?? !matchMedia('(max-width:700px)').matches); break;
+    case 'reset-stage': resetStage(); if(!wideMenu.matches) setMenu(false); return;
+    case 'reset-all': resetAll(); return;
+    case 'fullscreen':
+      try {
+        if (document.fullscreenElement) await document.exitFullscreen();
+        else if (document.documentElement.requestFullscreen) await document.documentElement.requestFullscreen();
+      } catch {}
+      return;
+    default: return;
+  }
+  rerender(b);
+});
+
+function updateTypedAnswer(t) {
+  const spec = questionBank.get(t.dataset.q);
+  if (!spec || t.dataset.field === undefined) return;
+  const r = answerState(state(),spec.id), index=Number(t.dataset.field);
+  r.values[index]=t.value;
+  // A changed answer is unmarked until explicitly checked again.
+  r.checked=false; r.marks=[]; r.review=null; r.show=false;
+  const root=$('q-'+spec.id);
+  if(root) {
+    root.querySelectorAll('.answer-field').forEach(f=>{f.classList.remove('right','wrong','missing');f.setAttribute('aria-invalid','false');});
+    root.querySelectorAll('.field-mark').forEach(m=>{m.textContent='';m.className='field-mark';m.title='';m.setAttribute('aria-label','');});
+    const status=$('status-'+spec.id);if(status){status.hidden=true;status.textContent='';}
+    const model=$('model-'+spec.id);if(model)model.hidden=true;
+    const reveal=root.querySelector('[data-action=answer-reveal]');
+    if(reveal){reveal.setAttribute('aria-expanded','false');reveal.textContent=spec.free?'Show model':'Show answer';}
+    root.querySelector('.inline-key')?.remove();
+  }
+  save();
+}
+document.addEventListener('change', e => {
+  const t = e.target, s = state();
+  if (t.dataset.q && t.matches('select')) { updateTypedAnswer(t); return; }
+  if (t.dataset.action === 'budget-toggle') {
+    s.alloc ??= {}; s.alloc[t.dataset.id] = t.checked;
+    const id=t.dataset.id;
+    render();
+    $('main').querySelector(`[data-action="budget-toggle"][data-id="${CSS.escape(id)}"]`)?.focus({preventScroll:true});
+  } else if (t.dataset.action === 'check-obj') {
+    s.checks ??= {}; s.checks[t.dataset.idx] = t.checked; save();
+  }
+});
+document.addEventListener('input', e => {
+  const t=e.target,s=state();
+  if (t.dataset.q && t.dataset.field!==undefined && !t.matches('select')) updateTypedAnswer(t);
+  else if (t.dataset.action==='festival-notes') { s.notes ??= {};s.notes[s.stage||0]=t.value;save(); }
+});
+
+document.addEventListener('keydown', e => {
+  if ($('referenceDialog').open) return;
+  if ((themeOpen || themeTransition) && e.key === 'Escape') { e.preventDefault(); setThemeOpen(false, true); return; }
+  if (menuOpen && e.key === 'Escape') { e.preventDefault(); setMenu(false, true); return; }
+  if (menuOpen && !wideMenu.matches) return;
+  if (e.target.closest?.('input,textarea,select,summary,[contenteditable=true]')) {
+    if(e.key==='Enter' && e.target.matches('input.answer-field') && !e.isComposing){ const b=e.target.closest('.quiz-item')?.querySelector('[data-action=answer-check]');if(b){e.preventDefault();b.click();}}
+    return;
+  }
+  if (e.key === 'ArrowRight' || e.key === 'PageDown') { e.preventDefault(); go(page + 1); }
+  if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); go(page - 1); }
+});
+
+/* Direct launch */
+buildMenu();
+buildChrome();
+setMenu(wideMenu.matches);
+$('profile-css').textContent = $('css-editorial').textContent;
+document.documentElement.dataset.profile = profile;
+render();
+</script>
+</body>
+</html>
