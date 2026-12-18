@@ -313,7 +313,12 @@ html[data-theme]{--surface:var(--white);--soft:var(--pale);--muted-text:var(--mu
 .block-field{display:block;margin:.5em 0}
 .answer-field{padding:.34em .5em;background:var(--paper);color:var(--ink);border:1.5px solid var(--control-border,#83948a);border-radius:var(--corner);font:500 1em/1.35 var(--ui);min-height:44px;min-width:0;max-width:100%;width:100%;vertical-align:middle}
 .answer-field::placeholder{color:var(--muted);opacity:.85}
-.inline-field .answer-field{width:min(var(--gap-width,18ch),100%);flex:0 1 auto;max-width:100%}
+.inline-field .answer-field{width:auto;flex:0 1 auto;max-width:100%}
+/* Keep empty gaps compact; grow with the actual response and wrap long answers. */
+.inline-field{max-width:calc(100% - .24em)}
+.inline-field .fit-gap{display:inline-block;width:var(--fit-width,7ch);min-width:0;max-width:100%;height:auto;min-height:44px;resize:none;overflow:hidden;padding:.34em .5em;white-space:pre-wrap;overflow-wrap:anywhere;vertical-align:middle;font-weight:500;line-height:1.35;field-sizing:fixed}
+.inline-field:has(.fit-gap){align-items:center}
+.cloze-gap .inline-field .fit-gap{width:var(--fit-width,5.5ch)}
 .inline-field select.answer-field{width:auto;max-width:min(100%,17em);font-size:.92em}
 .block-field select.answer-field{width:auto;max-width:100%;font-size:.88em}
 textarea.answer-field{display:block;min-height:5em;resize:vertical;font-weight:400}
@@ -338,7 +343,7 @@ textarea.answer-field{display:block;min-height:5em;resize:vertical;font-weight:4
 .review-actions button[data-val="wrong"][aria-pressed="true"]{border:2px solid var(--bad);color:var(--bad);background:var(--bad-bg)}
 .cloze-text{line-height:2.1}
 .cloze-gap{display:inline;white-space:normal}
-.cloze-gap .inline-field .answer-field{--gap-width:8ch!important}
+
 .inline-key{color:var(--accent);font-weight:700;font-size:.75em}
 .budget-summary{font-size:.82em;font-weight:700;color:var(--accent);padding:.25em .5em;border:1px solid var(--line);border-radius:3px}
 .over-budget .budget-summary{color:var(--bad);border-color:var(--bad)}
@@ -375,7 +380,7 @@ const CONFIG = {
   "demo": false,
   "persistProgress": true,
   "accentGroups": {},
-  "collectionLinks": [{"title": "All Language Lab resources", "href": "index.html"}]
+  "collectionLinks": [{"title": "Language Lab — All resources", "href": "index.html"}]
 };
 
 const PAGES = [
@@ -1142,6 +1147,7 @@ function setScale(n) {
   document.querySelectorAll('[data-size="down"]').forEach(x => x.disabled = scale <= 80);
   document.querySelectorAll('[data-size="up"]').forEach(x => x.disabled = scale >= 160);
   savePrefs();
+  scheduleGapFit();
 }
 
 function sizeControls() {
@@ -1382,8 +1388,13 @@ function fieldHTML(spec,r,i,inline=false) {
   if (f.kind === 'textarea') input = `<label class="field-label" for="${id}">${esc(label)}</label><textarea ${attrs} rows="${f.rows || 3}" placeholder="Write your answer here…">${esc(current)}</textarea>`;
   else if (f.kind === 'select') input = `<select ${attrs}><option value="">Choose…</option>${f.opts.map(x=>`<option value="${esc(x)}" ${current===x?'selected':''}>${esc(x)}</option>`).join('')}</select>`;
   else {
-    const n = Math.max(6, Math.min(28, Math.max(...(f.accept || ['']).slice(0,2).map(x=>x.length))+2));
-    input = `<input ${attrs} type="text" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="…" style="--gap-width:${n+1}ch" value="${esc(current)}">`;
+    if (inline) {
+      // A visually wrapping textarea behaves like a single answer gap. Its
+      // dimensions are measured from the entered text, not the answer key.
+      input = `<textarea ${attrs.replace('class="answer-field','class="answer-field fit-gap')} rows="1" wrap="soft" spellcheck="false" autocomplete="off" autocapitalize="off" enterkeyhint="done" placeholder="…">${esc(current)}</textarea>`;
+    } else {
+      input = `<input ${attrs} type="text" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="…" value="${esc(current)}">`;
+    }
   }
   return `<${inline?'span':'div'} class="answer-field-wrap ${inline?'inline-field':'block-field'}">${input}<span class="field-mark ${mark || ''}" id="mark-${id}" title="${markLabel(mark)}" aria-label="${markLabel(mark)}">${marker(mark)}</span></${inline?'span':'div'}>`;
 }
@@ -1539,11 +1550,59 @@ const RENDERERS = {
   }
 };
 
+/* Fit inline answer gaps to the current text and the actual sentence width.
+   The width is recalculated when a response, text size, or viewport changes. */
+const gapCanvas = document.createElement('canvas');
+const gapContext = gapCanvas.getContext('2d');
+let gapFrame = 0;
+function fitGap(field) {
+  if (!field.isConnected || !field.matches('.fit-gap')) return;
+  const sentence = field.closest('p') || field.closest('.quiz-item, .cloze-text');
+  if (!sentence) return;
+  const cs = getComputedStyle(field), ps = getComputedStyle(sentence);
+  const number = v => parseFloat(v) || 0;
+  const available = sentence.clientWidth-number(ps.paddingLeft)-number(ps.paddingRight);
+  if (available <= 0) return;
+  const wrap = field.parentElement, mark = wrap.querySelector('.field-mark');
+  const ws = getComputedStyle(wrap);
+  const extra = number(ws.marginLeft)+number(ws.marginRight)+(mark?.textContent ? mark.getBoundingClientRect().width+number(ws.columnGap) : 0);
+  const maxWidth = Math.max(1,Math.floor(available-extra-2));
+  const padding = number(cs.paddingLeft)+number(cs.paddingRight)+number(cs.borderLeftWidth)+number(cs.borderRightWidth);
+  const fontSize = number(cs.fontSize) || 16;
+  if (gapContext) gapContext.font = [cs.fontStyle,cs.fontWeight,cs.fontSize,cs.fontFamily].join(' ');
+  const measure = value => gapContext ? gapContext.measureText(value).width : value.length*fontSize*.58;
+  const minimum = measure(field.closest('.cloze-gap')?'0000':'00000')+padding+5;
+  const desired = Math.max(minimum,measure(field.value || '…')+padding+9);
+  field.style.setProperty('--fit-width', Math.ceil(Math.min(maxWidth,desired))+'px');
+  // Once the width reaches the available line width, wrap the whole phrase
+  // and grow vertically rather than hiding its beginning behind a scroll.
+  field.style.height='0px';
+  field.style.height=Math.ceil(Math.max(number(cs.minHeight),field.scrollHeight+number(cs.borderTopWidth)+number(cs.borderBottomWidth)))+'px';
+}
+function fitAllGaps() {
+  $('main')?.querySelectorAll('.fit-gap').forEach(fitGap);
+}
+function scheduleGapFit() {
+  if(gapFrame) cancelAnimationFrame(gapFrame);
+  gapFrame=requestAnimationFrame(()=>{gapFrame=0;fitAllGaps();});
+}
+window.addEventListener('resize',scheduleGapFit);
+if(typeof ResizeObserver==='function'){
+  let lastWidth=0;
+  const gapObserver=new ResizeObserver(entries=>{
+    const width=entries[0]?.contentRect.width;
+    if(width!==lastWidth){lastWidth=width;scheduleGapFit();}
+  });
+  gapObserver.observe($('main'));
+}
+document.fonts?.ready.then(scheduleGapFit);
+
 function render() {
   const d = pageData(), s = state();
   questionBank.clear();
   $('main').innerHTML = head(d) + guide(d) + (RENDERERS[d.type]?.(d, s) || '<p>Activity renderer missing.</p>') + teacherNote(d);
   updateChrome();
+  fitAllGaps();
   save();
 }
 
@@ -1641,6 +1700,11 @@ function updateTypedAnswer(t) {
   const spec = questionBank.get(t.dataset.q);
   if (!spec || t.dataset.field === undefined) return;
   const r = answerState(state(),spec.id), index=Number(t.dataset.field);
+  if(t.matches('.fit-gap') && /[\r\n]/.test(t.value)){
+    const start=t.selectionStart, clean=v=>v.replace(/\s*[\r\n]+\s*/g,' ');
+    const caret=clean(t.value.slice(0,start)).length;
+    t.value=clean(t.value);t.setSelectionRange(caret,caret);
+  }
   r.values[index]=t.value;
   // A changed answer is unmarked until explicitly checked again.
   r.checked=false; r.marks=[]; r.review=null; r.show=false;
@@ -1653,6 +1717,7 @@ function updateTypedAnswer(t) {
     const reveal=root.querySelector('[data-action=answer-reveal]');
     if(reveal){reveal.setAttribute('aria-expanded','false');reveal.textContent=spec.free?'Show model':'Show answer';}
     root.querySelector('.inline-key')?.remove();
+    root.querySelectorAll('.fit-gap').forEach(fitGap);
   }
   save();
 }
@@ -1680,7 +1745,16 @@ document.addEventListener('keydown', e => {
   if (menuOpen && e.key === 'Escape') { e.preventDefault(); setMenu(false, true); return; }
   if (menuOpen && !wideMenu.matches) return;
   if (e.target.closest?.('input,textarea,select,summary,[contenteditable=true]')) {
-    if(e.key==='Enter' && e.target.matches('input.answer-field') && !e.isComposing){ const b=e.target.closest('.quiz-item')?.querySelector('[data-action=answer-check]');if(b){e.preventDefault();b.click();}}
+    if(e.key==='Enter' && e.target.matches('input.answer-field,.fit-gap') && !e.isComposing){
+      const b=e.target.closest('.quiz-item')?.querySelector('[data-action=answer-check]');
+      if(b){e.preventDefault();b.click();}
+      else if(e.target.closest('.cloze-gap')){
+        e.preventDefault();
+        const fields=[...$('main').querySelectorAll('.cloze-gap .fit-gap')];
+        const next=fields[fields.indexOf(e.target)+1];
+        (next || $('main').querySelector('[data-action="check-group"][data-group="cloze"]'))?.focus();
+      }
+    }
     return;
   }
   if (e.key === 'ArrowRight' || e.key === 'PageDown') { e.preventDefault(); go(page + 1); }
