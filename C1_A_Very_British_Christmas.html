@@ -1,0 +1,517 @@
+<!doctype html><html lang="en-GB" data-theme="night"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>A Very British Christmas | C1 Advanced</title>
+<style>
+@font-face{font-family:Lora;src:url(assets/christmas-lessons/7f7d9b82e9587352.woff)}@font-face{font-family:Lora;font-style:italic;src:url(assets/christmas-lessons/bc214f02c0f90a3e.woff)}
+*{box-sizing:border-box}html{--bg:#0e202e;--bar:#0b1b28;--text:#fff8e9;--dim:#b9c9d2;--line:#354d5c;--paper:#162e3e;--accent:#f2c37f;--good:#91dfbf;--bad:#ffac9c;--btn:#ab362e;--s:1;color-scheme:dark;font:calc(var(--s)*clamp(16px,1.53vw,26px))/1.48 system-ui,sans-serif}
+html[data-theme=paper]{--bg:#fbf6eb;--bar:#fffdf7;--text:#182f3c;--dim:#475d66;--paper:#fffdf8;--line:#cabfae;--accent:#973527;--bad:#99351e;--good:#12624f;color-scheme:light}
+html[data-theme=pine]{--bg:#0b2926;--bar:#08201e;--text:#fffaec;--dim:#c2d6c9;--line:#38605b;--paper:#163936}
+body{margin:0;color:var(--text);background:var(--bg);height:100vh;height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto}button,input,textarea,select{font:inherit;color:inherit;min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:.47em .7em;max-width:100%}button,select,summary{cursor:pointer}button{min-height:42px;font-size:max(16px,.88rem);font-weight:550;line-height:1.28;transition:background .15s;border-color:var(--line)}button:hover:not(:disabled),button[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}button[aria-pressed=true]{background:color-mix(in srgb,var(--accent) 10%,var(--paper))}button.primary,button.primary:hover:not(:disabled){background:var(--btn);border-color:#c94c42;color:white;padding-inline:1.1em}button.primary:hover{filter:brightness(1.13)}button:disabled{opacity:.42;cursor:default}input,textarea,select{font-size:max(16px,.95rem);width:100%}textarea{resize:vertical;line-height:1.5}input::placeholder,textarea::placeholder{color:var(--dim);opacity:.85}a,summary,b,strong,.gold{color:var(--accent)}b,strong{font-weight:600}a{overflow-wrap:anywhere}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}[hidden]{display:none!important}
+header,footer,.row{display:flex;align-items:center;gap:.65rem}.row{flex-wrap:wrap;margin:.8rem 0}.row>*{min-width:0}.push{margin-left:auto}header,footer{background:var(--bar);font-size:15px;gap:8px;position:relative;padding:8px 3.2vw;z-index:3}header{border-bottom:1px solid var(--line)}footer{border-top:1px solid var(--line);padding-bottom:max(8px,env(safe-area-inset-bottom))}header button,footer button,.plain{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:15px;background:transparent;min-width:40px;padding:8px 11px}header button,.plain{border-color:transparent}.brand{font-weight:600;letter-spacing:.015em}.sep{width:1px;height:20px;background:var(--line);margin:0 6px}.ico{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}.themes{position:absolute;right:3.2vw;top:97%;background:var(--bar);border:1px solid var(--line);padding:6px;border-radius:8px;box-shadow:0 10px 24px #0003;display:flex}.track{position:absolute;left:0;top:-2px;height:3px;background:var(--accent);transition:none}.count{font-variant-numeric:tabular-nums;color:var(--dim);text-align:center;min-width:68px}.muted,small,.intro{color:var(--dim)}small,.sm{font-size:max(16px,.87rem)}main{overflow:auto;scrollbar-color:var(--line) transparent;outline:none}
+section{width:min(90%,60rem);margin:auto;min-height:100%;display:flex;flex-direction:column;justify-content:center;padding:1.5rem 0;overflow-wrap:anywhere}section>*{flex-shrink:0}
+h1,h2,.quote,.serif,.letter{font-family:Lora,Georgia,serif;font-weight:400}h1,h2,h3,p{margin:0}h1{font-size:clamp(2.6rem,6.1vw,4.8rem);line-height:1.08;letter-spacing:-.043em}h2{font-size:clamp(1.87rem,3.8vw,2.7rem);line-height:1.15;letter-spacing:-.03em;margin-bottom:.5rem}h3{font-size:1.13rem;line-height:1.3;font-weight:550;margin:.45rem 0}p+p{margin-top:.7rem}.eyebrow{font-size:max(13px,.71rem);letter-spacing:.14em;text-transform:uppercase;font-weight:650;color:var(--accent);margin-bottom:.8rem}.intro{margin-bottom:1.1rem;max-width:54em}.grid,.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem}.split{grid-template-columns:1.45fr 1fr;align-items:center;gap:2.5rem}.grid>* ,.split>*{min-width:0}
+.cover{width:100%;padding:0;display:grid;grid-template-columns:1fr 1fr;align-items:stretch}.hero{background:url(assets/christmas-lessons/d1158f2804b03da4.jpg) center 52%/cover}.lead{padding:3rem 3vw 3rem 6.5vw;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.lead p{margin:1.35rem 0;color:var(--dim);max-width:24em;font-size:1.06rem}.lead .primary{padding:.8em 1.4em}.lead i{color:var(--accent)}.pic{aspect-ratio:1;background-image:url(assets/christmas-lessons/c7d52ffab2e8f355.jpg);background-size:204% 204%;background-position:1% 1%;border-radius:6px;max-width:100%;width:min(53vh,100%);justify-self:center}.panto{background-position:99% 1%}.crack{background-position:1% 99%}.mail{background-position:99% 99%}
+.quote{font-size:1.56rem;line-height:1.35;margin:.65rem 0 1.1rem;max-width:34em}blockquote,.hint{margin:.75rem 0;padding:.6rem 1rem;border-left:3px solid var(--accent);background:var(--paper)}.letter{font-size:1.06rem;line-height:1.55}.letter p+p{margin-top:.65em}.rule,.item{border-top:1px solid var(--line);padding:.66rem 0}.item{display:flex;align-items:center;gap:.65em}.item>:first-child{flex:1}.stack{display:grid;gap:.45rem}.stack button{text-align:left;padding:.6em .8em}.feedback{margin-top:.6rem;color:var(--good)}.bad{color:var(--bad)!important}.ok{color:var(--good)!important}.feedback:empty{margin:0}.feedback:not(:empty){border-left:2px solid currentColor;padding-left:.8em}.options{display:flex;flex-wrap:wrap;gap:.4rem}.choices button{display:flex;gap:.65em;align-items:baseline}.choices button span:first-child{color:var(--accent)}.choices .ok{border-color:var(--good)}.choices .bad{border-color:var(--bad)}
+details{margin-top:.65rem}details>summary{font-size:max(16px,.9rem);font-weight:550;padding:.3em 0}details[open] summary{margin-bottom:.3rem}.blank{width:15ch;border-radius:4px;padding:.17em .4em;border-width:0 0 2px;background:var(--paper)}.blank.ok{border-color:var(--good)}.blank.bad{border-color:var(--bad)}.answer{font-size:.91rem;color:var(--good);padding-top:.3rem}.panel{padding:1rem;background:var(--paper);border-radius:9px}.label{display:block;color:var(--dim);font-size:max(16px,.85rem);margin-bottom:.25rem}.twocol{columns:2;column-gap:2.3rem}.twocol p{break-inside:avoid}.mini{font-size:max(16px,.87rem);min-height:36px;padding:.36em .64em}.prices{display:grid;grid-template-columns:1fr 1fr;gap:.42rem}.prices button{display:flex;align-items:center;justify-content:space-between;text-align:left;gap:8px}.prices button b{margin-left:auto}.prices button[aria-pressed=true]:before{content:'✓'}.pad{margin-top:1rem}.clock{font-variant-numeric:tabular-nums;font-size:1.3em}.jokes{display:grid;grid-template-columns:1.65fr 1fr;gap:1rem}.jokes button{line-height:1.27;padding:.5em .7em}.jokes button:disabled{opacity:1;color:var(--good);border-color:transparent}.jokes span{color:var(--accent)}.num{font-variant-numeric:tabular-nums;color:var(--accent)}.chips{display:flex;flex-wrap:wrap;gap:.35rem}.chips button{font-size:max(16px,.8rem);min-height:36px}.pre{white-space:pre-wrap}ol,ul{margin:.45rem 0;padding-left:1.25em}li{margin:.3em 0}
+dialog{background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:10px;width:min(92vw,42rem);max-height:88dvh;padding:1rem 1.3rem 1.4rem;overflow:auto}dialog::backdrop{background:#020c16a8}dialog .row:first-child{margin:0 0 .7rem}#drawer{inset:0 auto 0 0;margin:0;height:100%;max-height:100%;width:min(92vw,390px);border-radius:0;padding:16px;font-size:16px}#drawer button{font-size:16px}#drawer nav button{width:100%;border:1px solid transparent;text-align:left;display:flex;gap:14px;background:none;padding:9px}#drawer nav button[aria-current=true]{background:var(--paper);border-color:var(--line);color:var(--accent)}#drawer .eyebrow{font-size:13px;margin:18px 0 6px}#drawer .num{min-width:23px}#modalBody{font-size:max(16px,.92rem)}.sources{font-size:.92em}.sources a{display:block;margin:.4em 0}.toast{position:fixed;left:50%;bottom:82px;transform:translateX(-50%);background:var(--text);color:var(--bar);padding:.55em 1em;border-radius:8px;z-index:8;font-size:16px;box-shadow:0 2px 20px #0005}.toast:empty{display:none}
+@media(max-width:850px){.brand,.sep,.wide{display:none}header,footer{padding-inline:3vw;gap:3px}section{width:92%}.split{gap:1rem}.grid{gap:1rem}.cover{grid-template-columns:1fr 1fr}.lead{padding:2rem 1.5rem}.lead h1{font-size:2.7rem}.quote{font-size:1.38rem}.twocol{columns:1}.prices{grid-template-columns:1fr}.jokes{gap:.65rem}footer .muted{display:none}}
+@media(max-width:670px){.grid,.split,.cover{display:flex;flex-direction:column;align-items:stretch}.cover{justify-content:flex-start}.hero{order:-1;min-height:34vh;flex:1 0 34vh;background-position:50% 36%}.lead{padding:1.5rem 6vw}.lead h1{font-size:2.55rem}.lead p{margin:.9rem 0}.pic{width:min(80%,340px);align-self:center;order:-1}.split{gap:1.2rem}section{width:90%;padding:1.25rem 0}.cover{width:100%;padding:0}.smallhide{display:none}header button,footer button{padding:7px;min-width:35px}footer{justify-content:space-between}footer .push{margin-left:0}.count{min-width:47px;font-size:14px}footer button.primary{padding-inline:11px}.row{gap:.45rem}.item{flex-wrap:wrap}.item>:first-child{flex-basis:100%}.jokes{grid-template-columns:1.4fr 1fr}.jokes button{padding:.5em;font-size:16px}header{gap:0}.themes{flex-wrap:wrap}dialog{padding:1rem}footer .ico{width:18px}.eyebrow{letter-spacing:.1em}.letter{font-size:1rem}}
+@media(max-height:520px) and (orientation:landscape){header,footer{padding-block:3px}.lead{padding:1.2rem 2rem}.lead h1{font-size:2.2rem}.hero{min-height:300px}section{padding-block:1rem}}
+</style><!-- Lora font licence
+Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name "Lora".
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+-->
+<!-- Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+-->
+</head>
+<body>
+<header><button id="menu" aria-label="Contents" title="Contents" data-i="menu"><span class="wide">Contents</span></button><span class="sep"></span><span class="brand">C1 Advanced</span><div class="strand" aria-hidden="true"></div><span class="push"></span><button id="teach" data-i="note" title="Teaching notes" aria-label="Teaching notes"><span class="wide">Notes</span></button><span class="sep"></span><button id="less" aria-label="Smaller text" title="Smaller text">A−</button><button id="more" aria-label="Larger text" title="Larger text">A+</button><button id="snowButton" aria-label="Snowfall" title="Snowfall"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7M9 4l3 2 3-2M9 20l3-2 3 2M4 10.5l2.9-1.6L7 5.5M20 13.5l-2.9 1.6-.1 3.4M4 13.5l2.9 1.6.1 3.4M20 10.5l-2.9-1.6-.1-3.4"/></svg></button><button data-i="sun" id="theme" title="Theme" aria-label="Theme" aria-expanded="false"></button><div class="themes" hidden id="themes"><button data-mode="night" aria-pressed="true">Night</button><button data-mode="paper">Paper</button><button data-mode="pine">Pine</button></div><button id="full" title="Full screen" aria-label="Full screen" data-i="full"></button></header>
+<main id="stage" tabindex="-1"></main>
+<footer><div class="track" id="track"></div><button id="back" data-i="left" aria-label="Previous slide"><span class="smallhide">Back</span></button><span class="muted" id="chapter"></span><span class="push"></span><button id="book" data-i="book" hidden>Notebook</button><span class="count" id="count" aria-live="polite"></span><button id="next" class="primary">Next</button></footer>
+<dialog id="drawer" aria-label="Contents"><div class="row"><strong>A Very British Christmas</strong><button class="push plain" data-close aria-label="Close">✕</button></div><div class="row"><a href="index.html">← Language Lab</a></div><nav id="nav"></nav><div class="row rule"><button id="allnotes">Teacher guide</button><button id="reset">Reset lesson</button></div><p class="muted">Use ← and → to move between slides. Press Esc to close a panel.</p></dialog>
+<dialog id="modal" aria-labelledby="modalHead"><div class="row"><h3 id="modalHead"></h3><button data-close class="push plain" aria-label="Close">✕</button></div><div id="modalBody"></div></dialog><div class="toast" id="toast" role="status"></div>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),many=(s,r=document)=>[...r.querySelectorAll(s)],esc=t=>String(t??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const paths={menu:'M3 5h18M3 12h18M3 19h18',left:'M15 5l-7 7 7 7',right:'M9 5l7 7-7 7',sun:'M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0',note:'M5 3h14v13l-5 5H5zM14 21v-5h5M9 8h6m-6 4h4',full:'M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6',book:'M3 3h14a3 3 0 0 1 3 3v15H6a3 3 0 0 1-3-3zM3 18q0-3 3-3h14M8 3v12'};
+const icon=k=>'<svg aria-hidden="true" class="ico" viewBox="0 0 24 24"><path d="'+paths[k]+'"/></svg>';
+many('[data-i]').forEach(e=>e.insertAdjacentHTML('afterbegin',icon(e.dataset.i)));
+let slides=[],at=0,zoom=1,toastTime,teacherWindow;
+const add=(name,topic,html,notes,links=[])=>slides.push({name,topic,html,notes,links});
+const pic=(name,desc)=>'<div role="img" aria-label="'+desc+'" class="pic '+name+'"></div>';
+const title=(name,intro='')=>'<h2>'+name+'</h2>'+(intro?'<p class="intro">'+intro+'</p>':'');
+const row=s=>'<div class="row">'+s+'</div>',button=(label,fn,cls='')=>'<button class="'+cls+'" onclick="'+fn+'">'+label+'</button>',fold=(name,s)=>'<details><summary>'+name+'</summary>'+s+'</details>',split=(a,b)=>'<div class="split"><div>'+a+'</div>'+b+'</div>',grid=(a,b)=>'<div class="grid"><div>'+a+'</div><div>'+b+'</div></div>',list=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+const refs={weather:['Met Office, White Christmas','https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/snow/white-christmas'],wales:['Museum Wales, The Mari Lwyd','https://museum.wales/blog/1187/Christmas-Traditions-The-Mari-Lwyd/'],verses:['People’s Collection Wales, Pwnco','https://www.peoplescollection.wales/items/576881'],six:['Royal Mint, Silver sixpence','https://www.royalmint.com/gifts/sixpence/2026-silver-sixpence/'],panto:['V&A, The story of pantomime','https://www.vam.ac.uk/articles/the-story-of-pantomime'],food:['English Heritage, The mince pie','https://www.english-heritage.org.uk/visit/inspire-me/blog/blog-posts/recipe-for-real-mince-pies/'],box:['Oxford University Press, Boxing Day','https://blog.oup.com/2011/12/boxing-day/'],chart:['Official Charts, Christmas 2009','https://www.officialcharts.com/songs/rage-against-the-machine-killing-in-the-name/'],cracker:['British Council, Christmas','https://learnenglish.britishcouncil.org/free-resources/general/magazine-zone/christmas'],letter:['Patricia Marks, The dreaded Christmas round robin','https://www.wiltshirefamilyhistorian.co.uk/blogs/news/a-big-buzz'],exam:['Cambridge English, C1 Advanced format','https://www.cambridgeenglish.org/exams-and-tests/qualifications/advanced/format/']};
+const prompts=[
+['One snowflake can officially make it a white Christmas in the UK.',1,'An official Met Office observation of a single flake falling on 25 December counts. Even deep snow left from Christmas Eve doesn’t count on its own.'],
+['In parts of Wales, visitors carrying a horse’s skull challenge you to a battle of words.',1,'The Mari Lwyd party traditionally carries a decorated horse’s skull. Visitors and hosts can exchange verses at the door.'],
+['Whoever finds a silver sixpence in their Christmas pudding has to pay for next year’s dinner.',0,'The sixpence traditionally brings its finder good luck. The bill for next year’s dinner is our invention.'],
+['At some Christmas shows, the actors expect you to interrupt them.',1,'A pantomime audience might warn the hero about a villain or loudly disagree with the cast.'],
+['A Christmas cracker usually contains a paper hat, a joke and a small gift.',1,'Two people pull the ends apart. The cracker snaps open and someone gets to wear a paper crown.'],
+['A song has to mention Christmas to become the UK Christmas number one.',0,'Any song can top the singles chart that week. In 2009 a rock song from 1992 did it.'],
+['Some early mince pies contained actual meat.',1,'Earlier recipes combined meat with fruit and spices. Most modern versions have a sweet dried-fruit filling.'],
+['Boxing Day takes its name from an annual fight between rival villages.',0,'The name comes from Christmas boxes, gifts of money or goods traditionally given around 26 December.'],
+['A favourite British Christmas show has roots in sixteenth-century Italy.',1,'British pantomime owes a debt to the travelling comic performers of commedia dell’arte.'],
+['In the UK, wearing your Christmas jumper inside out is a recognised national good-luck custom.',0,'We invented that rule. A Christmas jumper competition, however, is a perfectly reasonable way to find the loudest knitwear in the room.']];
+
+const spec='I wouldn’t put it past them. &nbsp; / &nbsp; That sounds far-fetched. &nbsp; / &nbsp; There might be some truth in that. &nbsp; / &nbsp; Stranger things have happened.';
+add('A Very British Christmas','', '<div class="lead"><div class="eyebrow">C1 Advanced</div><h1>A Very British<br><i>Christmas</i></h1><p>Which traditions would you bring home? And how much of the past year would you admit to in a Christmas letter?</p>'+button('Start the lesson','go(1)','primary')+'</div><div class="hero" role="img" aria-label="A robin on a snowy British postbox"></div>', '<b>Before class</b><p>Use a shared screen and give everyone paper and a pen. One person can type group decisions here. All entries stay on this device for this session. Download the letter before reloading.</p><p>Allow 45 minutes for British Christmas traditions and 45 for the round robin. Each activity also has a shorter route for a 60-minute class.</p><p>Open the teacher guide on a second screen or open this file on your phone for the listening script. Notes on this screen are visible to the class when opened. All exam practice is original and shortened. The pictures are illustrations.</p>', ['exam']);
+let qi=0,guesses={};
+function quiz(){let [claim,key,reason]=prompts[qi],g=guesses[qi];$('quiz').innerHTML='<div class="row"><span class="num">Claim '+(qi+1)+' of 10</span><div class="push options">'+button('‹ Previous','moveQ(-1)','mini')+button('Next claim ›','moveQ(1)','mini')+'</div></div><div class="quote">'+claim+'</div>'+row([1,0].map((x,i)=>'<button aria-pressed="'+(x===g)+'" onclick="guesses[qi]='+x+';quiz()">'+['Genuine','Invented'][i]+'</button>').join('')+(g==null?'':button('Hide answer','delete guesses[qi];quiz()','mini')))+(g==null?'<p class="muted">Agree on your verdict before you choose.</p>':'<div role="status" class="feedback '+(key===g?'':'bad')+'"><strong>'+(key?'Genuine. ':'Invented. ')+'</strong>'+reason+'</div>');let b=many('button',$('quiz'));b[0].disabled=!qi;b[1].disabled=qi===9}
+function moveQ(d){qi+=d;quiz()}
+add('Surely that’s made up?','British traditions',title('Surely that’s made up?','Vote on your own first. If you disagree, try to change someone’s mind.')+'<div id="quiz" class="panel"></div><div class="pad sm">'+spec+'</div>','<b>6 minutes, or 5 on the short route.</b> Use thumbs up or down for simultaneous votes. Tap the class verdict for a short explanation. Give the sceptic the floor when everyone else agrees. On the short route pick six claims.',['weather','wales','verses','six','panto','cracker','chart','food','box']);
+add('Who’s at the door?','The Mari Lwyd',split(title('Who’s at the door?')+'<p>In parts of Wales, a winter visitor called the <b>Mari Lwyd</b> comes calling. The singers outside want to come in. The people inside try to keep them out. In a contest called <i>pwnco</i>, they exchange verses.</p><h3 class="pad">Your turn</h3><p>One pair knocks. The other invents an excuse. Keep the exchange going for four lines. Rhyming is optional.</p><blockquote>“We’ve crossed the hills through wind and rain.”<br>“How lovely. Off you go again.”</blockquote>',pic('','The ribboned Mari Lwyd and singers at a Welsh cottage')),'<b>2 minutes on either route.</b> This is a playful English adaptation of a Welsh tradition. Invite each student to add one line. Try ending in “door”, “cake” or “tea”.',['wales','verses']);
+const forms=[['speculation'],['significance'],['unexpected'],['dominance','domination']],kw=[['deliberately glossed over','intentionally glossed over','purposely glossed over'],['blow your own trumpet'],['with a pinch of salt'],['played down the seriousness of','played down the extent of','played down the severity of','played down the scale of']];
+function gap(k,i,word){return '<input class="blank" id="'+k+i+'" oninput="this.style.width=Math.max(15,this.value.length+3)+\'ch\';this.classList.remove(\'ok\',\'bad\');$(\''+k+'result\').innerHTML=\'\'" autocomplete="off" spellcheck="false" aria-label="Gap '+(i+1)+'" placeholder="'+(i+1)+'"> <b class="sm">'+word+'</b>'}
+function checker(k){return row(button('Check answers',"checkGaps('"+k+"',false)",'primary')+button('Show key',"checkGaps('"+k+"',true)")+button('Clear',"clearGaps('"+k+"')"))+'<div role="status" id="'+k+'result"></div>'}
+function clearGaps(k){for(let i=0;i<4;i++){let el=$(k+i);el.value='';el.oninput()}}
+function checkGaps(k,all){let answers=k==='f'?forms:kw;$(k+'result').innerHTML=answers.map((a,i)=>{let el=$(k+i),v=el.value.trim().toLowerCase().replace(/\s+/g,' '),ok=a.includes(v);el.className='blank '+(ok?'ok':v?'bad':'');return '<span class="'+(ok||all?'ok':'bad')+'">'+(i+1)+' '+(ok?'✓ '+v:all?a.join(' / '):v?'Check again':'Still open')+'</span>'}).join(' &nbsp; ');$(k+'result').scrollIntoView({block:'nearest'})}
+add('Christmas number one','Use of English Part 3',title('Christmas number one','Use the word beside each gap to form a word that fits. Work in pairs, then compare.')+'<div class="letter"><p>Every December, there’s considerable '+gap('f',0,'SPECULATE')+' about which artist will top the UK singles chart at Christmas. The position has taken on a cultural '+gap('f',1,'SIGNIFY')+' of its own.</p><p>The race has produced some decidedly '+gap('f',2,'EXPECT')+' results. Novelty records and charity singles have outsold releases by established artists. Some fans have even organised campaigns to challenge the apparent '+gap('f',3,'DOMINATE')+' of TV talent shows.</p></div>'+checker('f'),'<b>4 minutes, or 3.</b> Each student owns a gap and explains the part of speech. Ask why “unexpected” needs a negative prefix. Accept “domination” if a student can justify it.',['chart']);
+add('Your Christmas single','The chart campaign',title('Which song gets your vote?')+'<p class="quote">In 2009, a fan campaign took Rage Against the Machine’s <i>Killing in the Name</i> to Christmas number one, ahead of the winner of <i>The X Factor</i>.</p><p>Choose the least Christmassy song you’d like to hear at number one. You have <b>20 seconds</b> to win everyone over.</p>'+row(button('Start 20 seconds','clock(this,20)')+'<span class="clock" role="timer">0:20</span>')+'<p class="muted">Vote for someone else’s song. What persuaded you?</p>','<b>3 minutes, or 2.</b> Four short pitches. If the result is tied, give the finalists one sentence each. No music playback needed.',['chart']);
+let tick,previousTimer;function clock(btn,n){stopClock();previousTimer=btn.nextElementSibling;let out=btn.nextElementSibling,end=Date.now()+1000*n;tick=setInterval(()=>{let s=Math.max(0,Math.ceil((end-Date.now())/1000));out.textContent=s?Math.floor(s/60)+':'+String(s%60).padStart(2,'0'):'Time’s up';if(!s)stopClock()},150)}function stopClock(){clearInterval(tick);if(previousTimer){previousTimer.textContent=previousTimer.dataset.initial;previousTimer=null}}
+const script=[['Woman','I have to admit, when you suggested spending Saturday afternoon watching a man in an enormous dress argue with a talking goose, I did wonder what I’d done to deserve it.'],['Man','You seemed to be enjoying yourself by the interval.'],['Woman','I was! I expected the children to love it, obviously. What I hadn’t anticipated was how much of the dialogue would go straight over their heads. Some of those remarks about the local council were positively vicious.'],['Man','And surprisingly accurate. Although I suspect that if you’d watched a recording of it at home, you’d have wondered what all the fuss was about.'],['Woman','Absolutely. Take that scene with the giant. On paper, it was painfully predictable. But having three hundred people screaming contradictory instructions at someone who was deliberately ignoring them was genuinely hilarious.'],['Man','Exactly. Even the jokes that fell flat became funny because everyone started groaning.'],['Woman','Mind you, I still haven’t forgiven you for volunteering me to go on stage.']].map(([who,line])=>'<p><b>'+who+'</b> '+line+'</p>').join('');
+const vocab=[['over the top','wildly exaggerated'],['tongue-in-cheek','deliberately playful, despite sounding serious'],['heckle','interrupt a performer with a shouted comment'],['get into the spirit of it','join in enthusiastically'],['fall flat','get little or no reaction'],['double entendre','a phrase with two meanings, one often suggestive']];
+add('A night at the panto','Christmas theatre',split(title('A night at the panto','At a British pantomime you might meet a talking goose and hear jokes about the local council. Which of these would you expect?')+vocab.map(([w,d])=>fold(w,'<p>'+d+'</p>')).join(''),pic('panto','A panto performer and a goose on stage')),'<b>3 minutes, or 2.</b> A panto is a family comedy, often based on a fairy tale. Click a phrase for its meaning. Ask which expressions apply to the actor and which to the audience. Open the teacher guide on a separate screen before moving on.',['panto']);
+const mcdata={
+listen:[['What surprised the woman?',['How sophisticated some of the humour was','How well the cast sang','How enthusiastic the children were'],0,'She expected the children to enjoy it. The jokes aimed at adults took her by surprise.'],['What do both speakers agree about?',['The show would have benefited from a shorter running time.','The audience made the experience enjoyable.','The performers occasionally took the comedy too far.'],1,'He doubts it would work at home. She remembers the crowd making a predictable scene hilarious.']],
+read:[['What does Margaret imply about Oliver’s job?',['He has few prospects.','The opening description makes it sound grander than it is.','He exaggerates his responsibilities.','His boss expects too much.'],1,'The breakfast shift puts “a leading international company” in a different light. His employer remains a mystery.'],['What can we infer about Richard’s departure?',['They had planned it.','It gave them an expensive new hobby.','It may have affected their finances.','He fell out with colleagues.'],2,'The switched-off heating hints at saving money. We never learn why he left.'],['How would you describe the letter?',['Bitter and accusatory','Enthusiastic and sentimental','Detached and indifferent','Wry and self-deprecating'],3,'The joke about the stationary car and the wish for an uneventful Christmas let us laugh with the writer.']],
+cloze:[['1',['drag','draw','pull','lift'],1,'draw attention to'],['2',['hold','carry','give','pass'],2,'give the impression of'],['3',['get','go','turn','come'],3,'come across as'],['4',['have','make','take','carry'],0,'have the opposite effect']]};
+function mc(k,i){let [q,a]=mcdata[k][i];return '<div id="'+k+i+'" class="choices '+(k==='cloze'?'row':'stack')+'"><h3>'+q+'</h3>'+a.map((v,j)=>'<button aria-pressed="false" onclick="selectMC(this)"><span>'+'ABCD'[j]+'</span><span>'+v+'</span></button>').join('')+'</div>'}
+function selectMC(b){let box=b.parentElement;many('button',box.closest('section')).forEach(el=>el.classList.remove('ok','bad'));many('button',box).forEach(x=>{x.className='';x.setAttribute('aria-pressed',x===b)});$(box.id.slice(0,-1)+'key').innerHTML=''}
+function mcControls(k){return row(button('Reveal answers',"mcKey('"+k+"')",'primary')+button('Try again',"mcKey('"+k+"',true)"))+'<div role="status" id="'+k+'key" class="sm"></div>'}
+function mcKey(k,reset=false){$(k+'key').innerHTML=mcdata[k].map((a,i)=>{many('button',$(k+i)).forEach((el,j)=>{if(reset)el.setAttribute('aria-pressed',false);el.className=reset?'':j===a[2]?'ok':el.getAttribute('aria-pressed')==='true'?'bad':''});return reset?'':'<b>'+(i+1)+' '+'ABCD'[a[2]]+'</b> '+a[3]}).join(reset?'':' &nbsp; ');if(!reset)$(k+'key').scrollIntoView({block:'nearest'})}
+add('After the show','Listening Part 1',title('After the show','Listen twice to two friends discussing a pantomime. What clues support your choices?')+grid(mc('listen',0),mc('listen',1))+mcControls('listen')+fold('Read the transcript',script),'<b>5 minutes, or 4.</b> Read this twice while students look at the questions. Use a brief pause between speakers. They compare after the second reading.<h3>Teacher read-aloud</h3>'+script+'<p><b>Key</b> 1 A, 2 B. Ask what “go straight over their heads” means.</p>');
+add('Oh no, it isn’t!','Audience participation',title('Oh no, it isn’t!','One actor makes an outrageous announcement. Everyone else contradicts it.')+'<div class="quote">“I’ve got wonderful news. You’re all staying for an extra hour of grammar!”</div><div class="quote gold">“Oh no, we’re not!”</div><div class="quote">“Oh yes, you are!”</div><p>Change the announcement. Can the audience get the pronoun and auxiliary right first time?</p>'+fold('Try a harder one','<p>“You should all buy me a present.” &nbsp; “Oh no, we shouldn’t!”</p>'),'<b>2 minutes, or 1.</b> Start with the exchange on screen. Invite the class to use “have”, “can”, “will” or “did” in their own version.');
+const items=[['Crackers',15],['Food tasting',35],['Pantomime',50],['Jumper contest',10],['Music contest',20],['Mari Lwyd performance',30],['Pub quiz',15],['Secret Santa',20]],comp=['Your budget drops to £60.','Half the guests would rather watch than join in.','The university wants visitors to learn where the traditions come from.','Your guests think Christmas has become too commercial.'];
+let plans=[[],[]],twists=[-1,-1];
+function budget(){[0,1].forEach(t=>{let p=plans[t],max=twists[t]===0?60:80,total=p.reduce((s,n)=>s+items[n][1],0),x=twists[t];$('pair'+t).innerHTML='<div class="row"><b>Pair '+'AB'[t]+'</b><span class="push '+(total>max?'bad':'ok')+'">£'+total+' / £'+max+' &nbsp; '+(total>max?'£'+(total-max)+' over':'£'+(max-total)+' left')+'</span></div><div class="prices">'+items.map(([a,c],i)=>'<button class="mini" aria-pressed="'+p.includes(i)+'" onclick="pick('+t+','+i+')">'+a+' <b>£'+c+'</b></button>').join('')+'</div>'+row(button(x<0?'Draw a complication':'Change complication','twist('+t+')','mini')+button('Reset','plans['+t+']=[];twists['+t+']=-1;budget()','mini'))+(x<0?'':'<p class="gold sm">'+comp[x]+'</p>')})}
+function pick(t,i){let p=plans[t];if(p.includes(i))p.splice(p.indexOf(i),1);else p.push(i);budget()}
+function twist(t){let a=[0,1,2,3].filter(i=>!twists.includes(i));twists[t]=a[Math.floor(Math.random()*a.length)];budget()}
+add('The Christmas budget','Speaking Part 3',title('Spend £80 on Christmas','Two pairs are planning a British Christmas at an Italian university. How appealing would each activity be to students experiencing it for the first time?')+grid('<div id="pair0"></div>','<div id="pair1"></div>')+row(button('Discuss for 2 minutes','clock(this,120)')+'<span class="clock">2:00</span>'+button('Decide in 1 minute','clock(this,60)')+'<span class="clock">1:00</span>')+fold('Negotiating','I’m not entirely sold on… / We could do away with… / Much as I like the idea,… / On balance, I’d be inclined to…'),'<b>12 minutes, or 7.</b> Pairs talk simultaneously, discuss for two minutes and then agree on a programme in one. Each pair enters its choices. Draw a complication for each, revise and pitch the plans. Ask which guests might feel left out. Short route skips the pitches. Prices are fictional.',['exam']);
+const jokes=[['What do snowmen eat for breakfast?',4,'Frosties is a cereal. Frost is also frozen moisture.'],['Why was the Christmas tree so bad at knitting?',5,'A Christmas tree and a knitter can both drop their needles.'],['What do you call a snowman in July?',2,'A melted snowman leaves a puddle.'],['Why did the turkey join the band?',0,'Drumsticks are both turkey legs and what a drummer holds.'],['What do you get if you eat Christmas decorations?',1,'Tinsel and tonsillitis combine to make a terrible diagnosis.'],['What do you call a reindeer with no eyes?',3,'Say “no eye deer” quickly in a non-rhotic British accent. It sounds like “no idea”.']];
+const endings=['It had the drumsticks.','Tinsellitis.','A puddle.','No eye deer.','Frosties.','It kept dropping its needles.'];
+let matched=[],sel=-1;
+function matchJ(){let left=jokes.map(([q,k],i)=>'<button '+(matched.includes(i)?'disabled':'')+' aria-pressed="'+(i===sel)+'" onclick="sel='+i+';matchJ()"><span>'+(i+1)+'</span> '+q+(matched.includes(i)?' ('+'ABCDEF'[k]+')':'')+'</button>').join(''),right=endings.map((q,i)=>'<button '+(matched.some(j=>jokes[j][1]===i)?'disabled':'')+' onclick="judgeJ('+i+')"><span>'+'ABCDEF'[i]+'</span> '+q+'</button>').join('');$('jokes').innerHTML='<div class="stack">'+left+'</div><div class="stack">'+right+'</div>'}
+function judgeJ(i){if(sel<0)return toast('Choose a question first.');if(jokes[sel][1]!==i)return toast('Try another punchline.');$('punch').textContent=jokes[sel][2];matched.push(sel);sel=-1;matchJ()}
+add('Christmas crackers','Wordplay',title('Christmas crackers','Pick a question and its punchline. Explain the joke before you check the match.')+'<div id="jokes" class="jokes"></div><div class="row">'+button('Reset','matched=[];sel=-1;matchJ();$(\'punch\').textContent=\'\'','mini')+'<span role="status" class="sm gold" id="punch"></span></div>','<b>5 minutes, or 2.</b> Key 1 E, 2 F, 3 C, 4 A, 5 B, 6 D. Have students say the last answer aloud. On the short route do just 2, 4 and 6.',['cracker']);
+add('The worst joke wins','Wordplay',split(title('The worst joke wins')+'<p>In pairs, write a terrible cracker joke. Alternatively, try translating an Italian joke into English.</p><div class="quote">Which joke deserves the loudest groan?</div>'+fold('Need a starting point?','<p>Think of two meanings of <i>present</i>, <i>wrap</i> or <i>cold</i>. Try starting with “Why did…?”</p>'),pic('crack','Christmas crackers, a gold paper crown and a mince pie')),'<b>3 minutes, or 1.</b> If time is short, vote on the existing jokes and ask which would survive translation.');
+const halfway=slides.length;
+const whit='<div class="letter"><p>Dear friends,</p><p>What an extraordinary year it has been! We scarcely know where to begin.</p><p>Oliver has finally secured a position with a leading international company. He claims to be enjoying the experience immensely, although the early starts have taken some getting used to. Apparently, the breakfast shift is particularly demanding.</p><p>Meanwhile, Sophie has embarked on what she describes as a journey of self-discovery. We had rather hoped this journey might take her beyond the boundaries of her bedroom, but there’s still time.</p><p>Richard and I have been fortunate enough to spend considerably more time together since his unexpected departure from the company in March. We’ve consequently discovered a shared passion for long walks, particularly on days when the heating is switched off.</p><p>Our summer holiday was equally memorable. We spent a fortnight exploring the British countryside, much of which we could admire from the comfort of our stationary car.</p><p>Still, we have our health, each other and, following several lengthy telephone conversations, a partial refund from the holiday company.</p><p>Wishing you a wonderfully uneventful Christmas,<br>Margaret and Richard</p></div>';
+add('The Christmas round robin','Family letters',split(title('The Christmas round robin')+'<p>Some families slip a letter inside their Christmas cards. Everyone on the list gets the same account of the year, right down to the dog’s achievements.</p><p class="quote">What would you tell your grandparents, your old neighbours and your boss in the same letter?</p><p class="muted">What would you quietly leave out?</p>',pic('mail','A Christmas letter and a fountain pen by candlelight')),'<b>1 minute on either route.</b> Establish the idea of one letter going to many different readers. Elicit one potential problem.',['letter']);
+add('News from the Whitmores','Reading Part 5',title('News from the Whitmores','Which details make you suspect there’s more to the story?')+'<div class="twocol">'+whit+'</div>','<b>3 minutes, or 2.</b> Allow a silent first reading. Ask each student to choose one detail they would ask Margaret about.');
+add('Between the lines','Reading Part 5',title('Between the lines','What does the letter suggest? Point to the words that support your answer.')+'<div class="row">'+button('Open the letter',"modal('News from the Whitmores',whit)")+'</div><div class="grid reads">'+[0,1,2].map(i=>'<div>'+mc('read',i)+'</div>').join('')+'</div>'+mcControls('read'),'<b>4 minutes, or 3.</b> Key 1 B, 2 C, 3 D. Invite one reader to challenge an inference. The text never confirms where Oliver works or whether Richard lost his job.');
+add('The Ministry of Spin','Use of English Part 4',title('The Ministry of Spin','Complete each sentence with three to six words, including the unchanged key word.')+[
+['Martin deliberately avoided mentioning the less successful aspects of his business.','GLOSSED','Martin ',' the less successful aspects of his business.'],
+['There’s no need to boast about everything you’ve achieved.','TRUMPET','There’s no need to ',' about everything you’ve achieved.'],
+['I’d be sceptical about what she says about her extraordinary lifestyle.','PINCH','I’d take what she says about her extraordinary lifestyle ','.'],
+['The family made their financial difficulties sound less serious than they were.','PLAYED','The family ',' their financial difficulties.']].map(([q,w,a,b],i)=>'<div class="rule"><p>'+q+' <b>'+w+'</b></p><div>'+a+gap('k',i,'')+b+'</div></div>').join('')+checker('k'),'<b>5 minutes, or 3.</b> Give each student one item to solve and explain. The key gives sample solutions. Accept other grammatical paraphrases of the same meaning within the word limit. “Gloss over” omits or skims over details. “Play down” makes something seem less serious.');
+const spin=[['You went to the gym twice.','I’ve taken my first steps towards a more active lifestyle.'],['Your podcast has three listeners.','I know my entire audience by name.'],['You failed your driving test for the fourth time.','My examiner and I are now on first-name terms.'],['You moved back in with your parents.','I’m delighted to announce a long-awaited family reunion.'],['Your biggest purchase was an air fryer.','We’ve invested in the latest kitchen technology.'],['You spent the summer playing video games.','I devoted the entire summer to developing my skills as a player.']];
+let si=0;
+function spinning(i=0){si=(si+i+spin.length)%spin.length;$('spins').innerHTML='<div class="num">Situation '+(si+1)+' of 6</div><div class="quote">'+spin[si][0]+'</div>'+row(button('Previous','spinning(-1)')+button('Next situation','spinning(1)','primary'))+fold('One possible version','<p>'+spin[si][1]+'</p>')}
+add('Put a spin on it','Paraphrasing',title('Put a spin on it','Give the family something to boast about without telling an outright lie.')+'<div class="panel" id="spins"></div><p class="pad">Which detail did the speaker gloss over? Would you take the news with a pinch of salt?</p>','<b>5 minutes, or 3.</b> A student offers a version. The next person improves one word or adds a detail that could plausibly be true. Swap speakers. Use two prompts if time is short.');
+add('The humblebrag','Use of English Part 1',title('The humblebrag','Which word fits each gap? Listen for the words that usually go together.')+'<div class="letter">Few things are quite as irritating as someone who constantly feels the need to <b>(1) _____</b> attention to their achievements. The humblebrag is arguably even more annoying. It involves disguising a boast as a complaint, often in an attempt to <b>(2) _____</b> the impression of modesty.<p class="pad">People who do this may be unaware that their remarks can <b>(3) _____</b> across as insincere. Their attempts to appear modest may ultimately <b>(4) _____</b> the opposite effect.</p></div><div class="clozes">'+[0,1,2,3].map(i=>mc('cloze',i)).join('')+'</div>'+mcControls('cloze'),'<b>4 minutes, or 2.</b> Key 1 B, 2 C, 3 D. Ask students to cover the choices and retrieve the full phrases after checking.');
+const brags=[['I wish people would stop asking me for advice just because I got the highest mark in the class.','A likely humblebrag. Does the listener need to know about the mark?'],['I’m really proud of how well I did in my exams.','Straightforward pride. Is that always boasting?'],['I bought a gym membership in January. The gym has done very well out of it.','Self-deprecating humour. How often do you think the speaker went?'],['It’s exhausting having to decide which university offer to accept.','A genuine dilemma or a humblebrag. Who is listening?'],['I can’t believe I missed the last train again.','Probably a straightforward complaint.'],['My cooking has improved considerably. The smoke alarm barely recognises me these days.','Self-deprecating humour. The second sentence changes the first.']];
+add('Was that a compliment to yourself?','Tone and intention',title('Was that a compliment to yourself?','Pride, a complaint, a humblebrag or a joke at your own expense? Read a line aloud, then open it for another view.')+brags.map(([q,a])=>'<details class="rule brag"><summary>'+q+'</summary><p class="muted">'+a+'</p></details>').join(''),'<b>3 minutes, or 2.</b> Compare the first and fourth remarks. Let a student change the intonation or the listener and defend a different interpretation.');
+const familyStart=slides.length;
+const months='January February March April May June July August September October November December'.split(' '),events=['Somebody accidentally became locally famous.','A romantic misunderstanding involved a delivery driver.','The council sent the family a strongly worded letter.','Someone started a business that lasted eleven days.','The family pet became considerably wealthier than expected.','Someone withdrew a wedding invitation.','The family holiday made the local news.','Somebody came back from abroad with an unexpected passenger.','A neighbour installed a security camera specifically because of the family.','Somebody won an award they were reluctant to accept.','An innocent purchase led to an ongoing legal dispute.','A local establishment asked the family never to return.'];
+const info=['Surname','Home town','Family pet','Relative 1','Relative 2','Relative 3','Relative 4'],examples=['Patel','York','Clive, a retired racing pigeon','Maya, 24, cousin, trainee chef','Name, age, relationship, job','Name, age, relationship, job','Name, age, relationship, job'];
+add('The family meeting','A year to remember',title('The family meeting','You’re all part of one fictional family. Agree on a surname, a home town and a pet. Each of you invents one relative.')+grid('<h3>Our household</h3>'+info.slice(0,3).map((w,i)=>field(w,i)).join('')+fold('How does this work?','<p>“I’m Maya, your cousin. I’m 24 and I work in a restaurant. I’m the one who gave Clive a key to the house.”</p>'),'<h3>Who’s who?</h3>'+info.slice(3).map((w,i)=>field(w,i+3)).join(''))+'<p class="muted pad sm">Keep the details on paper or type them here. The notebook keeps your ideas together on this screen.</p>','<b>3 minutes, or 2.</b> The four students invent their own relatives. Agree on how they are connected. Use the extra fields only if useful. No personality cards, scores or language requirements.');
+function field(w,i){return '<label class="stack pad"><span class="label">'+w+'</span><input id="fam'+i+'" placeholder="'+examples[i]+'"></label>'}
+let selected=[],notes=Array(12).fill(''),month=-1;
+function chooseMonth(i){month=i;if(!selected.includes(i))selected.push(i);incident()}
+function draw(){let rest=events.map((_,i)=>i).filter(i=>!selected.includes(i));if(rest.length)chooseMonth(rest[Math.floor(Math.random()*rest.length)])}
+function discard(){if(notes[month]&&!confirm('Remove this incident and its note?'))return;notes[month]='';selected=selected.filter(n=>n!==month);month=selected.at(-1)??-1;incident()}
+function incident(){$('incident').innerHTML=row(button(selected.length?'Draw another month':'Draw a month','draw()','primary')+'<span class="muted">'+selected.length+' of 12 drawn</span>')+'<div class="chips">'+months.map((m,i)=>'<button aria-pressed="'+(i===month)+'" onclick="chooseMonth('+i+')">'+(selected.includes(i)?'✓ ':'')+m.slice(0,3)+'</button>').join('')+'</div>'+(month<0?'<p class="pad">Who was responsible? What happened next? Can you link it to an earlier incident?</p>':'<div class="panel pad"><b>'+months[month]+'</b><p class="quote">'+events[month]+'</p><textarea aria-label="What really happened" placeholder="Who was involved? What went wrong?" rows="2" oninput="notes[month]=this.value">'+esc(notes[month])+'</textarea>'+button('Drop this incident','discard()','mini')+'</div>');$('incident').querySelector('button').disabled=selected.length===12}
+add('What happened this year?','A year to remember',title('What happened this year?','Take turns drawing a month or choosing one. Together, invent what happened. How many incidents can you blame on the same person?')+'<div id="incident"></div>','<b>5 minutes, or 3.</b> Aim for six to eight linked ideas or four on the short route. Give each student a turn before anyone goes again. Encourage a running joke. Reopen drawn months to change notes. The notebook lists everything in calendar order.');
+function family(i){return $('fam'+i).value.trim()}
+function notebook(){let fam=info.map((w,i)=>family(i)?'<p><b>'+w+'</b> '+esc(family(i))+'</p>':'').join('');return (fam||'<p>Use your family details on paper.</p>')+'<h3 class="pad">The year so far</h3>'+([...selected].sort((a,b)=>a-b).map(i=>'<div class="rule"><b>'+months[i]+'</b> '+events[i]+'<div class="pre muted">'+esc(notes[i])+'</div></div>').join('')||'<p>No months drawn yet.</p>')}
+add('What shall we tell everyone?','The family letter',title('What shall we tell everyone?','Share out the stories. Each of you writes one part of the same Christmas letter. Decide what to tell the relatives and what they can live without.')+grid('<h3>What really happened</h3><p>Uncle Derek booked an entire coach by mistake. To get his money back he sold tickets to strangers.</p>'+fold('What the family printed','<blockquote class="letter">Derek surprised us all by branching out into tourism. His first excursion was certainly an experience none of his passengers will ever forget.</blockquote>'),'<h3>Over to you</h3><p>Write on paper or use the shared draft on the next screen. Who will open the letter? Who gets the last word?</p>'+fold('A few opening lines','<p>We owe some of you an explanation…</p><p>Those of you who saw the local news in July will already know…</p><p>Much to our surprise…</p><p>What we hadn’t bargained for was…</p>'))+row(button('See our family notebook',"showBook()")),'<b>5 minutes, or 3.</b> Let all four write simultaneously on paper, however much they fancy. They can read the pieces in order or take turns typing. The notebook belongs to this browser tab. Separate devices do not sync.');
+add('The editorial meeting','The family letter',title('The editorial meeting','Read the four pieces in order. Fix any contradictions, choose a family photo and agree who must never receive this letter.')+'<div class="grid drafts">'+[0,1,2,3].map(i=>'<label><span class="label" id="author'+i+'">Part '+(i+1)+'</span><textarea rows="4" id="part'+i+'" placeholder="'+['Dear friends,','Meanwhile…','Some of you may have heard…','With love from…'][i]+'"></textarea></label>').join('')+'</div>'+row(button('Read the letter','go(at+1)','primary')+button('Family notebook','showBook()')),'<b>4 minutes, or 2.</b> Let students suggest a single edit to someone else’s section. If you are working on paper, arrange the pages and go straight to the reading. Typed contributions appear in the final letter exactly as entered.');
+add('The Christmas postbag','The family letter', '<div id="post"></div>','<b>3 minutes, or 2.</b> One person reads the whole thing, or pass it round. Ask who would be first to ring and which line would prompt the call. Download the plain-text letter if you typed it here. The notes about what really happened stay out of the letter.');
+function letter(){return [0,1,2,3].map(i=>$('part'+i).value.trim()).filter(Boolean).join('\n\n')}
+function post(){let name=family(0),msg=letter();$('post').innerHTML=title(name?'Christmas with the '+esc(name)+' family':'The Christmas postbag')+(msg?'<div class="letter pre rule">'+esc(msg)+'</div>'+row(button('Download letter','saveLetter()','primary')+button('Edit the draft','go(at-1)')):split('<p>Read your letter aloud. Pass the page to the next relative whenever the story changes hands.</p>'+row(button('Open the shared draft','go(at-1)')),pic('mail','The finished Christmas letter')))+'<div class="quote gold">Who will be the first to ring, and what will they want to know?</div>'}
+function saveLetter(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([letter()],{type:'text/plain;charset=utf-8'}));a.download='Christmas_round_robin.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+function toast(msg){$('toast').textContent=msg;clearTimeout(toastTime);toastTime=setTimeout(()=>$('toast').textContent='',2500)}
+function modal(label,html){$('modalHead').textContent=label;$('modalBody').innerHTML=html;if(!$('modal').open)$('modal').showModal();$('modal').scrollTop=0}
+function showBook(){modal('Family notebook',notebook())}
+function notesHTML(s){return s.notes+(s.links.length?'<div class="sources pad"><b>Sources</b>'+s.links.map(k=>'<a target="_blank" rel="noopener" href="'+refs[k][1]+'">'+refs[k][0]+'</a>').join('')+'</div>':'')}
+function guide(){if($('modal').open)$('modal').close();let w=window.open('','christmasguide','width=740,height=850');if(!w){modal('Teacher guide',slides.map(s=>fold(s.name,notesHTML(s))).join(''));return}teacherWindow=w;w.document.open();w.document.write('<!doctype html><meta charset="utf-8"><title>Teacher guide | A Very British Christmas</title><style>body{background:#fffbf2;color:#182f3c;font:18px/1.5 system-ui;max-width:760px;margin:2em auto;padding:0 6vw}a,b{color:#8e3529}a{display:block}article{border-top:1px solid #ccc;padding:1em 0;break-inside:avoid}h2{font:1.55em Georgia;margin:.4em 0}button{font:inherit}</style><h1>A Very British Christmas</h1><p>Teacher guide</p><button onclick="print()">Print guide</button> <a href="#n7">Listening script</a>'+slides.map((s,i)=>'<article id="n'+(i+1)+'"><h2>'+(i+1)+'. '+s.name+'</h2>'+notesHTML(s)+'</article>').join(''));w.document.close();w.document.getElementById('n'+(at+1))?.scrollIntoView();w.focus()}
+function go(i){if(i<0||i>=slides.length)return;stopClock();many('dialog[open]').forEach(x=>x.close());themeOpen(false);at=i;many('section').forEach((el,j)=>el.hidden=j!==at);many('#nav button').forEach((el,j)=>el.setAttribute('aria-current',j===i));$('back').disabled=!i;$('book').hidden=i<familyStart;$('chapter').textContent=!i?'A Very British Christmas':i<halfway?'British Christmas traditions':'The Christmas round robin';$('count').textContent=(i+1)+' / '+slides.length;$('track').style.width=((i+1)/slides.length*100)+'%';$('next').innerHTML=(i===slides.length-1?'Home':'Next')+icon('right');if(i===slides.length-1)post();if(i===slides.length-2)for(let j=0;j<4;j++)$('author'+j).textContent='Part '+(j+1)+(family(j+3)?' — '+family(j+3):'');$('stage').scrollTop=0;$('stage').focus({preventScroll:true})}
+function themeOpen(on){$('themes').hidden=!on;$('theme').setAttribute('aria-expanded',on)}
+$('stage').innerHTML=slides.map((s,i)=>'<section hidden aria-label="'+esc(s.name)+'" class="'+(i?'':'cover')+'">'+(i?'<div class="eyebrow">'+s.topic+'</div>':'')+s.html+'</section>').join('');
+$('nav').innerHTML=slides.map((s,i)=>(i===1||i===halfway?'<div class="eyebrow">'+(i===1?'British traditions':'The round robin')+'</div>':'')+'<button onclick="go('+i+')"><span class="num">'+(i+1)+'</span>'+s.name+'</button>').join('');
+$('menu').onclick=()=>{$('drawer').showModal();$('nav').querySelector('[aria-current=true]').scrollIntoView({block:'nearest'})};$('back').onclick=()=>go(at-1);$('next').onclick=()=>go((at+1)%slides.length);$('book').onclick=showBook;$('teach').onclick=()=>modal(slides[at].name,row(button('Open separate teacher guide','guide()'))+notesHTML(slides[at]));$('allnotes').onclick=()=>{$('drawer').close();guide()};$('theme').onclick=()=>themeOpen($('themes').hidden);
+many('[data-mode]').forEach(el=>el.onclick=()=>{document.documentElement.dataset.theme=el.dataset.mode;many('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',el===b));themeOpen(false)});
+document.addEventListener('click',e=>{if(!e.target.closest('#theme,#themes'))themeOpen(false)});
+many('[data-close]').forEach(x=>x.onclick=()=>x.closest('dialog').close());many('dialog').forEach(x=>x.addEventListener('click',e=>{if(e.target===x){let r=x.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)x.close()}}));
+function size(d){zoom=Math.max(.9,Math.min(1.6,Math.round((zoom+d)*10)/10));document.documentElement.style.setProperty('--s',zoom);$('less').disabled=zoom===.9;$('more').disabled=zoom===1.6;toast('Text '+Math.round(zoom*100)+'%')}
+$('more').onclick=()=>size(.1);$('less').onclick=()=>size(-.1);
+$('full').onclick=async()=>{try{let root=document.documentElement;if(document.fullscreenElement||document.webkitFullscreenElement)await(document.exitFullscreen||document.webkitExitFullscreen).call(document);else await(root.requestFullscreen||root.webkitRequestFullscreen).call(root)}catch{toast('Use your browser’s full-screen control on this device.')}};
+$('reset').onclick=()=>{if(confirm('Clear all answers, budgets, family notes and drafts on this screen? Download your letter first if you want to keep it.')){many('input,textarea').forEach(x=>x.value='');location.reload()}};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')themeOpen(false);if(e.metaKey||e.ctrlKey||e.altKey||e.target.matches('input,textarea,select,[contenteditable]')||document.querySelector('dialog[open]'))return;let n=({ArrowLeft:at-1,ArrowRight:at+1,Home:0,End:slides.length-1})[e.key];if(typeof n==='number'){e.preventDefault();go(n)}});
+$('stage').insertAdjacentHTML('afterbegin','<div id="decor" aria-hidden="true"></div>');many('.clock').forEach(x=>x.dataset.initial=x.textContent);quiz();budget();matchJ();spinning();incident();go(0)
+</script>
+<style>.reads{grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.reads .stack{align-content:start}.reads h3{font-size:1.01rem}.reads button{font-size:max(16px,.83rem)}.clozes{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}.clozes .row{gap:.3rem;margin:.5rem 0}.clozes button{padding:.45em;font-size:max(16px,.8rem)}.clozes .choices button span:first-child{display:none}.brag{margin:0;padding:.44rem 0}.brag summary{font-weight:450;color:var(--text);font-size:1rem}.label{margin-bottom:0}label.stack{gap:.14rem;margin-top:.55rem}.twocol .letter{font-size:1rem}.drafts{gap:.6rem 1rem}.twocol{column-fill:balance}.letter{overflow-wrap:break-word}@media(max-width:900px){.reads,.clozes{grid-template-columns:1fr}.prices{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:420px){.prices{grid-template-columns:1fr}.clozes .row{display:grid;grid-template-columns:1.2em 1fr 1fr}.clozes .row button:nth-child(4){grid-column:2}}@media(max-height:740px) and (min-width:1000px){section:not(.cover){padding:.68rem 0}.twocol .letter{font-size:.96rem}.eyebrow{margin-bottom:.55rem}.intro{margin-bottom:.8rem}.row{margin:.5rem 0}}</style>
+<style>
+@media(max-width:365px){footer button{padding:5px!important;gap:3px}footer{padding-inline:4px}#book svg{display:none}}@media(min-width:1000px){.drafts textarea{height:6.5rem}.rule:has(.blank){padding-block:.45rem}}
+@media(max-width:850px){.blank{max-width:95%}}.letter p+p{margin-top:.65em}.choices button{overflow-wrap:anywhere}
+</style><style>@font-face{font-family:CardHand;src:url(assets/christmas-lessons/494f95c587a5660e.woff)}
+html{--trim:url(assets/christmas-lessons/2f462033c170d308.png);--shine:#f9d189;--garland:#948469;--red:#a02b2d;--spruce:#14604f;--frost:#e4f5ff;--btn:#a82b2c;--bar:#091c28;--accent:#ffd28a;--bg:#0d2433;--paper:#153345;--line:#3a5867;--rays:#24455c6e;--snow:#d8eaff;--edge:#ae965e85;--frame:#e6be7269;--postal:repeating-linear-gradient(130deg,#b73a35 0 11px,#fae9c6 11px 20px,#196452 20px 31px,#fae9c6 31px 40px)}
+html[data-theme=pine]{--bg:#092723;--paper:#103b33;--bar:#061f1b;--line:#42695e;--rays:#1d584461;--snow:#f7ecd9}
+html[data-theme=paper]{--bg:#fcf4df;--paper:#fffcf4;--bar:#fffaed;--line:#cbbfa9;--accent:#962e2b;--rays:#fffcf4cc;--snow:#386158;--edge:#b7924ba1;--garland:#506653;--frame:#b4853e9e}
+header,footer{border-color:var(--frame)}
+header{padding-block:7px;isolation:isolate}
+header .brand{font-family:Lora,serif;font-weight:400;font-size:18px}
+header .sep{background:var(--frame)}
+#snowButton{padding-inline:7px}
+#snowButton[aria-pressed=true]{color:var(--accent);border-color:transparent;background:transparent;box-shadow:none}
+#snowButton:hover,#snowButton[aria-pressed=true]:hover{border-color:var(--line)}
+header .strand{position:absolute;pointer-events:none;left:25%;right:33%;top:0;height:100%;display:flex;z-index:-1;overflow:hidden}
+.strand .sweep{position:relative;flex:1}
+.sweep:before{content:"";position:absolute;inset:-27px -4px auto -4px;height:53px;border-radius:50%;border:1.75px solid var(--garland);border-top:0}
+.sweep i{width:7px;height:13px;border-radius:55% 55% 70% 70%;position:absolute;background:radial-gradient(ellipse at 42% 52%,#fff5ceaa 0%,transparent 60%),currentColor;box-shadow:0 0 7px currentColor,0 0 14px color-mix(in srgb,currentColor 56%,transparent);transform-origin:top center}
+.sweep i:before{content:"";position:absolute;width:6px;left:.5px;bottom:93%;height:5px;border-radius:1px;background:var(--garland)}
+html[data-theme=paper] .sweep i{box-shadow:0 1px 5px #b9852d5a;filter:saturate(1.4) brightness(.89)}
+#stage{position:relative;isolation:isolate;background:radial-gradient(ellipse at 48% 23%,var(--rays),transparent 82%),var(--bg)}
+section{position:relative;z-index:1}
+#decor{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+#decor:after,#decor:before{content:"";position:absolute;background:var(--trim) top right/contain no-repeat;z-index:2;pointer-events:none;width:var(--corner);height:var(--corner)}
+#decor:after{top:-.26vw;right:-.45vw}
+#decor:before{left:-.35vw;bottom:-.3vw;transform:rotate(180deg);width:calc(var(--corner)*.78);height:calc(var(--corner)*.78)}
+#decor{--corner:min(16vw,29vh)}
+#decor.compact{--corner:min(12.4vw,23vh)}
+#decor.covering{--corner:min(23vw,42vh)}
+#decor.covering:after{left:0;right:auto;transform:scaleX(-1)}
+#decor.covering:before{left:auto;right:50%;transform:scaleY(-1);width:calc(var(--corner)*.75);height:calc(var(--corner)*.75)}
+#decor.covering .rightsnow{display:none}
+#decor .fringe{position:absolute;inset:0 auto 0 0;width:4.7%;overflow:hidden;pointer-events:none}
+#decor .rightsnow{right:0;left:auto}
+.fringe i{position:absolute;top:-25px;line-height:1;font-family:Georgia,serif;font-style:normal;color:var(--snow);animation:drift var(--duration) linear infinite;animation-delay:var(--start);opacity:var(--alpha)}
+.fringe i.dot{border-radius:100%;background:var(--snow);height:1em;width:1em}
+.fringe i.star{color:var(--accent)}
+@keyframes drift{0%{transform:translate(0,-15px) rotate(0)}40%{transform:translate(5px,42vh) rotate(85deg)}75%{transform:translate(-5px,80vh) rotate(145deg)}100%{transform:translate(0,108vh) rotate(205deg)}}
+html[data-snow=off] .fringe{display:none}
+#stage section.cover{isolation:isolate}
+.hero{box-shadow:inset 4px 0 #f6d996a8,inset 8px 0 #191e2399}
+.lead{padding-left:6.5vw;position:relative}
+.lead h1{font-size:clamp(2.6rem,6.12vw,4.8rem)}
+.lead h1 i{font-size:1.115em;letter-spacing:-.05em;line-height:1.12}
+.lead p{max-width:22em;font-size:1.01rem;margin:1.25rem 0 1.4rem}
+.eyebrow:not(#drawer .eyebrow){display:flex;align-items:center;gap:.63rem;line-height:1.25;letter-spacing:.125em;font-size:max(13px,.7rem)}
+main .eyebrow:before{content:"✴";font-family:Georgia,serif;color:#fffbdf;background:var(--red);box-shadow:inset 0 0 0 1px #ffdc9855;font-size:max(14px,.94rem);display:grid;place-items:center;flex:none;width:1.55em;height:1.32em;clip-path:polygon(0 0,100% 0,85% 50%,100% 100%,0 100%,15% 50%)}
+main .eyebrow:after{content:"";height:1px;width:3.6em;background:linear-gradient(to right,var(--accent),transparent)}
+main section.postal .eyebrow:before{background:var(--spruce);content:"✉";font-family:Georgia,serif}
+main .eyebrow{margin-bottom:.53rem}
+main .lead .eyebrow{margin-bottom:.96rem}
+h2{font-size:clamp(1.87rem,3.54vw,2.7rem)}
+.pic{outline:1px solid #f5d894bb;outline-offset:-7px;box-shadow:0 0 0 1px #f4ca7d96,0 9px 22px #0002;border-radius:3px}
+footer .track{height:5px;top:-3px;background:var(--postal);box-shadow:0 0 0 1px #d5ab6355}
+footer{padding-top:10px;overflow:hidden}
+footer #chapter{font-size:17px;font-family:Lora,serif;font-style:italic;margin-left:.65em}
+footer #chapter:before{content:"✧";padding-right:.65em;color:var(--accent);font-style:normal}
+button.primary,button.primary:enabled:hover{border-radius:6px;border-color:#ce6552;box-shadow:inset 0 0 0 3px var(--btn),inset 0 0 0 4px #f4cc9360;background:var(--btn);color:#fff9eb}
+main button.primary{padding:.58em 1.2em}
+main .lead button.primary{padding:.8em 1.4em}
+main button.primary:after{content:" ✧";font-size:1em;color:var(--shine);margin-left:.5em}
+header button,footer button{border-radius:6px}
+.panel{border:1px solid var(--frame);border-radius:4px;padding:1.1rem 1.35rem}
+#quiz,#spins{position:relative;background:linear-gradient(to bottom,var(--rays),transparent 60%),var(--paper);box-shadow:inset 0 0 0 5px var(--paper),inset 0 0 0 6px var(--frame)}
+#quiz .row:first-child{margin-top:0}
+#quiz .quote,#spins .quote{max-width:31em}
+#quiz .row:nth-of-type(3) button:first-child,#quiz .row:nth-of-type(3) button:nth-child(2){padding-inline:1.45em;color:white;border:1px solid #ffffff47}
+#quiz .row:nth-of-type(3) button:first-child{background:#17604e}
+#quiz .row:nth-of-type(3) button:nth-child(2){background:#a4322f}
+#quiz .row:nth-of-type(3) button[aria-pressed=true]{outline:2px solid var(--accent);outline-offset:2px}
+#quiz .row:nth-of-type(3) button:hover{filter:brightness(1.22)}
+#quiz .num,#spins .num{font-family:Lora,serif;font-style:italic;font-size:1.04rem}
+.choices button{border-radius:5px}
+.choices:not(.clozes .choices) button span:first-child{font-family:Lora,serif;font-weight:400;border-right:1px solid var(--frame);padding-right:.7em}
+.rule:has(.blank){border-top-style:dashed}
+input.blank{border-bottom-color:var(--edge)}
+#pair0>.row:first-child,#pair1>.row:first-child{border-bottom:1px dashed var(--edge);margin-top:0;padding-bottom:.42em}
+#pair0>.row:first-child b,#pair1>.row:first-child b{color:#fff9e6;display:inline-block;background:var(--red);font:italic 1.03em Lora,serif;padding:.15em 1.12em .22em .65em;clip-path:polygon(0 0,100% 0,89% 50%,100% 100%,0 100%)}
+#pair1>.row:first-child b{background:#14604f}
+#pair0 .prices button[aria-pressed=true]{background:#962e2b}
+#pair1 .prices button[aria-pressed=true]{background:#115746}
+.prices button[aria-pressed=true],.prices button[aria-pressed=true] b{color:#fff9e8}
+#jokes button{position:relative;border-radius:5px;padding-inline-start:1.03em;overflow:hidden}
+#jokes button:before{content:"";position:absolute;inset:0 auto 0 0;width:6px;background:repeating-linear-gradient(135deg,#eacb8d 0 3px,var(--red) 3px 9px)}
+#jokes .stack:nth-child(2) button:before{background:repeating-linear-gradient(135deg,#eacb8d 0 3px,var(--spruce) 3px 9px)}
+#jokes button:disabled:before{opacity:.3}
+#jokes button[aria-pressed=true]{background:var(--red);color:white}
+#jokes button[aria-pressed=true] span{color:var(--shine)}
+#jokes button span{font-family:Lora,serif;margin-right:.4em}
+.twocol,#post .pre,#modalBody>.letter,.drafts textarea{
+  border-radius:3px;color:#222e36;background:linear-gradient(112deg,#fffaf0,#fbf0d7) padding-box,var(--postal) border-box;border:6px solid transparent;box-shadow:0 6px 15px #0002;caret-color:#222e36;color-scheme:light
+}
+.twocol,#modalBody>.letter,#post .pre{padding:.86rem 1.2rem;column-rule:1px solid #c9b68c}
+.twocol .letter p:first-child,.twocol .letter p:last-child,#modalBody>.letter p:first-child,#modalBody>.letter p:last-child{font:1.27em/1.1 CardHand,cursive;color:#93322b}
+.twocol .letter p+p{margin-top:.46em}
+.twocol .letter{line-height:1.42}
+#post .pre{padding:1.5rem 1.7rem;max-width:48rem}
+.drafts textarea{border-width:0 0 4px;padding:.6em .8em;line-height:1.36;box-shadow:none}
+.drafts textarea::placeholder{color:#675a44;opacity:1;font-family:CardHand,cursive;font-size:1.35em}
+.drafts label{position:relative}
+.drafts .label{font-family:Lora,serif;font-style:italic;color:var(--accent);margin-bottom:.18rem}
+#incident .chips button{font-family:Lora,serif}
+#incident .chips button[aria-pressed=true]{background:var(--red);color:#fff9ec}
+#incident .panel>b{font:1.7rem/1 CardHand,cursive}
+dialog{border-top:4px solid var(--edge)}
+#drawer{border-top:0;border-bottom:5px solid transparent;background:linear-gradient(var(--bg),var(--bg)) padding-box,var(--postal) border-box}
+#drawer .row:first-child strong{font:1.24em Lora,serif}
+#drawer .eyebrow{padding-block:.42rem;border-block:1px solid var(--frame)}
+#drawer nav button[aria-current=true] .num{color:var(--text)}
+@media(min-width:1000px){
+  section:not(.cover){padding-block:1.05rem}
+  .drafts textarea{height:6rem}
+  section:nth-of-type(13) .eyebrow{margin-bottom:.34rem}
+  section:nth-of-type(13) .intro{margin-bottom:.68rem}
+}
+@media(min-width:1000px) and (max-aspect-ratio:16/9){.twocol .letter{font-size:.98rem}}
+@media(min-width:1000px) and (min-aspect-ratio:17/10){
+section:not(.cover){padding-block:.51rem}.intro{margin-bottom:.75rem}.row{margin:.5rem 0}main .eyebrow{margin-bottom:.4rem}
+.twocol .letter{font-size:.94rem}.twocol{padding:.58rem 1rem}
+.rule:has(.blank){padding-block:.38rem}
+}
+@media(max-width:1150px){header .strand{left:28%;right:37%}}
+@media(max-width:1010px){header .strand{left:32%;right:42%}.sweep:nth-child(3){display:none}}
+@media(max-width:850px){header .strand{left:11%;right:39%}.lead h1{font-size:2.55rem}.lead{padding-left:6vw}.lead p{font-size:1rem}.fringe{width:3.6%!important}#decor{--corner:13vw}#decor.compact{--corner:11vw}}
+@media(max-width:670px){header .strand{left:12%;right:49%}.sweep:nth-child(2){display:none}.sweep i{width:5px;height:10px}.sweep i:before{width:4px}.fringe{width:4.7%!important}#decor{--corner:17vw}#decor.compact{--corner:15vw}#decor.covering:after{left:auto;right:0;transform:none}#decor.covering:before{left:0;right:auto;transform:rotate(180deg);width:15vw;height:15vw}#decor.covering .rightsnow{display:block}.lead{padding:1.4rem 6.5vw 1.7rem}.lead p{margin-block:1rem}.lead h1{font-size:clamp(2.2rem,10vw,3rem)}.hero{box-shadow:inset 0 -3px #f6d996aa}.eyebrow:not(#drawer .eyebrow){max-width:78vw;gap:.45rem;letter-spacing:.085em}.eyebrow:after{display:none}.panel{padding:1rem}.twocol,#modalBody>.letter,#post .pre{padding:1rem}.twocol .letter{line-height:1.5}.pic{max-width:72vw}#jokes button{padding-left:.8em;hyphens:auto}#jokes button span{margin-right:.1em}main .lead .eyebrow{margin-bottom:.5rem}footer{padding-top:8px}}
+@media(max-width:505px){header .strand{left:12%;right:232px}.sweep i{width:4px;height:8px}}
+@media(max-width:385px){header .strand{display:none}}
+@media(max-width:420px){.lead h1{font-size:min(11.6vw,2.65rem)}}
+@media(max-height:520px) and (orientation:landscape){.lead h1{font-size:2.1rem}.lead{padding:1.5rem 5vw}.lead p{margin:.7rem 0}header,footer{padding-block:3px}#decor{--corner:9vw}}
+header .strand{position:relative;inset:auto;flex:1;align-self:stretch;height:auto;min-width:0;margin:-7px 12px 0;order:0}
+header .strand+.push{margin:0}
+.sweep:before{inset:-27px 0 auto 0}
+#decor.covering{--corner:min(18vw,31vh)}
+#decor.covering:after{top:-1.3vw;left:-.7vw}
+#decor.covering:before{right:50%;bottom:-1vw}
+#decor.compact:before{bottom:-2.3vw;left:-1.4vw}
+#decor.compact:after{right:-.85vw;top:-.6vw}
+#decor:after,#decor:before{filter:drop-shadow(0 3px 4px #0001)}
+#decor.compact{--corner:min(13.4vw,25vh)}
+#decor:not(.covering):not(.compact){--corner:min(18vw,31vh)}
+main .eyebrow:before{font-size:max(15px,.91rem);width:1.75em;height:1.35em}
+.choices button span:last-child{font-weight:475}
+#post .pre{line-height:1.56}
+footer .track{top:0;height:4px}
+@media(min-width:1000px){#decor.compact:before{bottom:-2.65vw}}
+@media(min-width:851px) and (max-width:1020px){.sweep:nth-child(2){display:none}}
+@media(max-width:850px){#decor.compact{--corner:min(14vw,23vh)}}
+@media(max-width:670px){#decor.covering:after{top:0;left:auto}#decor.covering:before{left:auto;right:-1vw;bottom:-1vw;transform:scaleY(-1)}#decor.compact:before{bottom:-4vw;left:-1.7vw}#decor.compact{--corner:min(18vw,24vh)}#decor.compact:after{right:-1.8vw}header .strand{margin-inline:2px}}
+@media(max-width:385px) and (min-width:345px){header .strand{display:flex}}
+@media(max-height:520px) and (orientation:landscape){header .strand{margin-top:-10px}#decor.covering{--corner:13vw}}
+</style><script>const scene=$('decor'),sweeps=document.querySelector('.strand');
+for(let h=0;h<3;h++){
+ const span=document.createElement('span');span.className='sweep';
+ for(let i=0;i<7;i++){
+  const t=(i+0.5)/7,bulb=document.createElement('i');
+  bulb.style.cssText='left:calc('+(t*100)+'% - 3px);top:'+(4+26.6*Math.sqrt(1-((t-.5)*1.91)**2))+'px;transform:rotate('+((.5-t)*56+((i%3)-1)*6)+'deg);color:'+['#ff7053','#ffd677','#7ce0be','#ffe4a0','#ec6853','#7cdabb','#ffcc58','#f4e3b6'][(i+h*3)%8];span.appendChild(bulb)
+ }sweeps.appendChild(span)
+}
+function snow(on){document.documentElement.dataset.snow=on?'on':'off';$('snowButton').setAttribute('aria-pressed',String(on));$('snowButton').title=on?'Turn snowfall off':'Turn snowfall on'}
+$('snowButton').onclick=()=>snow(document.documentElement.dataset.snow!=='on');
+const motion=window.matchMedia('(prefers-reduced-motion: reduce)');snow(!motion.matches);motion.addEventListener?.('change',()=>snow(!motion.matches));
+for(let side=0;side<2;side++){
+ const f=document.createElement('div');f.className='fringe'+(side?' rightsnow':'');
+ for(let i=0;i<34;i++){
+  const flake=document.createElement('i'),m=i+side*9;
+  const star=i%8===0;
+  flake.className=star?'star':i%9===1?'crystal':'dot';
+  flake.textContent=star?'✦':i%9===1?'❄':'';
+  flake.style.cssText='left:'+(7+((m*29)%78))+'%;--duration:'+(25+(m*13)%28)+'s;--start:-'+((25+(m*13)%28)*((m*59)%101)/101)+'s;--alpha:'+(star?.63:.22+(m%5)*.084)+';font-size:'+(flake.className==='dot'?1.5+(m%4)*.64:10+(m%6)*1.3)+'px';f.appendChild(flake)
+ }scene.appendChild(f)
+}
+many('section').forEach((el,i)=>el.classList.toggle('postal',i>=halfway));
+function fitDecor(){
+ const box=$('stage').getBoundingClientRect();scene.style.top=box.top+'px';scene.style.bottom=(innerHeight-box.bottom)+'px';
+ let s=document.querySelector('section:not([hidden])');if(!s)return;
+ scene.classList.toggle('covering',at===0);
+ scene.classList.toggle('compact',at!==0&&(s.querySelector('.eyebrow').getBoundingClientRect().top-$('stage').getBoundingClientRect().top<innerWidth*.075||innerWidth<700));
+}
+new ResizeObserver(fitDecor).observe($('stage'));
+new MutationObserver(fitDecor).observe($('stage'),{subtree:true,attributes:true,attributeFilter:['hidden']});
+fitDecor()
+</script></body></html>

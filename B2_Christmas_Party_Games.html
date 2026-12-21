@@ -1,0 +1,614 @@
+<!doctype html><html lang="en-GB" data-theme="night"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>We Tried It So You Don’t Have To! | B2 First for Schools</title>
+<style>
+@font-face{font-family:Lora;src:url(assets/christmas-lessons/7f7d9b82e9587352.woff)}@font-face{font-family:Lora;font-style:italic;src:url(assets/christmas-lessons/bc214f02c0f90a3e.woff)}
+*{box-sizing:border-box}html{--bg:#0e202e;--bar:#0b1b28;--text:#fff8e9;--dim:#b9c9d2;--line:#354d5c;--paper:#162e3e;--accent:#f2c37f;--good:#91dfbf;--bad:#ffac9c;--btn:#ab362e;--s:1;color-scheme:dark;font:calc(var(--s)*clamp(16px,1.53vw,26px))/1.48 system-ui,sans-serif}
+html[data-theme=paper]{--bg:#fbf6eb;--bar:#fffdf7;--text:#182f3c;--dim:#475d66;--paper:#fffdf8;--line:#cabfae;--accent:#973527;--bad:#99351e;--good:#12624f;color-scheme:light}
+html[data-theme=pine]{--bg:#0b2926;--bar:#08201e;--text:#fffaec;--dim:#c2d6c9;--line:#38605b;--paper:#163936}
+body{margin:0;color:var(--text);background:var(--bg);height:100vh;height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto}button,input,textarea,select{font:inherit;color:inherit;min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:.47em .7em;max-width:100%}button,select,summary{cursor:pointer}button{min-height:42px;font-size:max(16px,.88rem);font-weight:550;line-height:1.28;transition:background .15s;border-color:var(--line)}button:hover:not(:disabled),button[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}button[aria-pressed=true]{background:color-mix(in srgb,var(--accent) 10%,var(--paper))}button.primary,button.primary:hover:not(:disabled){background:var(--btn);border-color:#c94c42;color:white;padding-inline:1.1em}button.primary:hover{filter:brightness(1.13)}button:disabled{opacity:.42;cursor:default}input,textarea,select{font-size:max(16px,.95rem);width:100%}textarea{resize:vertical;line-height:1.5}input::placeholder,textarea::placeholder{color:var(--dim);opacity:.85}a,summary,b,strong,.gold{color:var(--accent)}b,strong{font-weight:600}a{overflow-wrap:anywhere}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}[hidden]{display:none!important}
+header,footer,.row{display:flex;align-items:center;gap:.65rem}.row{flex-wrap:wrap;margin:.8rem 0}.row>*{min-width:0}.push{margin-left:auto}header,footer{background:var(--bar);font-size:15px;gap:8px;position:relative;padding:8px 3.2vw;z-index:3}header{border-bottom:1px solid var(--line)}footer{border-top:1px solid var(--line);padding-bottom:max(8px,env(safe-area-inset-bottom))}header button,footer button,.plain{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:15px;background:transparent;min-width:40px;padding:8px 11px}header button,.plain{border-color:transparent}.brand{font-weight:600;letter-spacing:.015em}.sep{width:1px;height:20px;background:var(--line);margin:0 6px}.ico{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}.themes{position:absolute;right:3.2vw;top:97%;background:var(--bar);border:1px solid var(--line);padding:6px;border-radius:8px;box-shadow:0 10px 24px #0003;display:flex}.track{position:absolute;left:0;top:-2px;height:3px;background:var(--accent);transition:none}.count{font-variant-numeric:tabular-nums;color:var(--dim);text-align:center;min-width:68px}.muted,small,.intro{color:var(--dim)}small,.sm{font-size:max(16px,.87rem)}main{overflow:auto;scrollbar-color:var(--line) transparent;outline:none}
+section{width:min(90%,60rem);margin:auto;min-height:100%;display:flex;flex-direction:column;justify-content:center;padding:1.5rem 0;overflow-wrap:anywhere}section>*{flex-shrink:0}
+h1,h2,.quote,.serif,.letter{font-family:Lora,Georgia,serif;font-weight:400}h1,h2,h3,p{margin:0}h1{font-size:clamp(2.6rem,6.1vw,4.8rem);line-height:1.08;letter-spacing:-.043em}h2{font-size:clamp(1.87rem,3.8vw,2.7rem);line-height:1.15;letter-spacing:-.03em;margin-bottom:.5rem}h3{font-size:1.13rem;line-height:1.3;font-weight:550;margin:.45rem 0}p+p{margin-top:.7rem}.eyebrow{font-size:max(13px,.71rem);letter-spacing:.14em;text-transform:uppercase;font-weight:650;color:var(--accent);margin-bottom:.8rem}.intro{margin-bottom:1.1rem;max-width:54em}.grid,.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem}.split{grid-template-columns:1.45fr 1fr;align-items:center;gap:2.5rem}.grid>* ,.split>*{min-width:0}
+.cover{width:100%;padding:0;display:grid;grid-template-columns:1fr 1fr;align-items:stretch}.hero{background:url(assets/christmas-lessons/d1158f2804b03da4.jpg) center 52%/cover}.lead{padding:3rem 3vw 3rem 6.5vw;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.lead p{margin:1.35rem 0;color:var(--dim);max-width:24em;font-size:1.06rem}.lead .primary{padding:.8em 1.4em}.lead i{color:var(--accent)}.pic{aspect-ratio:1;background-image:url(assets/christmas-lessons/c7d52ffab2e8f355.jpg);background-size:204% 204%;background-position:1% 1%;border-radius:6px;max-width:100%;width:min(53vh,100%);justify-self:center}.panto{background-position:99% 1%}.crack{background-position:1% 99%}.mail{background-position:99% 99%}
+.quote{font-size:1.56rem;line-height:1.35;margin:.65rem 0 1.1rem;max-width:34em}blockquote,.hint{margin:.75rem 0;padding:.6rem 1rem;border-left:3px solid var(--accent);background:var(--paper)}.letter{font-size:1.06rem;line-height:1.55}.letter p+p{margin-top:.65em}.rule,.item{border-top:1px solid var(--line);padding:.66rem 0}.item{display:flex;align-items:center;gap:.65em}.item>:first-child{flex:1}.stack{display:grid;gap:.45rem}.stack button{text-align:left;padding:.6em .8em}.feedback{margin-top:.6rem;color:var(--good)}.bad{color:var(--bad)!important}.ok{color:var(--good)!important}.feedback:empty{margin:0}.feedback:not(:empty){border-left:2px solid currentColor;padding-left:.8em}.options{display:flex;flex-wrap:wrap;gap:.4rem}.choices button{display:flex;gap:.65em;align-items:baseline}.choices button span:first-child{color:var(--accent)}.choices .ok{border-color:var(--good)}.choices .bad{border-color:var(--bad)}
+details{margin-top:.65rem}details>summary{font-size:max(16px,.9rem);font-weight:550;padding:.3em 0}details[open] summary{margin-bottom:.3rem}.blank{width:15ch;border-radius:4px;padding:.17em .4em;border-width:0 0 2px;background:var(--paper)}.blank.ok{border-color:var(--good)}.blank.bad{border-color:var(--bad)}.answer{font-size:.91rem;color:var(--good);padding-top:.3rem}.panel{padding:1rem;background:var(--paper);border-radius:9px}.label{display:block;color:var(--dim);font-size:max(16px,.85rem);margin-bottom:.25rem}.twocol{columns:2;column-gap:2.3rem}.twocol p{break-inside:avoid}.mini{font-size:max(16px,.87rem);min-height:36px;padding:.36em .64em}.prices{display:grid;grid-template-columns:1fr 1fr;gap:.42rem}.prices button{display:flex;align-items:center;justify-content:space-between;text-align:left;gap:8px}.prices button b{margin-left:auto}.prices button[aria-pressed=true]:before{content:'✓'}.pad{margin-top:1rem}.clock{font-variant-numeric:tabular-nums;font-size:1.3em}.jokes{display:grid;grid-template-columns:1.65fr 1fr;gap:1rem}.jokes button{line-height:1.27;padding:.5em .7em}.jokes button:disabled{opacity:1;color:var(--good);border-color:transparent}.jokes span{color:var(--accent)}.num{font-variant-numeric:tabular-nums;color:var(--accent)}.chips{display:flex;flex-wrap:wrap;gap:.35rem}.chips button{font-size:max(16px,.8rem);min-height:36px}.pre{white-space:pre-wrap}ol,ul{margin:.45rem 0;padding-left:1.25em}li{margin:.3em 0}
+dialog{background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:10px;width:min(92vw,42rem);max-height:88dvh;padding:1rem 1.3rem 1.4rem;overflow:auto}dialog::backdrop{background:#020c16a8}dialog .row:first-child{margin:0 0 .7rem}#drawer{inset:0 auto 0 0;margin:0;height:100%;max-height:100%;width:min(92vw,390px);border-radius:0;padding:16px;font-size:16px}#drawer button{font-size:16px}#drawer nav button{width:100%;border:1px solid transparent;text-align:left;display:flex;gap:14px;background:none;padding:9px}#drawer nav button[aria-current=true]{background:var(--paper);border-color:var(--line);color:var(--accent)}#drawer .eyebrow{font-size:13px;margin:18px 0 6px}#drawer .num{min-width:23px}#modalBody{font-size:max(16px,.92rem)}.sources{font-size:.92em}.sources a{display:block;margin:.4em 0}.toast{position:fixed;left:50%;bottom:82px;transform:translateX(-50%);background:var(--text);color:var(--bar);padding:.55em 1em;border-radius:8px;z-index:8;font-size:16px;box-shadow:0 2px 20px #0005}.toast:empty{display:none}
+@media(max-width:850px){.brand,.sep,.wide{display:none}header,footer{padding-inline:3vw;gap:3px}section{width:92%}.split{gap:1rem}.grid{gap:1rem}.cover{grid-template-columns:1fr 1fr}.lead{padding:2rem 1.5rem}.lead h1{font-size:2.7rem}.quote{font-size:1.38rem}.twocol{columns:1}.prices{grid-template-columns:1fr}.jokes{gap:.65rem}footer .muted{display:none}}
+@media(max-width:670px){.grid,.split,.cover{display:flex;flex-direction:column;align-items:stretch}.cover{justify-content:flex-start}.hero{order:-1;min-height:34vh;flex:1 0 34vh;background-position:50% 36%}.lead{padding:1.5rem 6vw}.lead h1{font-size:2.55rem}.lead p{margin:.9rem 0}.pic{width:min(80%,340px);align-self:center;order:-1}.split{gap:1.2rem}section{width:90%;padding:1.25rem 0}.cover{width:100%;padding:0}.smallhide{display:none}header button,footer button{padding:7px;min-width:35px}footer{justify-content:space-between}footer .push{margin-left:0}.count{min-width:47px;font-size:14px}footer button.primary{padding-inline:11px}.row{gap:.45rem}.item{flex-wrap:wrap}.item>:first-child{flex-basis:100%}.jokes{grid-template-columns:1.4fr 1fr}.jokes button{padding:.5em;font-size:16px}header{gap:0}.themes{flex-wrap:wrap}dialog{padding:1rem}footer .ico{width:18px}.eyebrow{letter-spacing:.1em}.letter{font-size:1rem}}
+@media(max-height:520px) and (orientation:landscape){header,footer{padding-block:3px}.lead{padding:1.2rem 2rem}.lead h1{font-size:2.2rem}.hero{min-height:300px}section{padding-block:1rem}}
+</style><!-- Lora font licence
+Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name "Lora".
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+-->
+<!-- Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+-->
+</head>
+<body>
+<header><button id="menu" aria-label="Contents" title="Contents" data-i="menu"><span class="wide">Contents</span></button><span class="sep"></span><span class="brand">B2 First for Schools</span><div class="strand" aria-hidden="true"></div><span class="push"></span><button id="teach" data-i="note" title="Teaching notes" aria-label="Teaching notes"><span class="wide">Notes</span></button><span class="sep"></span><button id="less" aria-label="Smaller text" title="Smaller text">A−</button><button id="more" aria-label="Larger text" title="Larger text">A+</button><button id="snowButton" aria-label="Snowfall" title="Snowfall"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7M9 4l3 2 3-2M9 20l3-2 3 2M4 10.5l2.9-1.6L7 5.5M20 13.5l-2.9 1.6-.1 3.4M4 13.5l2.9 1.6.1 3.4M20 10.5l-2.9-1.6-.1-3.4"/></svg></button><button data-i="sun" id="theme" title="Theme" aria-label="Theme" aria-expanded="false"></button><div class="themes" hidden id="themes"><button data-mode="night" aria-pressed="true">Night</button><button data-mode="paper">Paper</button><button data-mode="pine">Pine</button></div><button id="full" title="Full screen" aria-label="Full screen" data-i="full"></button></header>
+<main id="stage" tabindex="-1"></main>
+<footer><div class="track" id="track"></div><button id="back" data-i="left" aria-label="Previous slide"><span class="smallhide">Back</span></button><span class="muted" id="chapter"></span><span class="push"></span><button id="book" data-i="book" hidden aria-label="Game notebook"><span class="nb">Notebook</span></button><span class="count" id="count" aria-live="polite"></span><button id="next" class="primary">Next</button></footer>
+<dialog id="drawer" aria-label="Contents"><div class="row"><strong>We Tried It So You Don’t Have To!</strong><button class="push plain" data-close aria-label="Close">✕</button></div><div class="row"><a href="index.html">← Language Lab</a></div><nav id="nav"></nav><div class="row rule"><button id="allnotes">Teacher guide</button><button id="reset">Reset lesson</button></div><p class="muted">Use ← and → to move between slides. Press Esc to close a panel.</p></dialog>
+<dialog id="modal" aria-labelledby="modalHead"><div class="row"><h3 id="modalHead"></h3><button data-close class="push plain" aria-label="Close">✕</button></div><div id="modalBody"></div></dialog><div class="toast" id="toast" role="status"></div>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),many=(s,r=document)=>[...r.querySelectorAll(s)],esc=t=>String(t??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const paths={menu:'M3 5h18M3 12h18M3 19h18',left:'M15 5l-7 7 7 7',right:'M9 5l7 7-7 7',sun:'M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0',note:'M5 3h14v13l-5 5H5zM14 21v-5h5M9 8h6m-6 4h4',full:'M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6',book:'M3 3h14a3 3 0 0 1 3 3v15H6a3 3 0 0 1-3-3zM3 18q0-3 3-3h14M8 3v12'};
+const icon=k=>'<svg aria-hidden="true" class="ico" viewBox="0 0 24 24"><path d="'+paths[k]+'"/></svg>';
+many('[data-i]').forEach(e=>e.insertAdjacentHTML('afterbegin',icon(e.dataset.i)));
+let slides=[],at=0,zoom=1,toastTime,teacherWindow;
+const add=(name,topic,html,notes,links=[])=>slides.push({name,topic,html,notes,links});
+const pic=(name,desc)=>'<div role="img" aria-label="'+desc+'" class="pic '+name+'"></div>';
+const title=(name,intro='')=>'<h2>'+name+'</h2>'+(intro?'<p class="intro">'+intro+'</p>':'');
+const row=s=>'<div class="row">'+s+'</div>',button=(label,fn,cls='')=>'<button class="'+cls+'" onclick="'+fn+'">'+label+'</button>',fold=(name,s)=>'<details><summary>'+name+'</summary>'+s+'</details>',split=(a,b)=>'<div class="split"><div>'+a+'</div>'+b+'</div>',grid=(a,b)=>'<div class="grid"><div>'+a+'</div><div>'+b+'</div></div>',list=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+const games=[
+['Christmas Masterpiece','Draw on your head without looking.','A sheet of paper, a stiff folder and a washable felt-tip each.','Sit down. Balance the folder and paper on your head. Keep the paper still with one hand. Draw what you hear. No peeking!','Count the points together. The highest total wins.',[
+['Draw a Christmas tree.',0],['Put a star on top of it.',0],['Draw six decorations inside the tree.',0],['Put three presents under the tree.',0],['Draw a fireplace next to the tree.',0],['Hang two stockings above the fireplace.',0],['Draw a cat asleep in front of the fire.',0],['Give the cat a Christmas hat.',0]],'Add a snowman who is trying to steal a present.','My … ended up … • I thought I was drawing …','The teacher draws too. Invite a learner to read the prompts. The folder keeps ink away from hair.'],
+['North Pole Production Line','Can two pencils deliver ten presents?','Ten loose paper balls, a cup and two pencils per pair.','Put the cup at the far end of the desk. Hold one pencil each and use the blunt ends together to lift a ball into the cup. Dropped balls go back to the start.','One point per delivery. Reset the balls and try to beat your best round.',[
+['Work together. How many can you deliver in a minute?',60],['Swap hands. You both have to use your weaker hand.',60],['Only one partner can speak. Decide who gives instructions.',60],['Put a book in the way. Take the presents around it.',60],['Name a different festive object with each delivery.',60]],'Take turns giving directions. Change speaker after every delivery.','A little higher. • You’re squeezing too hard. • Let go now!','Pair up with one student. With three, two play and one counts, then rotate. With four, run two lines side by side or race against one shared record.'],
+['Christmas Gameshow','Trust your instincts. Can you beat the teacher?','Scrap paper, pens, a bin and a clear table.','Choose four events. Predict your result aloud before you start. Nominate one event to play against the teacher for double points.','Two points for winning an event and one for the closest prediction. Share ties. The countdown earns everyone two points if you succeed.',[
+['Paper chain · Tear one sheet into the longest unbroken strip. Predict its length in hand spans. Measure with the same hand.',45],['Human clock · Estimate 20 seconds. Start the hidden stopwatch and stop it when you think time is up. Closest wins.',-1],['Snowball basketball · Throw ten paper balls into a bin from the same line. Predict your number of baskets.',0],['Balancing act · Predict how many pens you can balance on the back of one hand. Hold them still for five seconds.',5],['Silent countdown · Count aloud to 15 as a group. No fixed order and no two turns in a row. If two voices overlap, start again. Predict how far you’ll get on your first try.',45],['Gift tower · Build the tallest tower from your pencil case. Predict its height in centimetres. It must stand for five seconds.',45],['Festive alphabet · How many Christmas words can you think of? Use each initial letter once. Write a list and compare.',45],['Ribbon estimate · Tear a long strip of paper. Guess its length in centimetres, then measure it with a ruler. Closest wins.',0]],'Let the teacher choose the event but let the students invent the handicap.','I reckon I can … • I was only … off! • I bet you can’t …','Play against the teacher with one student. For two to four, try each event together except the clock. Hide other clocks. A second player can tap Stop for the contestant. Skip any events without props.'],
+['Emergency Christmas Tree','Build a paper tree that survives a storm.','Five sheets of paper and 30 cm of tape per team. A folder for the storm.','Build the tallest tree you can. It needs a paper star on top. Fold, roll or tear the paper. You can’t stick anything to the table.','Three points for standing for ten seconds, two for a star, three for surviving the storm and three for the tallest survivor.',[
+['Make a plan. What will stop your tree falling over?',60],['Start building. Save a little paper for the star.',150],['Storm warning! You have 90 seconds to finish and strengthen your tree.',90],['Hands off. Count ten seconds. Wave the folder three times from an arm’s length away from each tree.',10]],'Try building with only three sheets of paper.','The base needs to be wider. • What if we roll it up?','For one to three students build together against the teacher. With four, make two pairs. Use equal distances for the storm. With one tree, aim for eight points without the height bonus.'],
+['Santa’s Customs Control','Spot the lie about a mystery present.','An opaque bag and a few small classroom objects.','One passenger hides an object and says what’s inside. Tell the truth or invent a different present. The officers have 45 seconds to ask questions. No touching the bag.','Vote truth or lie together, then open the bag. One point for each correct officer. The passenger gets a point per officer fooled. Rotate roles.',[
+['Who is it for? Where did you buy it? How much did it cost?',45],['What does it feel like? Can you wear it? What would happen if I dropped it?',45],['Would your grandmother like it? Where would she keep it? Why is it a perfect present?',45],['Bonus pitch · Show the real object. Explain why someone would love it for Christmas. The officers award one point for a convincing reason.',30]],'Ban the words “present”, “useful” and “Christmas” during questioning.','It’s meant for … • What makes you think that? • I don’t believe you because …','One officer is enough. Play the passenger first in a one-to-one class. Give everyone a turn before repeating.'],
+['The Wrapping Disaster','Two people, two hands and a very odd parcel.','Paper, pre-cut tape and two objects per team.','Wrap a present together. One person uses only their left hand, the other only their right. Keep your spare hands behind your backs.','Score one each for covering the object, securing the paper and beating the clock. Compare the parcels.',[
+['Wrap a book or a pencil case. You may talk.',90],['Try a water bottle or a cup. Agree on a plan first.',90],['Swap hands. Wrap three pens together without speaking.',90]],'Only one partner can give instructions.','Hold it still. • Fold that bit in. • Turn it over.','Join a solo learner. With three, rotate the parcel inspector. With four, compare two pairs. Reuse the paper.'],
+['Christmas Curling','Slide your snowball closest to the target.','Three marked paper balls each and a paper target.','Set a target at the end of a clear table. Take turns sliding one ball at a time from the same line. You may push other balls away with yours.','After three goes each, the closest ball earns one point. Equal distances share the point. Clear the table between rounds.',[
+['Slide with your usual hand. Decide how much force to use.',0],['Try your weaker hand.',0],['Add a book as an obstacle. Go round it.',0],['Let a partner tell you where to aim. You must follow the advice!',0],['Invent one new rule that still gives everyone a chance.',0]],'Choose a new target after the first person plays.','Further to the left. • A bit more gently. • That was close!','Play individually or in pairs. Mark each set with initials. In a one-to-one class, take turns against the teacher.'],
+['Silent Night','Act out a Christmas disaster without speaking.','One performer and at least one detective.','Everyone except the actor looks away. Reveal a scene, memorise it and hide it again. The actor mimes in silence. The others guess in English.','One point for guessing the action and one for the complication. Try to get both before time runs out.',[
+['You’re decorating the tree when it falls on you.',45],['You’re trying to get out of a jumper that is far too small.',45],['You’re pretending to love a present you hate.',45],['You’ve eaten all the chocolates. Someone is looking for them.',45],['You’re taking a family photo while a cat climbs your leg.',45],['You’re delivering presents while trying not to wake a baby.',45]],'Add a new problem halfway through the scene.','Are you trying to …? • Has someone just …?','Model the first mime. If students dislike performing, the teacher can act and the group can guess. Swap the detective after each scene.'],
+['The Worst Christmas Present','Sell an ordinary object for an extraordinary price.','A few everyday objects and an imaginary €100 budget.','Choose an object. Invent a product name, a problem it solves, two benefits and a price. You have 30 seconds to convince your customer.','After hearing everyone, the customer divides €100 between the products. The biggest offer wins. Ask which detail earned the money.',[
+['Plan your pitch. A single sock could be a sleeping bag for a hamster. What could you do with a paper clip?',120],['Sell your invention to someone who already owns everything.',30],['Adapt it for someone who hates getting out of bed.',30],['Sell it to an English teacher who keeps losing things.',30]],'An impatient customer interrupts with a difficult question.','Have you ever needed …? • For just €… you could …','The teacher is the customer. With one learner, compare two pitches. Offer a box, a sock, a paper clip or a blank page.'],
+['Christmas Crime Scene','Catch the changes before the evidence disappears.','A dozen objects, a table and a cloth.','Study the table for 30 seconds. Turn away while someone changes the scene. Report each change in a full sentence. Then swap detectives.','Award one point for each change correctly described. Compare your score with the number of changes.',[
+['Study the scene. The organiser will remove two objects.',30],['Look again. This time three objects will change places.',30],['Remember everything. One object will disappear and a new one will arrive.',30],['Spot four changes. Anything could move, turn or open.',30],['Human crime scene · Study the group. Turn away while they make five changes to their poses, seats or belongings.',30]],'Give the detectives only ten seconds to study the scene.','The pen used to be … • Someone has moved … • The lid was …','Take turns as organiser. With one learner, change the positions of five items on your own desk for the last round.'],
+['The Yes or No Game','Can you last thirty seconds?','A partner and a timer.','One person fires questions at the other. Answer immediately without saying “yes” or “no”. No silence or repeated stock answers. Swap after each attempt.','Survive thirty seconds for a point. If you slip up, stop and swap. Give everyone the same number of turns.',[
+['Are you ready? Are you sure? Do you like Christmas? Did you buy me a present? Was it expensive? Have you wrapped it? Can I open it now?',30],['Would you rather be at home? Is English your favourite subject? Is that true? Are you enjoying this? Have I asked you that before? Did you just say “no”?',30],['Choose another forbidden word, such as “maybe”. Ask about holiday plans, food and family traditions. Follow up every answer.',30]],'Ban “I do” and “I don’t” as well.','Of course! • Not really. • I have. • Absolutely. • I’d love to. • I haven’t decided yet.','The teacher interviews one learner. With three, rotate the timekeeper. Four students can work in pairs with a shared clock.']
+];
+const art=(g,c='')=>'<span aria-hidden="true" class="art a'+g+' '+c+'"></span>',ordered=a=>'<ol>'+a.map(t=>'<li>'+t+'</li>').join('')+'</ol>', clock=seconds=>'<div class="time" data-sec="'+seconds+'"><output>'+fmt(seconds)+'</output>'+button('Start','toggleTime(this)','primary')+button('Reset','resetTime(this)')+'</div>';
+function fmt(s){return s===-1?'Hidden':String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
+const drawPrompts=games[0][5].map(x=>x[0]),drawScore=['1 for a recognisable tree','2 if the star touches the top','1 per decoration inside the tree (up to 6)','2 for three presents below the tree','2 for two stockings above the fireplace','2 for a recognisable cat','3 if the hat touches the cat'];
+const prompts=['Best moment','Biggest difficulty','One improvement'];
+const model=['Do you think you could spend thirty seconds answering questions without saying two of the most common words in English? It sounds ridiculously easy, doesn’t it?','All you need for this game is a friend, a timer and the ability to think quickly. One person asks as many questions as possible while the other answers without saying ‘yes’ or ‘no’. You have to answer every question immediately, so staying silent isn’t an option!','What makes this game particularly entertaining is how quickly people forget the rules. Last Christmas, my cousin confidently announced that he was going to win. When I asked him if he was ready, he immediately said ‘yes’. His game lasted approximately one second.','If you want to make things even more challenging, try banning other common words, such as ‘maybe’ or ‘sometimes’.','So, next time you’re sitting around with nothing to do, give it a go. How long do you think you’d last?'];
+const paras=a=>a.map(t=>'<p>'+t+'</p>').join(''),headline='Can you survive Christmas without saying yes?',read=()=>modal(headline,'<div class="letter modelText">'+paras(model)+'</div>'),readBtn=button('Read again','read()');
+const showQA=(a)=>a.map(([q,v])=>'<details class="rule"><summary>'+q+'</summary><div class="lower">'+v+'</div></details>').join('');
+const notice='<div class="panel roundbox"><div class="ink">Articles wanted!</div><h3 class="serif">Make your holidays more entertaining!</h3><p>We’re looking for games that teenagers can enjoy with their friends or families during the holidays.</p><p>What’s a game you would recommend? How do you play it, and what makes it so enjoyable?</p><p>Tell us about your experience. We’ll publish the most interesting articles in our magazine!</p></div>';
+const bank=[['Invite the reader in','Have you ever tried …?','Imagine trying to …','How difficult could it be to …?'],['Explain the rules','The aim of the game is to …','Players take turns …ing.','You’re not allowed to …','As soon as …, …'],['Show why it works','What makes it so entertaining is …','The best part is when …','Although it sounds easy, …'],['Tell a tiny story','When we tried it, …','At one point, …','I was just about to … when …'],['Change a rule','You could make it harder by …ing.','If you want to …, try …ing.'],['Leave a final thought','Why not give it a go?','You might be surprised by …','Next time you …, …']];
+function language(){modal('Borrow a phrase','<p>Pick one or two expressions that fit your idea.</p>'+bank.map(([n,...a])=>'<div class="rule"><b>'+n+'</b>'+list(a)+'</div>').join('')+fold('Help with a whole paragraph','Although ___ sounds easy, it can actually be ___. When we tried it, ___. The funniest moment was when ___. That’s why I think ___.'))}
+const help=button('Language bank','language()'),brief=button('Magazine notice',"modal('Write 140–190 words',notice)"),scores=button('Scores','scoreboard()'),recap=button('Capture a moment','showBook()');
+const halfway=6;
+add('Christmas party games','','<div class="lead"><div class="eyebrow">Christmas party games</div><h1>We Tried It<br><i>So You Don’t<br>Have To!</i></h1><p>Can you draw a cat on your head? Grab a sheet of paper and a pen. The teacher’s playing too.</p>'+button('Start playing','go(1)','primary')+'</div><div class="hero" role="img" aria-label="A robin on a snowy British postbox"></div>',
+'<b>90 minutes · B1+ towards B2 First for Schools · 1–4 teenagers</b><p>Keep the writing brief for after the rematch. Prepare scrap paper, folders, washable pens, two pencils and a cup per pair, plus a bin. Reserve games may need tape, a bag or a few desk objects.</p><p>Allow 28 minutes for three games, 12 to read and play, 9 to explore the article, 8 to replay, 5 to plan, 20 to write and 8 to edit and play the finale.</p><p>Use a projector and paper for individual work. Notebook and Scores are shared on this screen. Entries stay in this tab until reset or reload. Open the separate guide on an extended display or use a second copy on your phone. On-screen notes are visible when opened.</p>');
+add('Christmas Masterpiece','The first challenge',split(title(games[0][0],'Paper on a folder. Folder on your head. Keep your eyes off the page.')+'<div class="panel roundbox" id="drawing"></div>'+row(button('Check the drawings','go(2)')),pic('crack','Christmas crackers beside a paper crown and mince pies')),
+'<b>0–5 min · Draw together</b><p>'+games[0][8]+' Read each prompt twice. Give students a few seconds before revealing the next one.</p>'+ordered(drawPrompts));
+add('The big reveal','The first challenge',title('Show us your masterpiece!','Swap pictures. Count the points together. The maximum is 18.')+grid('<div class="lower">'+list(drawScore)+'</div>'+row(scores),'<div class="panel"><div class="ink">Where did the cat end up?</div><p class="padsmall">What went wrong? What would make the next round even better?</p><p class="hint">I thought I was drawing … until I saw …</p>'+row(recap)+'</div>'),
+'<b>5–8 min · Count and compare</b><p>Let the artist defend a disputed point in English. With one student, compare your own drawing with theirs. Enter totals in Scores or keep them on paper. In Notebook, type a few words from the class for each prompt. Learners can simply speak.</p>');
+add('Pick two games','Your choice',title('What shall we play?','Choose two games in play order. Tap a chosen game to replace it.')+'<div id="options"></div>',
+'<b>8–28 min · Two ten-minute slots</b><p>The suggested pair is preselected. To change one, deselect it first. To reverse the order, select Swap order. Other games offers five alternatives. Let the group decide between games for which you have the props. Changing a choice keeps earlier notes in the notebook.</p>'+games.slice(1,10).map((g,i)=>fold(g[0],g[2]+' '+g[8])).join(''));
+for(let i=0;i<2;i++)add(i?'Third game':'Second game','Party games','<div id="slot'+i+'"></div>','');
+add('Read it and play it','A challenge from a magazine',title(headline,'Read this, then explain the game to a partner. What do you need? How do you lose?')+'<div class="twocol model"><div class="letter">'+paras(model.slice(0,2))+'</div><div class="letter">'+paras(model.slice(2))+'</div></div>'+row(button('Check the rules',"modal('Ready to play?',list(['A friend and a timer.','Keep answering for thirty seconds.','Say either forbidden word or stay silent and your turn ends.']))")),
+'<b>28–32 min · Read for a reason</b><p>Give them two minutes to read. Let one student explain and another demonstrate. Check that they understand “give it a go” (try it), “announced” (said publicly) and “immediately” (without waiting). Save the analysis until they have tried it.</p>');
+add('Thirty seconds','Try the game','<div id="yesgame"></div>','<b>32–40 min · Interview relay</b><p>'+games[10][8]+' Demonstrate by deliberately losing on “Are you ready?” Give everyone at least two attempts. Add a new forbidden word in the final round. Save one incident in the notebook.</p>');
+add('What kept you reading?','Inside the article',title('Why did we want to play?','Compare the two versions. Find the exact words in the longer one before opening each answer.')+grid('<div class="panel"><p class="serif">This game is called the yes or no game. You must answer questions without saying yes or no. It is a very funny game. I recommend it because it is very good. You should play it with your friends.</p>'+row(readBtn)+'</div>',showQA([['How does the writer challenge you?','“Do you think you could spend thirty seconds …?” You start imagining your own attempt.'],['Where do you learn what you need?','“All you need for this game is a friend, a timer and the ability to think quickly.”'],['Which rule stops you cheating?','“You have to answer every question immediately” rules out silence.'],['What makes the game sound funny?','The confident cousin loses in “approximately one second”. We see the joke for ourselves.'],['How could you make it harder?','“Try banning other common words” gives us a variation.'],['What makes you want to try?','“Give it a go” is an invitation. “How long do you think you’d last?” brings us back to the first question.']])),
+'<b>40–45 min · Read like a writer</b><p>Ask what both versions tell us and what only the longer one does. Give each learner a different feature to find. With one learner, alternate answers. Ask which version they would send a friend and why.</p>');
+add('Borrow a phrase','Make it yours',title('Can you make us picture it?','Choose a different game. Finish two phrases aloud. Give your partner a detail they remember.')+grid('<div class="stack serif">'+['It sounds …, doesn’t it?','All you need is …','What makes this game … is …','If you want to make things even more …','Next time you …, give it a go.'].map(x=>'<div class="rule">'+x+'</div>').join('')+'</div>','<div class="panel"><h3>“It was funny.” What happened?</h3><p>Include one object, one action and one surprise.</p>'+fold('See one possible answer','What makes this game so funny is the moment you see your picture. I thought I’d drawn a cat by the fire. It was wearing the fireplace as a hat.')+fold('How does the model fit together?',ordered(['Challenge the reader.','Explain how to play.','Show the fun with a real incident.','Offer a variation if it helps.','Invite the reader to try.']))+'</div>'),
+'<b>45–49 min · Rehearse</b><p>Have each person finish a phrase and ask a partner for a concrete detail. Prompt with “What fell?” or “Where did it land?” Explain that the model has five paragraphs. A writer could combine the variation and the final invitation. The number of paragraphs depends on the ideas.</p>');
+add('The rematch','One rule must change',title('Same game, new rule','Choose a game you played. Agree on one change and explain it before you start.')+'<div id="replay"></div>',
+'<b>49–57 min · Rematch</b><p>Allow two minutes to negotiate, four to play and two to compare. For drawing, repeat the prompts from the guide. Ask whether the game became more entertaining or simply harder. Record the change and its effect in the notebook.</p>');
+add('The magazine challenge','B2 First for Schools · Writing Part 2',title('We Tried It So You Don’t Have To!','You see this notice in an English-language magazine for teenagers.')+grid(notice,'<h3>Write your article in 140–190 words.</h3><p>Who will read it? What do they need to know? Which moment could you include?</p>'+fold('Check the brief',list(['Readers are teenagers looking for holiday ideas.','Recommend one game and explain how to play it.','Show why it is enjoyable with an incident from your own game.']))+row(button('Plan my article','go(12)','primary'))),
+'<b>57–59 min · Reveal the task</b><p>This is original exam-style practice. Ask each student to choose independently. They may choose a single Gameshow event. A friendly magazine voice, concrete details and a relevant title help. A rhetorical question is optional.</p>');
+add('Plan your article','Three minutes · Key words only',title('Which moment will you use?','Pick your game. Note a few words on paper for each paragraph.')+grid('<div id="planNotes"></div>',ordered(['<b>Opening</b> · Give your reader a reason to try the game.','<b>Rules</b> · What do you need? What must you do to win?','<b>Experience</b> · What happened, and why was that entertaining?','<b>Ending</b> · Suggest a change or invite the reader to play.'])+row(brief+help)),
+'<b>59–62 min · Plan individually</b><p>Switch games to display the group’s notes or show the full notebook. Ask each writer for a title and one memorable detail. The four-paragraph route is a scaffold. Keep the notes short.</p>');
+add('Write your article','B2 First for Schools · 140–190 words',title('Make them want to play','Write your own article on paper or type below. Give it a title. Explain the rules and show why you enjoyed it.')+grid('<div class="panel"><h3>Writing checkpoints</h3>'+['4 min · Title and opening','10 min · Readers know how to play','16 min · They can picture what happened','20 min · Finish and check'].map(s=>'<div class="rule lower">'+s+'</div>').join('')+clock(1200)+'<p class="lower padsmall gold" id="cue" aria-live="polite">Start with your title and opening.</p></div>','<p class="accentLine">Could a friend play your game after reading this?</p>'+row(brief+help+button('My plan','planHelp()'))+fold('Stuck after the first sentence?', 'Tell someone what happened. Ask them to say “Why?” or “What happened next?” Write down your reply.')+fold('Type on this device','<label class="stack">Title<input id="draftTitle" autocomplete="off"></label><label class="stack padsmall">Article<textarea id="draft" class="draft" oninput="words()"></textarea></label>'+row('<output id="wc" aria-live="polite">0 words</output>'+button('Save text','saveDraft()'))+'<small>One draft per tab. Save before closing or reloading. The counter excludes your title.</small>')),
+'<b>62–82 min · Individual writing</b><p>Keep the timer on this page. The checkpoints show elapsed time. The prompt under the countdown changes automatically. With 16, 10, 4 and 0 minutes left, give a gentle cue. Have students write on paper if sharing a screen. For slower writers, rehearse a sentence and let them borrow its structure. If they need more time, finish the conclusion during the first minute of editing.</p><p>Prioritise task coverage, voice, logical paragraphs and accurate expressions. These are supported practice timings, not official exam limits.</p>');
+add('Editorial check','The readers take over',title('Would you play it?','Swap articles. Take three minutes to read and two to improve your own work.')+grid('<div id="checks">'+['I know what I need and how to win.','I can picture one real moment.','I understand why the writer recommends it.','The writer sounds like someone talking to teenagers.','The paragraphs are easy to follow.'].map(t=>'<label class="check"><input type="checkbox">'+t+'</label>').join('')+'</div>'+row(button('Clear ticks',"many('#checks input').forEach(e=>e.checked=false)")+button('Read typed draft','preview()')),'<div class="panel"><h3>Tell the writer</h3><p>“Keep this sentence because …”</p><p>“I still want to know …”</p><h3 class="pad">Writers</h3><p>Make one improvement. Check tense, spelling and length. Aim for 140–190 words.</p>'+row(button('Edit typed draft','editDraft()'))+'</div>'),
+'<b>82–87 min · Read for meaning</b><p>Pass papers clockwise. A solo learner exchanges with you or gets your feedback. Tick once together for a sample, or let each reader do the checks on paper. Give a specific compliment and ask for one missing detail. Check that past experiences and present rules are distinct.</p>');
+add('Readers’ choice','The final game',title('Which article wins the rematch?','Read your best line aloud. Vote for the article that makes you most want to play. Give one reason for your choice.')+'<div id="finale"></div>',
+'<b>87–90 min · Finish by playing</b><p>Each writer gets one line. With three or four, point to someone else’s article together. Break ties using the strongest supporting detail. With two, the teacher chooses. With one, let the student pick a twist. Select the winning game below and play one short round. For a tree, make a tiny one in a minute. For a drawing, use just three prompts. The teacher joins in.</p>');
+
+function toast(msg){$('toast').textContent=msg;clearTimeout(toastTime);toastTime=setTimeout(()=>$('toast').textContent='',2500)}
+function modal(label,html){$('modalHead').textContent=label;$('modalBody').innerHTML=html;if(!$('modal').open)$('modal').showModal();$('modal').scrollTop=0}
+function notesHTML(s){return s.notes}
+function guide(){if($('modal').open)$('modal').close();let w=window.open('','partyb2guide','width=740,height=850');if(!w){modal('Teacher guide',slides.map(s=>fold(s.name,notesHTML(s))).join(''));return}teacherWindow=w;w.document.open();w.document.write('<!doctype html><meta charset="utf-8"><title>Teacher guide | Christmas party games</title><style>body{background:#fffbf2;color:#182f3c;font:18px/1.5 system-ui;max-width:760px;margin:2em auto;padding:0 6vw}a,b{color:#8e3529}a{display:block}article{border-top:1px solid #ccc;padding:1em 0;break-inside:avoid}h2{font:1.55em Georgia;margin:.4em 0}button{font:inherit}</style><h1>Christmas party games</h1><p>Teacher guide</p><button onclick="print()">Print guide</button> <a href="#n2">Drawing prompts</a>'+slides.map((s,i)=>'<article id="n'+(i+1)+'"><h2>'+(i+1)+'. '+s.name+'</h2>'+notesHTML(s)+'</article>').join(''));w.document.close();w.document.getElementById('n'+(at+1))?.scrollIntoView();w.focus()}
+function themeOpen(on){$('themes').hidden=!on;$('theme').setAttribute('aria-expanded',on)}
+$('stage').innerHTML=slides.map((s,i)=>'<section hidden aria-label="'+esc(s.name)+'" class="'+(i?'':'cover')+'">'+(i?'<div class="eyebrow">'+s.topic+'</div>':'')+s.html+'</section>').join('');
+$('menu').onclick=()=>{$('drawer').showModal();$('nav').querySelector('[aria-current=true]').scrollIntoView({block:'nearest'})};$('back').onclick=()=>go(at-1);$('next').onclick=()=>go((at+1)%slides.length);$('book').onclick=showBook;$('teach').onclick=()=>modal(slides[at].name,row(button('Open separate teacher guide','guide()'))+notesHTML(slides[at]));$('allnotes').onclick=()=>{$('drawer').close();guide()};$('theme').onclick=()=>themeOpen($('themes').hidden);
+many('[data-mode]').forEach(el=>el.onclick=()=>{document.documentElement.dataset.theme=el.dataset.mode;many('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',el===b));themeOpen(false)});
+document.addEventListener('click',e=>{if(!e.target.closest('#theme,#themes'))themeOpen(false)});
+many('[data-close]').forEach(x=>x.onclick=()=>x.closest('dialog').close());many('dialog').forEach(x=>x.addEventListener('click',e=>{if(e.target===x){let r=x.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)x.close()}}));
+function size(d){zoom=Math.max(.9,Math.min(1.6,Math.round((zoom+d)*10)/10));document.documentElement.style.setProperty('--s',zoom);$('less').disabled=zoom===.9;$('more').disabled=zoom===1.6;toast('Text '+Math.round(zoom*100)+'%')}
+$('more').onclick=()=>size(.1);$('less').onclick=()=>size(-.1);
+$('full').onclick=async()=>{try{let root=document.documentElement;if(document.fullscreenElement||document.webkitFullscreenElement)await(document.exitFullscreen||document.webkitExitFullscreen).call(document);else await(root.requestFullscreen||root.webkitRequestFullscreen).call(root)}catch{toast('Use your browser’s full-screen control on this device.')}};
+let pair=[1,2],moreGames=false,drawIndex=-1,bookPage=0,plansGame=0,reGame=0,endGame=0;
+const notes=games.map(()=>['','','']),rules=games.map(()=>''),tallies=games.map(()=>[0,0,0,0]),labels=['','','',''],rounds=games.map(()=>0);
+const played=()=>[0,...pair,10],everything=()=>[...new Set([...played(),...games.flatMap((g,i)=>notes[i].some(Boolean)?[i]:[])])];
+const active=()=>({1:0,2:0,4:pair[0],5:pair[1],6:10,7:10,10:reGame,12:plansGame,15:endGame})[at]??bookPage;
+const selectGame=(n,change,arr=played())=>'<select aria-label="Game" onchange="'+change+'">'+arr.map(i=>'<option value="'+i+'" '+(n===i?'selected':'')+'>'+games[i][0]+'</option>').join('')+'</select>';
+function drawStep(d=0){drawIndex=Math.max(-1,Math.min(7,drawIndex+d));$('drawing').innerHTML='<div class="num">'+(drawIndex<0?'Ready?':'Instruction '+(drawIndex+1)+' of 8')+'</div><div class="quote">'+(drawIndex<0?'Keep the paper still with one hand. Draw with the other.':drawPrompts[drawIndex])+'</div>'+row((drawIndex>=0?button('Previous','drawStep(-1)'):'')+(drawIndex===7?button('Show the pictures','go(2)','primary'):button(drawIndex<0?'First instruction':'Next instruction','drawStep(1)','primary')))}
+function choose(i){if(pair.includes(i))pair.splice(pair.indexOf(i),1);else if(pair.length<2)pair.push(i);else return toast('Tap a chosen game first to free a place.');renderMenu();renderSlots()}
+function renderMenu(){
+ let ids=[1,2,3,4,...[5,6,7,8,9].filter(n=>moreGames||pair.includes(n))];
+ $('options').innerHTML='<div class="games">'+ids.map(i=>'<button class="game" aria-pressed="'+pair.includes(i)+'" onclick="choose('+i+')">'+(i<=4?art(i):'')+'<span><span class="serif">'+games[i][0]+'</span><span class="muted">'+games[i][1]+'</span><span class="ribbon">'+(pair.includes(i)?'✓ Play '+(pair.indexOf(i)?'second':'first'):i<3?'Recommended':i<5?'Reserve':'Alternative')+'</span></span></button>').join('')+'</div>'+row(button(moreGames?'Fewer games':'Other games','moreGames=!moreGames;renderMenu()')+button('Props','props()')+(pair.length===2?button('Swap order','pair.reverse();renderMenu();renderSlots()')+button('Play both','go(4)','primary'):'<span class="gold">Choose '+(2-pair.length)+' more.</span>'));
+}
+function props(){modal('What will we need?',games.slice(1,10).map(([name,,stuff])=>'<p><b>'+name+'</b><br>'+stuff+'</p>').join(''))}
+function renderSlots(){
+ for(let [k,id] of ['slot0','slot1','yesgame'].entries()){
+ let i=k===2?10:pair[k];if(i==null)continue;let g=games[i];
+ $(id).innerHTML=title(g[0])+ '<div class="grid compactGrid gameCols"><div><p class="intro">'+g[2]+'</p><p>'+g[3]+'</p>'+fold('How to score','<p>'+g[4]+'</p>')+fold('Useful English',g[7])+row(scores+recap)+'</div><div id="round'+k+'"></div></div>';
+ if(k<2)slides[4+k].notes='<b>'+(k?'18–28':'8–18')+' min · '+g[0]+'</b><p>'+g[8]+'</p><p>Choose rounds to fit the time. Finish by asking about the funniest moment, the hardest part and one change. Capture a few words in Notebook. Scores are separate for each game.</p>';
+ renderRound(k,i)
+ }
+}
+function renderRound(k,i){
+ let g=games[i],j=rounds[i],[q,s]=g[5][j],dest=$('round'+k),t=i===2?'Event':i===7?'Scene':'Round';
+ dest.innerHTML='<div class="panel roundbox"><span class="num">'+t+' '+(j+1)+' of '+g[5].length+'</span>'+(i===7?'<p class="padsmall">Only the actor looks. Hide the scene before everyone turns back.</p>'+fold('Secret scene','<div class="quote">'+q+'</div>'):'<div class="quote">'+q+'</div>')+(s?clock(s):'')+row((j?button('Previous','turn('+k+','+i+',-1)'):'')+button(j+1===g[5].length?'First '+t.toLowerCase():'Next '+t.toLowerCase(),'turn('+k+','+i+',1)'))+'</div>';
+}
+function turn(k,i,d){stopClock();rounds[i]=(rounds[i]+d+games[i][5].length)%games[i][5].length;renderRound(k,i)}
+let ticking=null,interval=0;
+function resetTime(b){let box=b.closest('.time');if(ticking===box){clearInterval(interval);ticking=null}box.classList.remove('finished');box.querySelector('output').textContent=fmt(+box.dataset.sec);box.querySelector('button').textContent='Start';delete box.dataset.left;if(+box.dataset.sec===1200)writingCue(1200)}
+function writingCue(s){
+ let v=s>960?'Start with your title and opening.':s>600?'Explain the rules and how to win.':s>240?'Show what happened and why it was fun.':s>0?'Finish your article and check it.':'Time to swap articles.';
+ if($('cue').textContent!==v)$('cue').textContent=v
+}
+function stopClock(){if(ticking)toggleTime(ticking.querySelector('button'))}
+function toggleTime(b){
+ let box=b.closest('.time'),o=box.querySelector('output'),sec=+box.dataset.sec;
+ if(ticking===box){clearInterval(interval);ticking=null;
+ if(sec===-1){o.textContent=((Date.now()-Number(box.dataset.start))/1000).toFixed(1)+' s';b.textContent='Again'}
+ else{box.dataset.left=Math.max(0,+box.dataset.end-Date.now());b.textContent='Resume'}return}
+ stopClock();ticking=box;box.classList.remove('finished');box.dataset.start=Date.now();
+ if(sec===-1){o.textContent='• • •';b.textContent='Stop';return}
+ box.dataset.end=Date.now()+(+box.dataset.left||sec*1000);b.textContent='Pause';
+ function tick(){let s=Math.ceil((+box.dataset.end-Date.now())/1000);o.textContent=fmt(Math.max(0,s));if(sec===1200)writingCue(s);if(s<=0){clearInterval(interval);ticking=null;delete box.dataset.left;box.classList.add('finished');o.textContent='Time’s up!';b.textContent='Again'}}
+ interval=setInterval(tick,160);tick()
+}
+function scoreboard(){let i=active();modal(games[i][0]+' · Scores','<p>Use one row per player or team.</p>'+labels.map((n,j)=>'<div class="scoreline"><input aria-label="Name '+(j+1)+'" value="'+esc(n)+'" oninput="labels['+j+']=this.value" placeholder="Player '+(j+1)+'"><button aria-label="Subtract one from row '+(j+1)+'" onclick="point('+i+','+j+',-1)">−</button><output id="score'+j+'">'+tallies[i][j]+'</output><button aria-label="Add one to row '+(j+1)+'" onclick="point('+i+','+j+',1)">+</button></div>').join('')+row(button('Clear this game','if(confirm(&quot;Reset these scores?&quot;)){tallies['+i+'].fill(0);scoreboard()}'))+'<p class="lower">'+(i===0?drawScore.join(' · '):games[i][4])+'</p>')}
+function point(i,j,d){$('score'+j).textContent=tallies[i][j]=Math.max(0,tallies[i][j]+d)}
+function notesView(i,edit=false){return prompts.map((t,j)=>edit?'<label class="stack padsmall">'+t+'<textarea rows="2" placeholder="'+['What happened?','What was tricky?','What would you change?'][j]+'" oninput="note('+i+','+j+',this.value)">'+esc(notes[i][j])+'</textarea></label>':'<div class="rule lower"><b>'+t+'</b><p class="pre">'+esc(notes[i][j]||[ 'What made you laugh?', 'What was harder than you expected?',rules[i]||'What rule could you change?'][j])+'</p></div>').join('')}
+function note(i,j,v){notes[i][j]=v;if(at===12)renderPlan()}
+function showBook(i=active()){bookPage=i;modal('Game notebook',selectGame(i,'showBook(+this.value)',[...new Set([...everything(),i])])+notesView(i,true)+row(button('Done',"$('modal').close()",'primary')+button('All notes','allNotes()'))+'<small>Keep this tab open. Reloading clears your notes.</small>')}
+function allNotes(){modal('Our games',everything().map(i=>'<div class="pad"><h3>'+games[i][0]+'</h3>'+notesView(i)+button('Edit','showBook('+i+')')+'</div>').join(''))}
+function renderPlan(){if(!everything().includes(plansGame))plansGame=0;$('planNotes').innerHTML=selectGame(plansGame,'plansGame=+this.value;renderPlan()',everything())+'<div class="padsmall">'+notesView(plansGame)+'</div>'+row(button('Edit notes','showBook(plansGame)')+button('Show all','allNotes()'))}
+function planHelp(){modal('My plan',selectGame(plansGame,'plansGame=+this.value;planHelp()',everything())+notesView(plansGame)+ordered(['Opening and title','Rules and aim','A memorable moment and why it was fun','One last invitation or twist']))}
+function replay(final=false){
+ let i=final?endGame:reGame;if(!played().includes(i)){i=0;if(final)endGame=0;else reGame=0}
+ let g=games[i],key=final?'finale':'replay';
+ $(key).innerHTML=grid(selectGame(i,final?'stopClock();endGame=+this.value;replay(true)':'stopClock();reGame=+this.value;replay()')+'<p class="padsmall lower">'+g[2]+'</p>'+fold('How to play',g[3]+' '+g[4])+fold(i===0?'Drawing prompts':'Round ideas',ordered(g[5].map(x=>x[0])))+(final?'<p class="hint">'+esc(rules[i]||g[6])+'</p>':'<label class="stack padsmall">Our new rule<input placeholder="This time, we have to …" value="'+esc(rules[i])+'" oninput="rules['+i+']=this.value"></label>'+fold('Need an idea?',g[6])),'<div class="panel roundbox"><h3>'+(final?'One last round':'Try your version')+'</h3><p>'+(final?'Play the winning game with the teacher. Try the suggested twist or keep the original rules.':'Did your change make it more entertaining or just harder? What happened this time?')+'</p>'+clock(final?(i===10?30:60):240)+row(scores+(final?'':recap))+'</div>')
+}
+function words(){let n=$('draft').value.match(/\S+/g)?.length||0;$('wc').textContent=n+' words'+(n<140?' · '+(140-n)+' to reach 140':n>190?' · '+(n-190)+' over 190':' · In range')}
+function draftText(){return [$('draftTitle').value.trim(),$('draft').value.trim()].filter(Boolean).join('\n\n')}
+function preview(){if(!$('draft').value.trim())return toast('Use your paper copy or type a draft first.');modal('Reader’s copy','<div class="letter pre">'+esc(draftText())+'</div>'+row(button('Edit draft','editDraft()')))}
+function editDraft(){go(13);$('draft').closest('details').open=true;$('draft').focus();$('draft').scrollIntoView({block:'center'})}
+function saveDraft(){if(!$('draft').value.trim())return toast('Add your article first.');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([draftText()],{type:'text/plain;charset=utf-8'}));a.download='Christmas_article.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000)}
+function go(i){
+ if(i<0||i>=slides.length)return;
+ if(i>=4&&pair.length!==2){if(at!==3)go(3);if($('drawer').open)$('drawer').close();toast('Choose two games first.');return}
+ stopClock();many('dialog[open]').forEach(x=>x.close());themeOpen(false);at=i;
+ if(i===10||i===15)replay(i===15);if(i===12)renderPlan();
+ many('section').forEach((el,j)=>el.hidden=j!==at);
+ $('nav').innerHTML=slides.map((s,j)=>([1,6,11].includes(j)?'<div class="eyebrow">'+({1:'Party games',6:'One more challenge',11:'Readers’ choice'})[j]+'</div>':'')+'<button aria-current="'+(j===i)+'" onclick="go('+j+')"><span class="num">'+(j+1)+'</span>'+(i<6&&j>=8?['Spot the difference','Your version','The rematch','A new challenge','Pick a moment','Over to you','Swap and check','The final game'][j-8]:j===4||j===5?games[pair[j-4]]?.[0]||s.name:s.name)+'</button>').join('');
+ $('back').disabled=!i;$('book').hidden=i===0;$('chapter').textContent=i<6?'Christmas party games':i<11?'Read it and play it':'We Tried It So You Don’t Have To!';
+ $('count').textContent=(i+1)+' / '+slides.length;$('track').style.width=((i+1)/slides.length*100)+'%';
+ $('next').innerHTML=(i===slides.length-1?'Home':'Next')+icon('right');$('stage').scrollTop=0;$('stage').focus({preventScroll:true})
+}
+$('reset').onclick=()=>{if(confirm('Clear the game choices, scores, notebook and draft? Save your article first if you need it.')){many('input,textarea').forEach(x=>{x.value='';x.checked=false});location.reload()}};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')themeOpen(false);if(e.metaKey||e.ctrlKey||e.altKey||e.target.matches('input,textarea,select,[contenteditable]')||document.querySelector('dialog[open]'))return;let n=({ArrowLeft:at-1,ArrowRight:at+1,Home:0,End:slides.length-1})[e.key];if(typeof n==='number'){e.preventDefault();go(n)}});
+$('stage').insertAdjacentHTML('afterbegin','<div id="decor" aria-hidden="true"></div>');drawStep();renderMenu();renderSlots();go(0)
+
+</script>
+<style>.reads{grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.reads .stack{align-content:start}.reads h3{font-size:1.01rem}.reads button{font-size:max(16px,.83rem)}.clozes{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}.clozes .row{gap:.3rem;margin:.5rem 0}.clozes button{padding:.45em;font-size:max(16px,.8rem)}.clozes .choices button span:first-child{display:none}.brag{margin:0;padding:.44rem 0}.brag summary{font-weight:450;color:var(--text);font-size:1rem}.label{margin-bottom:0}label.stack{gap:.14rem;margin-top:.55rem}.twocol .letter{font-size:1rem}.drafts{gap:.6rem 1rem}.twocol{column-fill:balance}.letter{overflow-wrap:break-word}@media(max-width:900px){.reads,.clozes{grid-template-columns:1fr}.prices{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:420px){.prices{grid-template-columns:1fr}.clozes .row{display:grid;grid-template-columns:1.2em 1fr 1fr}.clozes .row button:nth-child(4){grid-column:2}}@media(max-height:740px) and (min-width:1000px){section:not(.cover){padding:.68rem 0}.twocol .letter{font-size:.96rem}.eyebrow{margin-bottom:.55rem}.intro{margin-bottom:.8rem}.row{margin:.5rem 0}}</style>
+<style>
+@media(max-width:365px){footer button{padding:5px!important;gap:3px}footer{padding-inline:4px}#book svg{display:none}}@media(min-width:1000px){.drafts textarea{height:6.5rem}.rule:has(.blank){padding-block:.45rem}}
+@media(max-width:850px){.blank{max-width:95%}}.letter p+p{margin-top:.65em}.choices button{overflow-wrap:anywhere}
+</style><style>@font-face{font-family:CardHand;src:url(assets/christmas-lessons/494f95c587a5660e.woff)}
+html{--trim:url(assets/christmas-lessons/2f462033c170d308.png);--shine:#f9d189;--garland:#948469;--red:#a02b2d;--spruce:#14604f;--frost:#e4f5ff;--btn:#a82b2c;--bar:#091c28;--accent:#ffd28a;--bg:#0d2433;--paper:#153345;--line:#3a5867;--rays:#24455c6e;--snow:#d8eaff;--edge:#ae965e85;--frame:#e6be7269;--postal:repeating-linear-gradient(130deg,#b73a35 0 11px,#fae9c6 11px 20px,#196452 20px 31px,#fae9c6 31px 40px)}
+html[data-theme=pine]{--bg:#092723;--paper:#103b33;--bar:#061f1b;--line:#42695e;--rays:#1d584461;--snow:#f7ecd9}
+html[data-theme=paper]{--bg:#fcf4df;--paper:#fffcf4;--bar:#fffaed;--line:#cbbfa9;--accent:#962e2b;--rays:#fffcf4cc;--snow:#386158;--edge:#b7924ba1;--garland:#506653;--frame:#b4853e9e}
+header,footer{border-color:var(--frame)}
+header{padding-block:7px;isolation:isolate}
+header .brand{font-family:Lora,serif;font-weight:400;font-size:18px}
+header .sep{background:var(--frame)}
+#snowButton{padding-inline:7px}
+#snowButton[aria-pressed=true]{color:var(--accent);border-color:transparent;background:transparent;box-shadow:none}
+#snowButton:hover,#snowButton[aria-pressed=true]:hover{border-color:var(--line)}
+header .strand{position:absolute;pointer-events:none;left:25%;right:33%;top:0;height:100%;display:flex;z-index:-1;overflow:hidden}
+.strand .sweep{position:relative;flex:1}
+.sweep:before{content:"";position:absolute;inset:-27px -4px auto -4px;height:53px;border-radius:50%;border:1.75px solid var(--garland);border-top:0}
+.sweep i{width:7px;height:13px;border-radius:55% 55% 70% 70%;position:absolute;background:radial-gradient(ellipse at 42% 52%,#fff5ceaa 0%,transparent 60%),currentColor;box-shadow:0 0 7px currentColor,0 0 14px color-mix(in srgb,currentColor 56%,transparent);transform-origin:top center}
+.sweep i:before{content:"";position:absolute;width:6px;left:.5px;bottom:93%;height:5px;border-radius:1px;background:var(--garland)}
+html[data-theme=paper] .sweep i{box-shadow:0 1px 5px #b9852d5a;filter:saturate(1.4) brightness(.89)}
+#stage{position:relative;isolation:isolate;background:radial-gradient(ellipse at 48% 23%,var(--rays),transparent 82%),var(--bg)}
+section{position:relative;z-index:1}
+#decor{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+#decor:after,#decor:before{content:"";position:absolute;background:var(--trim) top right/contain no-repeat;z-index:2;pointer-events:none;width:var(--corner);height:var(--corner)}
+#decor:after{top:-.26vw;right:-.45vw}
+#decor:before{left:-.35vw;bottom:-.3vw;transform:rotate(180deg);width:calc(var(--corner)*.78);height:calc(var(--corner)*.78)}
+#decor{--corner:min(16vw,29vh)}
+#decor.compact{--corner:min(12.4vw,23vh)}
+#decor.covering{--corner:min(23vw,42vh)}
+#decor.covering:after{left:0;right:auto;transform:scaleX(-1)}
+#decor.covering:before{left:auto;right:50%;transform:scaleY(-1);width:calc(var(--corner)*.75);height:calc(var(--corner)*.75)}
+#decor.covering .rightsnow{display:none}
+#decor .fringe{position:absolute;inset:0 auto 0 0;width:4.7%;overflow:hidden;pointer-events:none}
+#decor .rightsnow{right:0;left:auto}
+.fringe i{position:absolute;top:-25px;line-height:1;font-family:Georgia,serif;font-style:normal;color:var(--snow);animation:drift var(--duration) linear infinite;animation-delay:var(--start);opacity:var(--alpha)}
+.fringe i.dot{border-radius:100%;background:var(--snow);height:1em;width:1em}
+.fringe i.star{color:var(--accent)}
+@keyframes drift{0%{transform:translate(0,-15px) rotate(0)}40%{transform:translate(5px,42vh) rotate(85deg)}75%{transform:translate(-5px,80vh) rotate(145deg)}100%{transform:translate(0,108vh) rotate(205deg)}}
+html[data-snow=off] .fringe{display:none}
+#stage section.cover{isolation:isolate}
+.hero{box-shadow:inset 4px 0 #f6d996a8,inset 8px 0 #191e2399}
+.lead{padding-left:6.5vw;position:relative}
+.lead h1{font-size:clamp(2.6rem,6.12vw,4.8rem)}
+.lead h1 i{font-size:1.115em;letter-spacing:-.05em;line-height:1.12}
+.lead p{max-width:22em;font-size:1.01rem;margin:1.25rem 0 1.4rem}
+.eyebrow:not(#drawer .eyebrow){display:flex;align-items:center;gap:.63rem;line-height:1.25;letter-spacing:.125em;font-size:max(13px,.7rem)}
+main .eyebrow:before{content:"✴";font-family:Georgia,serif;color:#fffbdf;background:var(--red);box-shadow:inset 0 0 0 1px #ffdc9855;font-size:max(14px,.94rem);display:grid;place-items:center;flex:none;width:1.55em;height:1.32em;clip-path:polygon(0 0,100% 0,85% 50%,100% 100%,0 100%,15% 50%)}
+main .eyebrow:after{content:"";height:1px;width:3.6em;background:linear-gradient(to right,var(--accent),transparent)}
+main section.postal .eyebrow:before{background:var(--spruce);content:"✉";font-family:Georgia,serif}
+main .eyebrow{margin-bottom:.53rem}
+main .lead .eyebrow{margin-bottom:.96rem}
+h2{font-size:clamp(1.87rem,3.54vw,2.7rem)}
+.pic{outline:1px solid #f5d894bb;outline-offset:-7px;box-shadow:0 0 0 1px #f4ca7d96,0 9px 22px #0002;border-radius:3px}
+footer .track{height:5px;top:-3px;background:var(--postal);box-shadow:0 0 0 1px #d5ab6355}
+footer{padding-top:10px;overflow:hidden}
+footer #chapter{font-size:17px;font-family:Lora,serif;font-style:italic;margin-left:.65em}
+footer #chapter:before{content:"✧";padding-right:.65em;color:var(--accent);font-style:normal}
+button.primary,button.primary:enabled:hover{border-radius:6px;border-color:#ce6552;box-shadow:inset 0 0 0 3px var(--btn),inset 0 0 0 4px #f4cc9360;background:var(--btn);color:#fff9eb}
+main button.primary{padding:.58em 1.2em}
+main .lead button.primary{padding:.8em 1.4em}
+main button.primary:after{content:" ✧";font-size:1em;color:var(--shine);margin-left:.5em}
+header button,footer button{border-radius:6px}
+.panel{border:1px solid var(--frame);border-radius:4px;padding:1.1rem 1.35rem}
+#quiz,#spins{position:relative;background:linear-gradient(to bottom,var(--rays),transparent 60%),var(--paper);box-shadow:inset 0 0 0 5px var(--paper),inset 0 0 0 6px var(--frame)}
+#quiz .row:first-child{margin-top:0}
+#quiz .quote,#spins .quote{max-width:31em}
+#quiz .row:nth-of-type(3) button:first-child,#quiz .row:nth-of-type(3) button:nth-child(2){padding-inline:1.45em;color:white;border:1px solid #ffffff47}
+#quiz .row:nth-of-type(3) button:first-child{background:#17604e}
+#quiz .row:nth-of-type(3) button:nth-child(2){background:#a4322f}
+#quiz .row:nth-of-type(3) button[aria-pressed=true]{outline:2px solid var(--accent);outline-offset:2px}
+#quiz .row:nth-of-type(3) button:hover{filter:brightness(1.22)}
+#quiz .num,#spins .num{font-family:Lora,serif;font-style:italic;font-size:1.04rem}
+.choices button{border-radius:5px}
+.choices:not(.clozes .choices) button span:first-child{font-family:Lora,serif;font-weight:400;border-right:1px solid var(--frame);padding-right:.7em}
+.rule:has(.blank){border-top-style:dashed}
+input.blank{border-bottom-color:var(--edge)}
+#pair0>.row:first-child,#pair1>.row:first-child{border-bottom:1px dashed var(--edge);margin-top:0;padding-bottom:.42em}
+#pair0>.row:first-child b,#pair1>.row:first-child b{color:#fff9e6;display:inline-block;background:var(--red);font:italic 1.03em Lora,serif;padding:.15em 1.12em .22em .65em;clip-path:polygon(0 0,100% 0,89% 50%,100% 100%,0 100%)}
+#pair1>.row:first-child b{background:#14604f}
+#pair0 .prices button[aria-pressed=true]{background:#962e2b}
+#pair1 .prices button[aria-pressed=true]{background:#115746}
+.prices button[aria-pressed=true],.prices button[aria-pressed=true] b{color:#fff9e8}
+#jokes button{position:relative;border-radius:5px;padding-inline-start:1.03em;overflow:hidden}
+#jokes button:before{content:"";position:absolute;inset:0 auto 0 0;width:6px;background:repeating-linear-gradient(135deg,#eacb8d 0 3px,var(--red) 3px 9px)}
+#jokes .stack:nth-child(2) button:before{background:repeating-linear-gradient(135deg,#eacb8d 0 3px,var(--spruce) 3px 9px)}
+#jokes button:disabled:before{opacity:.3}
+#jokes button[aria-pressed=true]{background:var(--red);color:white}
+#jokes button[aria-pressed=true] span{color:var(--shine)}
+#jokes button span{font-family:Lora,serif;margin-right:.4em}
+.twocol,#post .pre,#modalBody>.letter,.drafts textarea{
+  border-radius:3px;color:#222e36;background:linear-gradient(112deg,#fffaf0,#fbf0d7) padding-box,var(--postal) border-box;border:6px solid transparent;box-shadow:0 6px 15px #0002;caret-color:#222e36;color-scheme:light
+}
+.twocol,#modalBody>.letter,#post .pre{padding:.86rem 1.2rem;column-rule:1px solid #c9b68c}
+.twocol .letter p:first-child,.twocol .letter p:last-child,#modalBody>.letter p:first-child,#modalBody>.letter p:last-child{font:1.27em/1.1 CardHand,cursive;color:#93322b}
+.twocol .letter p+p{margin-top:.46em}
+.twocol .letter{line-height:1.42}
+#post .pre{padding:1.5rem 1.7rem;max-width:48rem}
+.drafts textarea{border-width:0 0 4px;padding:.6em .8em;line-height:1.36;box-shadow:none}
+.drafts textarea::placeholder{color:#675a44;opacity:1;font-family:CardHand,cursive;font-size:1.35em}
+.drafts label{position:relative}
+.drafts .label{font-family:Lora,serif;font-style:italic;color:var(--accent);margin-bottom:.18rem}
+#incident .chips button{font-family:Lora,serif}
+#incident .chips button[aria-pressed=true]{background:var(--red);color:#fff9ec}
+#incident .panel>b{font:1.7rem/1 CardHand,cursive}
+dialog{border-top:4px solid var(--edge)}
+#drawer{border-top:0;border-bottom:5px solid transparent;background:linear-gradient(var(--bg),var(--bg)) padding-box,var(--postal) border-box}
+#drawer .row:first-child strong{font:1.24em Lora,serif}
+#drawer .eyebrow{padding-block:.42rem;border-block:1px solid var(--frame)}
+#drawer nav button[aria-current=true] .num{color:var(--text)}
+@media(min-width:1000px){
+  section:not(.cover){padding-block:1.05rem}
+  .drafts textarea{height:6rem}
+  section:nth-of-type(13) .eyebrow{margin-bottom:.34rem}
+  section:nth-of-type(13) .intro{margin-bottom:.68rem}
+}
+@media(min-width:1000px) and (max-aspect-ratio:16/9){.twocol .letter{font-size:.98rem}}
+@media(min-width:1000px) and (min-aspect-ratio:17/10){
+section:not(.cover){padding-block:.51rem}.intro{margin-bottom:.75rem}.row{margin:.5rem 0}main .eyebrow{margin-bottom:.4rem}
+.twocol .letter{font-size:.94rem}.twocol{padding:.58rem 1rem}
+.rule:has(.blank){padding-block:.38rem}
+}
+@media(max-width:1150px){header .strand{left:28%;right:37%}}
+@media(max-width:1010px){header .strand{left:32%;right:42%}.sweep:nth-child(3){display:none}}
+@media(max-width:850px){header .strand{left:11%;right:39%}.lead h1{font-size:2.55rem}.lead{padding-left:6vw}.lead p{font-size:1rem}.fringe{width:3.6%!important}#decor{--corner:13vw}#decor.compact{--corner:11vw}}
+@media(max-width:670px){header .strand{left:12%;right:49%}.sweep:nth-child(2){display:none}.sweep i{width:5px;height:10px}.sweep i:before{width:4px}.fringe{width:4.7%!important}#decor{--corner:17vw}#decor.compact{--corner:15vw}#decor.covering:after{left:auto;right:0;transform:none}#decor.covering:before{left:0;right:auto;transform:rotate(180deg);width:15vw;height:15vw}#decor.covering .rightsnow{display:block}.lead{padding:1.4rem 6.5vw 1.7rem}.lead p{margin-block:1rem}.lead h1{font-size:clamp(2.2rem,10vw,3rem)}.hero{box-shadow:inset 0 -3px #f6d996aa}.eyebrow:not(#drawer .eyebrow){max-width:78vw;gap:.45rem;letter-spacing:.085em}.eyebrow:after{display:none}.panel{padding:1rem}.twocol,#modalBody>.letter,#post .pre{padding:1rem}.twocol .letter{line-height:1.5}.pic{max-width:72vw}#jokes button{padding-left:.8em;hyphens:auto}#jokes button span{margin-right:.1em}main .lead .eyebrow{margin-bottom:.5rem}footer{padding-top:8px}}
+@media(max-width:505px){header .strand{left:12%;right:232px}.sweep i{width:4px;height:8px}}
+@media(max-width:385px){header .strand{display:none}}
+@media(max-width:420px){.lead h1{font-size:min(11.6vw,2.65rem)}}
+@media(max-height:520px) and (orientation:landscape){.lead h1{font-size:2.1rem}.lead{padding:1.5rem 5vw}.lead p{margin:.7rem 0}header,footer{padding-block:3px}#decor{--corner:9vw}}
+header .strand{position:relative;inset:auto;flex:1;align-self:stretch;height:auto;min-width:0;margin:-7px 12px 0;order:0}
+header .strand+.push{margin:0}
+.sweep:before{inset:-27px 0 auto 0}
+#decor.covering{--corner:min(18vw,31vh)}
+#decor.covering:after{top:-1.3vw;left:-.7vw}
+#decor.covering:before{right:50%;bottom:-1vw}
+#decor.compact:before{bottom:-2.3vw;left:-1.4vw}
+#decor.compact:after{right:-.85vw;top:-.6vw}
+#decor:after,#decor:before{filter:drop-shadow(0 3px 4px #0001)}
+#decor.compact{--corner:min(13.4vw,25vh)}
+#decor:not(.covering):not(.compact){--corner:min(18vw,31vh)}
+main .eyebrow:before{font-size:max(15px,.91rem);width:1.75em;height:1.35em}
+.choices button span:last-child{font-weight:475}
+#post .pre{line-height:1.56}
+footer .track{top:0;height:4px}
+@media(min-width:1000px){#decor.compact:before{bottom:-2.65vw}}
+@media(min-width:851px) and (max-width:1020px){.sweep:nth-child(2){display:none}}
+@media(max-width:850px){#decor.compact{--corner:min(14vw,23vh)}}
+@media(max-width:670px){#decor.covering:after{top:0;left:auto}#decor.covering:before{left:auto;right:-1vw;bottom:-1vw;transform:scaleY(-1)}#decor.compact:before{bottom:-4vw;left:-1.7vw}#decor.compact{--corner:min(18vw,24vh)}#decor.compact:after{right:-1.8vw}header .strand{margin-inline:2px}}
+@media(max-width:385px) and (min-width:345px){header .strand{display:flex}}
+@media(max-height:520px) and (orientation:landscape){header .strand{margin-top:-10px}#decor.covering{--corner:13vw}}
+
+.lead h1{font-size:clamp(2.4rem,5.75vw,4.35rem)}
+.lead h1 i{font-size:1.04em}
+.art{display:block;flex:none;width:clamp(90px,9vw,175px);aspect-ratio:1;background:url(assets/christmas-lessons/35b4672769844479.png) 1% 1%/204% 204%;outline:1px solid #f4d8a6;outline-offset:-5px;border-radius:3px}
+.a2{background-position:99% 1%}.a3{background-position:1% 99%}.a4{background-position:99% 99%}
+.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.68rem}
+.game{display:flex;align-items:center;text-align:left;gap:.8rem;padding:.45rem;line-height:1.36;font-weight:400}
+.game .serif{display:block;font-size:1.18em;margin-bottom:.3em;color:var(--text)}
+.game[aria-pressed=true]{border:2px solid var(--accent);padding:calc(.45rem - 1px)}
+.ribbon{color:var(--good);display:block;font-size:.94em;margin-top:.25em}
+.game .muted,.game .serif,.game{overflow-wrap:anywhere}
+.game .muted{font-size:max(16px,.83rem)}
+main .sceneArt{width:min(100%,36vh);margin:auto}
+.hero{min-width:0}
+.accentLine{font:1.45rem/1.35 Lora,serif;color:var(--accent)}
+.roundbox{position:relative;background:linear-gradient(to bottom,var(--rays),transparent 60%),var(--paper);box-shadow:inset 0 0 0 5px var(--paper),inset 0 0 0 6px var(--frame)}
+.roundbox .quote{font-size:1.24rem;margin:.5rem 0}
+.time{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap;margin-top:.6rem}
+.time output{font:500 1.4rem/1.2 Lora,serif;min-width:4.2em;font-variant-numeric:tabular-nums;color:var(--accent)}
+.time.finished output{color:var(--good)}
+.scoreline{display:grid;grid-template-columns:minmax(0,1fr) auto 3em auto;gap:.6em;align-items:center;margin:.55em 0}
+.scoreline output{text-align:center}.scoreline button{min-width:42px}
+.model .letter p:first-child,.model .letter p:last-child,#modalBody .modelText p:first-child,#modalBody .modelText p:last-child{font:inherit!important;color:inherit!important}
+.model p{break-inside:auto}.model .letter{font-size:max(16px,.96rem)}
+.model{columns:initial;display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.model>div+div{border-left:1px solid #c9b68c;padding-left:1.4rem}
+.model .letter{line-height:1.43}
+#modalBody{overflow-wrap:anywhere}
+details.rule{margin:0;padding:.32rem 0}details.rule summary{font-size:1rem}
+.padsmall{margin-top:.55rem}
+.draft{min-height:12rem;line-height:1.45}
+.ink{font:1.65rem/1.17 CardHand,cursive;color:var(--accent)}
+.notesGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6em}
+.notesGrid textarea{font-size:max(.88rem,16px)}
+.grid,.stack,.row,.panel,.game,.game>*,.notesGrid>*{min-width:0}
+.underline{border-bottom:1px solid var(--frame);padding-bottom:.5rem;margin-bottom:.55rem}
+.lower{font-size:max(16px,.91rem)}
+select{text-overflow:ellipsis}
+select option{background:var(--paper);color:var(--text)}
+.check{display:flex;align-items:flex-start;gap:.7em;margin:.6em 0}
+input[type=checkbox]{width:1.18em;height:1.18em;flex:none;accent-color:var(--spruce);margin:.14em 0}
+#stage .row:last-child{margin-bottom:0}
+#chapter{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+header button,footer button{flex-shrink:0}
+#drawer .row{flex-wrap:nowrap}
+@media(min-width:1000px){.compactGrid{gap:1.1rem}.gameCols{grid-template-columns:1fr 1.32fr}.gameCols .intro{margin-bottom:.55rem}}
+@media(max-width:850px){.model,.notesGrid{grid-template-columns:1fr;gap:.6rem}.model>div+div{border:0;padding:0}.game{flex-direction:column;align-items:start}.game .art{width:100%;aspect-ratio:2.1;background-size:204% auto}.game .a1,.game .a2{background-position-y:16%}.game .a3,.game .a4{background-position-y:84%}}
+@media(max-width:670px){.games{grid-template-columns:1fr}.game{flex-direction:row;align-items:center}.game .art{width:25%;aspect-ratio:1;background-size:204% 204%}.game .a1,.game .a2{background-position-y:1%}.game .a3,.game .a4{background-position-y:99%}.lead h1{font-size:clamp(2.2rem,10vw,3rem)}.lead{padding-block:1.15rem}.grid{gap:.65rem}.gameCols .intro{margin-bottom:.5rem}.panel{padding:.86rem}.game .serif{font-size:1.05rem}.time button{padding-inline:.6rem}#chapter{display:none}.time output{font-size:1.15rem}main .sceneArt{width:38vw}.label{margin-top:.25rem}.notesGrid textarea{height:4.4em}}
+@media(max-width:445px){.nb{display:none}#book svg{display:block}footer #book{min-width:31px}header{padding-inline:3px}header button{padding-inline:5px}}
+@media(max-width:365px){#book .ico{display:block}footer button{min-width:30px}footer{gap:0}header button{min-width:30px}.count{min-width:42px}}
+@media(max-height:520px) and (orientation:landscape){.lead h1{font-size:2rem}}
+
+</style><script>const scene=$('decor'),sweeps=document.querySelector('.strand');
+for(let h=0;h<3;h++){
+ const span=document.createElement('span');span.className='sweep';
+ for(let i=0;i<7;i++){
+  const t=(i+0.5)/7,bulb=document.createElement('i');
+  bulb.style.cssText='left:calc('+(t*100)+'% - 3px);top:'+(4+26.6*Math.sqrt(1-((t-.5)*1.91)**2))+'px;transform:rotate('+((.5-t)*56+((i%3)-1)*6)+'deg);color:'+['#ff7053','#ffd677','#7ce0be','#ffe4a0','#ec6853','#7cdabb','#ffcc58','#f4e3b6'][(i+h*3)%8];span.appendChild(bulb)
+ }sweeps.appendChild(span)
+}
+function snow(on){document.documentElement.dataset.snow=on?'on':'off';$('snowButton').setAttribute('aria-pressed',String(on));$('snowButton').title=on?'Turn snowfall off':'Turn snowfall on'}
+$('snowButton').onclick=()=>snow(document.documentElement.dataset.snow!=='on');
+const motion=window.matchMedia('(prefers-reduced-motion: reduce)');snow(!motion.matches);motion.addEventListener?.('change',()=>snow(!motion.matches));
+for(let side=0;side<2;side++){
+ const f=document.createElement('div');f.className='fringe'+(side?' rightsnow':'');
+ for(let i=0;i<34;i++){
+  const flake=document.createElement('i'),m=i+side*9;
+  const star=i%8===0;
+  flake.className=star?'star':i%9===1?'crystal':'dot';
+  flake.textContent=star?'✦':i%9===1?'❄':'';
+  flake.style.cssText='left:'+(7+((m*29)%78))+'%;--duration:'+(25+(m*13)%28)+'s;--start:-'+((25+(m*13)%28)*((m*59)%101)/101)+'s;--alpha:'+(star?.63:.22+(m%5)*.084)+';font-size:'+(flake.className==='dot'?1.5+(m%4)*.64:10+(m%6)*1.3)+'px';f.appendChild(flake)
+ }scene.appendChild(f)
+}
+many('section').forEach((el,i)=>el.classList.toggle('postal',i>=halfway));
+function fitDecor(){
+ const box=$('stage').getBoundingClientRect();scene.style.top=box.top+'px';scene.style.bottom=(innerHeight-box.bottom)+'px';
+ let s=document.querySelector('section:not([hidden])');if(!s)return;
+ scene.classList.toggle('covering',at===0);
+ scene.classList.toggle('compact',at!==0&&(s.querySelector('.eyebrow').getBoundingClientRect().top-$('stage').getBoundingClientRect().top<innerWidth*.075||innerWidth<700));
+}
+new ResizeObserver(fitDecor).observe($('stage'));
+new MutationObserver(fitDecor).observe($('stage'),{subtree:true,attributes:true,attributeFilter:['hidden']});
+fitDecor()
+</script></body></html>
