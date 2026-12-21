@@ -1,0 +1,414 @@
+<!doctype html><html lang="en-GB" data-theme="night"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Midnight FM | C1 Advanced</title>
+<style>
+@font-face{font-family:Lora;src:url(assets/christmas-lessons/7f7d9b82e9587352.woff)}@font-face{font-family:Lora;font-style:italic;src:url(assets/christmas-lessons/bc214f02c0f90a3e.woff)}
+*{box-sizing:border-box}html{--bg:#0e202e;--bar:#0b1b28;--text:#fff8e9;--dim:#b9c9d2;--line:#354d5c;--paper:#162e3e;--accent:#f2c37f;--good:#91dfbf;--bad:#ffac9c;--btn:#ab362e;--s:1;color-scheme:dark;font:calc(var(--s)*clamp(16px,1.53vw,26px))/1.48 system-ui,sans-serif}
+html[data-theme=paper]{--bg:#fbf6eb;--bar:#fffdf7;--text:#182f3c;--dim:#475d66;--paper:#fffdf8;--line:#cabfae;--accent:#973527;--bad:#99351e;--good:#12624f;color-scheme:light}
+html[data-theme=pine]{--bg:#0b2926;--bar:#08201e;--text:#fffaec;--dim:#c2d6c9;--line:#38605b;--paper:#163936}
+body{margin:0;color:var(--text);background:var(--bg);height:100vh;height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto}button,input,textarea,select{font:inherit;color:inherit;min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:.47em .7em;max-width:100%}button,select,summary{cursor:pointer}button{min-height:42px;font-size:max(16px,.88rem);font-weight:550;line-height:1.28;transition:background .15s;border-color:var(--line)}button:hover:not(:disabled),button[aria-pressed=true]{border-color:var(--accent);color:var(--accent)}button[aria-pressed=true]{background:color-mix(in srgb,var(--accent) 10%,var(--paper))}button.primary,button.primary:hover:not(:disabled){background:var(--btn);border-color:#c94c42;color:white;padding-inline:1.1em}button.primary:hover{filter:brightness(1.13)}button:disabled{opacity:.42;cursor:default}input,textarea,select{font-size:max(16px,.95rem);width:100%}textarea{resize:vertical;line-height:1.5}input::placeholder,textarea::placeholder{color:var(--dim);opacity:.85}a,summary,b,strong,.gold{color:var(--accent)}b,strong{font-weight:600}a{overflow-wrap:anywhere}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}[hidden]{display:none!important}
+header,footer,.row{display:flex;align-items:center;gap:.65rem}.row{flex-wrap:wrap;margin:.8rem 0}.row>*{min-width:0}.push{margin-left:auto}header,footer{background:var(--bar);font-size:15px;gap:8px;position:relative;padding:8px 3.2vw;z-index:3}header{border-bottom:1px solid var(--line)}footer{border-top:1px solid var(--line);padding-bottom:max(8px,env(safe-area-inset-bottom))}header button,footer button,.plain{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:15px;background:transparent;min-width:40px;padding:8px 11px}header button,.plain{border-color:transparent}.brand{font-weight:600;letter-spacing:.015em}.sep{width:1px;height:20px;background:var(--line);margin:0 6px}.ico{width:21px;height:21px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}.themes{position:absolute;right:3.2vw;top:97%;background:var(--bar);border:1px solid var(--line);padding:6px;border-radius:8px;box-shadow:0 10px 24px #0003;display:flex}.track{position:absolute;left:0;top:-2px;height:3px;background:var(--accent);transition:none}.count{font-variant-numeric:tabular-nums;color:var(--dim);text-align:center;min-width:68px}.muted,small,.intro{color:var(--dim)}small,.sm{font-size:max(16px,.87rem)}main{overflow:auto;scrollbar-color:var(--line) transparent;outline:none}
+section{width:min(90%,60rem);margin:auto;min-height:100%;display:flex;flex-direction:column;justify-content:center;padding:1.5rem 0;overflow-wrap:anywhere}section>*{flex-shrink:0}
+h1,h2,.quote,.serif,.letter{font-family:Lora,Georgia,serif;font-weight:400}h1,h2,h3,p{margin:0}h1{font-size:clamp(2.6rem,6.1vw,4.8rem);line-height:1.08;letter-spacing:-.043em}h2{font-size:clamp(1.87rem,3.8vw,2.7rem);line-height:1.15;letter-spacing:-.03em;margin-bottom:.5rem}h3{font-size:1.13rem;line-height:1.3;font-weight:550;margin:.45rem 0}p+p{margin-top:.7rem}.eyebrow{font-size:max(13px,.71rem);letter-spacing:.14em;text-transform:uppercase;font-weight:650;color:var(--accent);margin-bottom:.8rem}.intro{margin-bottom:1.1rem;max-width:54em}.grid,.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem}.split{grid-template-columns:1.45fr 1fr;align-items:center;gap:2.5rem}.grid>* ,.split>*{min-width:0}
+.cover{width:100%;padding:0;display:grid;grid-template-columns:1fr 1fr;align-items:stretch}.hero{background:url(assets/new-year-lessons/b15aa012c95c1b3f.jpg) center 52%/cover}.lead{padding:3rem 3vw 3rem 6.5vw;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.lead p{margin:1.35rem 0;color:var(--dim);max-width:24em;font-size:1.06rem}.lead .primary{padding:.8em 1.4em}.lead i{color:var(--accent)}.pic{aspect-ratio:1;background-image:url(assets/new-year-lessons/35710067cea9c878.jpg);background-size:204% 204%;background-position:1% 1%;border-radius:6px;max-width:100%;width:min(53vh,100%);justify-self:center}.panto{background-position:99% 1%}.crack{background-position:1% 99%}.mail{background-position:99% 99%}
+.quote{font-size:1.56rem;line-height:1.35;margin:.65rem 0 1.1rem;max-width:34em}blockquote,.hint{margin:.75rem 0;padding:.6rem 1rem;border-left:3px solid var(--accent);background:var(--paper)}.letter{font-size:1.06rem;line-height:1.55}.letter p+p{margin-top:.65em}.rule,.item{border-top:1px solid var(--line);padding:.66rem 0}.item{display:flex;align-items:center;gap:.65em}.item>:first-child{flex:1}.stack{display:grid;gap:.45rem}.stack button{text-align:left;padding:.6em .8em}.feedback{margin-top:.6rem;color:var(--good)}.bad{color:var(--bad)!important}.ok{color:var(--good)!important}.feedback:empty{margin:0}.feedback:not(:empty){border-left:2px solid currentColor;padding-left:.8em}.options{display:flex;flex-wrap:wrap;gap:.4rem}.choices button{display:flex;gap:.65em;align-items:baseline}.choices button span:first-child{color:var(--accent)}.choices .ok{border-color:var(--good)}.choices .bad{border-color:var(--bad)}
+details{margin-top:.65rem}details>summary{font-size:max(16px,.9rem);font-weight:550;padding:.3em 0}details[open] summary{margin-bottom:.3rem}.blank{width:15ch;border-radius:4px;padding:.17em .4em;border-width:0 0 2px;background:var(--paper)}.blank.ok{border-color:var(--good)}.blank.bad{border-color:var(--bad)}.answer{font-size:.91rem;color:var(--good);padding-top:.3rem}.panel{padding:1rem;background:var(--paper);border-radius:9px}.label{display:block;color:var(--dim);font-size:max(16px,.85rem);margin-bottom:.25rem}.twocol{columns:2;column-gap:2.3rem}.twocol p{break-inside:avoid}.mini{font-size:max(16px,.87rem);min-height:36px;padding:.36em .64em}.prices{display:grid;grid-template-columns:1fr 1fr;gap:.42rem}.prices button{display:flex;align-items:center;justify-content:space-between;text-align:left;gap:8px}.prices button b{margin-left:auto}.prices button[aria-pressed=true]:before{content:'✓'}.pad{margin-top:1rem}.clock{font-variant-numeric:tabular-nums;font-size:1.3em}.jokes{display:grid;grid-template-columns:1.65fr 1fr;gap:1rem}.jokes button{line-height:1.27;padding:.5em .7em}.jokes button:disabled{opacity:1;color:var(--good);border-color:transparent}.jokes span{color:var(--accent)}.num{font-variant-numeric:tabular-nums;color:var(--accent)}.chips{display:flex;flex-wrap:wrap;gap:.35rem}.chips button{font-size:max(16px,.8rem);min-height:36px}.pre{white-space:pre-wrap}ol,ul{margin:.45rem 0;padding-left:1.25em}li{margin:.3em 0}
+dialog{background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:10px;width:min(92vw,42rem);max-height:88dvh;padding:1rem 1.3rem 1.4rem;overflow:auto}dialog::backdrop{background:#020c16a8}dialog .row:first-child{margin:0 0 .7rem}#drawer{inset:0 auto 0 0;margin:0;height:100%;max-height:100%;width:min(92vw,390px);border-radius:0;padding:16px;font-size:16px}#drawer button{font-size:16px}#drawer nav button{width:100%;border:1px solid transparent;text-align:left;display:flex;gap:14px;background:none;padding:9px}#drawer nav button[aria-current=true]{background:var(--paper);border-color:var(--line);color:var(--accent)}#drawer .eyebrow{font-size:13px;margin:18px 0 6px}#drawer .num{min-width:23px}#modalBody{font-size:max(16px,.92rem)}.sources{font-size:.92em}.sources a{display:block;margin:.4em 0}.toast{position:fixed;left:50%;bottom:82px;transform:translateX(-50%);background:var(--text);color:var(--bar);padding:.55em 1em;border-radius:8px;z-index:8;font-size:16px;box-shadow:0 2px 20px #0005}.toast:empty{display:none}
+@media(max-width:850px){.brand,.sep,.wide{display:none}header,footer{padding-inline:3vw;gap:3px}section{width:92%}.split{gap:1rem}.grid{gap:1rem}.cover{grid-template-columns:1fr 1fr}.lead{padding:2rem 1.5rem}.lead h1{font-size:2.7rem}.quote{font-size:1.38rem}.twocol{columns:1}.prices{grid-template-columns:1fr}.jokes{gap:.65rem}footer .muted{display:none}}
+@media(max-width:670px){.grid,.split,.cover{display:flex;flex-direction:column;align-items:stretch}.cover{justify-content:flex-start}.hero{order:-1;min-height:34vh;flex:1 0 34vh;background-position:50% 36%}.lead{padding:1.5rem 6vw}.lead h1{font-size:2.55rem}.lead p{margin:.9rem 0}.pic{width:min(80%,340px);align-self:center;order:-1}.split{gap:1.2rem}section{width:90%;padding:1.25rem 0}.cover{width:100%;padding:0}.smallhide{display:none}header button,footer button{padding:7px;min-width:35px}footer{justify-content:space-between}footer .push{margin-left:0}.count{min-width:47px;font-size:14px}footer button.primary{padding-inline:11px}.row{gap:.45rem}.item{flex-wrap:wrap}.item>:first-child{flex-basis:100%}.jokes{grid-template-columns:1.4fr 1fr}.jokes button{padding:.5em;font-size:16px}header{gap:0}.themes{flex-wrap:wrap}dialog{padding:1rem}footer .ico{width:18px}.eyebrow{letter-spacing:.1em}.letter{font-size:1rem}}
+@media(max-height:520px) and (orientation:landscape){header,footer{padding-block:3px}.lead{padding:1.2rem 2rem}.lead h1{font-size:2.2rem}.hero{min-height:300px}section{padding-block:1rem}}
+</style><!-- Lora font licence
+Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name "Lora".
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+-->
+</head>
+<body>
+<header><button id="menu" aria-label="Contents" title="Contents" data-i="menu"><span class="wide">Contents</span></button><span class="sep"></span><span class="brand">C1 Advanced</span><div class="tuner" aria-hidden="true"><div></div></div><button id="teach" data-i="note" title="Teaching notes" aria-label="Teaching notes"><span class="wide">Notes</span></button><span class="sep"></span><button id="less" aria-label="Smaller text" title="Smaller text">A−</button><button id="more" aria-label="Larger text" title="Larger text">A+</button><button data-i="sun" id="theme" title="Theme" aria-label="Theme" aria-expanded="false"></button><div class="themes" hidden id="themes"><button data-mode="night" aria-pressed="true">Midnight</button><button data-mode="paper">Ivory</button><button data-mode="pine">Velvet</button></div><button id="full" title="Full screen" aria-label="Full screen" data-i="full"></button></header>
+<div id="frame" aria-hidden="true"></div><main id="stage" tabindex="-1"></main>
+<footer><div class="track" id="track"></div><button id="back" data-i="left" aria-label="Previous slide"><span class="smallhide">Back</span></button><span class="muted" id="chapter"></span><span class="push"></span><button id="book" data-i="book" hidden>Cue sheet</button><span class="count" id="count" aria-live="polite"></span><button id="next" class="primary">Next</button></footer>
+<dialog id="drawer" aria-label="Contents"><div class="row"><strong>Midnight FM</strong><button class="push plain" data-close aria-label="Close">✕</button></div><div class="row"><a href="index.html">← Language Lab</a></div><nav id="nav"></nav><div class="row rule"><button id="allnotes">Teacher guide</button><button id="reset">Reset lesson</button></div><p class="muted">Use ← and → to move between slides. Press Esc to close a panel.</p></dialog>
+<dialog id="modal" aria-labelledby="modalHead"><div class="row"><h3 id="modalHead"></h3><button data-close class="push plain" aria-label="Close">✕</button></div><div id="modalBody"></div></dialog><div class="toast" id="toast" role="status"></div>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),many=(s,r=document)=>[...r.querySelectorAll(s)],esc=t=>String(t??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const paths={menu:'M3 5h18M3 12h18M3 19h18',left:'M15 5l-7 7 7 7',right:'M9 5l7 7-7 7',sun:'M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0',note:'M5 3h14v13l-5 5H5zM14 21v-5h5M9 8h6m-6 4h4',full:'M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6',book:'M3 3h14a3 3 0 0 1 3 3v15H6a3 3 0 0 1-3-3zM3 18q0-3 3-3h14M8 3v12'};
+const icon=k=>'<svg aria-hidden="true" class="ico" viewBox="0 0 24 24"><path d="'+paths[k]+'"/></svg>';
+many('[data-i]').forEach(e=>e.insertAdjacentHTML('afterbegin',icon(e.dataset.i)));
+let slides=[],at=0,zoom=1,toastTime,teacherWindow;
+const add=(name,topic,html,notes,links=[])=>slides.push({name,topic,html,notes,links});
+const pic=(name,desc)=>'<div role="img" aria-label="'+desc+'" class="pic '+name+'"></div>';
+const title=(name,intro='')=>'<h2>'+name+'</h2>'+(intro?'<p class="intro">'+intro+'</p>':'');
+const row=s=>'<div class="row">'+s+'</div>',button=(label,fn,cls='')=>'<button class="'+cls+'" onclick="'+fn+'">'+label+'</button>',fold=(name,s)=>'<details><summary>'+name+'</summary>'+s+'</details>',split=(a,b)=>'<div class="split"><div>'+a+'</div>'+b+'</div>',grid=(a,b)=>'<div class="grid"><div>'+a+'</div><div>'+b+'</div></div>',list=a=>'<ul>'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+function toast(msg){$('toast').textContent=msg;clearTimeout(toastTime);toastTime=setTimeout(()=>$('toast').textContent='',2500)}
+function modal(label,html){$('modalHead').textContent=label;$('modalBody').innerHTML=html;if(!$('modal').open)$('modal').showModal();$('modal').scrollTop=0}
+function notesHTML(s){return s.notes+(s.links.length?'<div class="sources pad"><b>Sources</b>'+s.links.map(k=>'<a target="_blank" rel="noopener" href="'+refs[k][1]+'">'+refs[k][0]+'</a>').join('')+'</div>':'')}
+function guide(){if($('modal').open)$('modal').close();let w=window.open('','midnightguide','width=740,height=850');if(!w){modal('Teacher guide',slides.map(s=>fold(s.name,notesHTML(s))).join(''));return}teacherWindow=w;w.document.open();w.document.write('<!doctype html><meta charset="utf-8"><title>Teacher guide | Midnight FM</title><style>body{background:#fffbf2;color:#182f3c;font:18px/1.5 system-ui;max-width:760px;margin:2em auto;padding:0 6vw}a,b{color:#8e3529}a{display:block}article{border-top:1px solid #ccc;padding:1em 0;break-inside:avoid}h2{font:1.55em Georgia;margin:.4em 0}button{font:inherit}</style><h1>Midnight FM</h1><p>Teacher guide</p><button onclick="print()">Print guide</button> <a href="#n11">Listening script</a>'+slides.map((s,i)=>'<article id="n'+(i+1)+'"><h2>'+(i+1)+'. '+s.name+'</h2>'+notesHTML(s)+'</article>').join(''));w.document.close();w.document.getElementById('n'+(at+1))?.scrollIntoView();w.focus()}
+const deco='<div class="dial">'+[[10,72,8],[21,52,5],[34,76,6],[45,37,20],[45,93,9],[56,70,6],[66,51,5],[77,78,10],[28,22,6],[62,21,5]].map(([a,d,n])=>'<i style="--a:'+a+'deg;--d:'+d+'%;--n:'+n+'%"></i>').join('')+'</div>';
+$('frame').innerHTML=deco+deco;
+const refs={
+scot:['Scotland.org, Hogmanay traditions','https://www.scotland.org/inspiration/hogmanay-top-facts'],
+wales:['Museum Wales, Collecting calennig','https://museum.wales/blog/1188/New-Year-Traditions-Collecting-Calennig/'],
+london:['UK Parliament, Big Ben in popular culture','https://www.parliament.uk/about/living-heritage/building/palace/big-ben/much-more-than-a-clock/big-ben-in-pop-culture/'],
+bells:['Stonehaven Fireballs Association, The procession','https://stonehavenfireballs.com/frequently-asked-questions/'],
+c1:['Cambridge English, C1 Advanced format','https://www.cambridgeenglish.org/exams-and-tests/qualifications/advanced/format/']};
+let ticker=null,active=null;
+function pauseTimer(){clearInterval(ticker);if(active){active.textContent=active.dataset.label;active.nextElementSibling.textContent=active.dataset.initial;active=null}}
+const stamp=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+function timer(n,label){return '<span class="time"><button data-label="'+label+'" data-initial="'+stamp(n)+'" onclick="run(this,'+n+')">'+label+'</button><output class="clock">'+stamp(n)+'</output></span>'}
+function run(el,n){if(el===active){pauseTimer();return}pauseTimer();active=el;el.textContent='Stop';let until=Date.now()+1000*n;el.nextElementSibling.textContent=stamp(n);ticker=setInterval(()=>{let left=Math.ceil((until-Date.now())/1000);el.nextElementSibling.textContent=left>0?stamp(left):'Time’s up';if(left<=0){clearInterval(ticker);el.textContent=el.dataset.label;active=null}},120)}
+const q=s=>'<div class="quote">'+s+'</div>',note=(a,b,s)=>'<p><b>'+a+' min'+(a===b?'':' / '+b+' min on the short route')+'</b></p><p>'+s+'</p>';
+const lines=a=>a.map(([w,s])=>'<p class="rule"><b>'+w+'</b> '+s+'</p>').join('');
+const banks={};
+function cycle(id,data){banks[id]={i:0,data};return '<div class="broadcast" id="'+id+'"></div>'}
+function turn(id,delta=0){let obj=banks[id];obj.i=(obj.i+delta+obj.data.length)%obj.data.length;let [tag,body,more,lab]=obj.data[obj.i];$(id).innerHTML='<div class="row"><b>'+tag+'</b><span class="push num">'+(obj.i+1)+' / '+obj.data.length+'</span>'+button('‹ Previous',"turn('"+id+"',-1)",'mini')+button('Next ›',"turn('"+id+"',1)",'mini')+'</div>'+body+(more?fold(lab||'Reveal',more):'')}
+const answers={};
+function pickBox(id,rows,opts,key,why){answers[id]={key,why};return '<div class="matches">'+rows.map((r,i)=>'<label>'+r+' <select aria-label="Choice '+(i+1)+'" onchange="clearMark(\''+id+'\')" id="'+id+i+'"><option value="">?</option>'+opts.split('').map(a=>'<option>'+a+'</option>').join('')+'</select></label>').join('')+'</div>'+actions(id)}
+function actions(id){return row(button('Check',"judge('"+id+"')",'primary')+button('Show key',"judge('"+id+"',true)")+button('Clear',"clearMark('"+id+"',true)"))+'<div role="status" id="'+id+'out" class="sm"></div>'}
+function clearMark(id,wipe=false){answers[id].key.forEach((v,i)=>{let t=$(id+i);t.classList.remove('ok','bad');if(wipe)t.value=''});$(id+'out').innerHTML=''}
+function judge(id,show=false){let {key,why}=answers[id];let out=$(id+'out');out.innerHTML=key.map((v,i)=>{let x=$(id+i),a=x.value.trim().toLowerCase(),ok=v.toLowerCase().split('/').includes(a);x.classList.toggle('ok',ok);x.classList.toggle('bad',!!a&&!ok);return '<span class="'+(show||ok?'ok':'bad')+'">'+(id==='listen'?'Caller '+(Math.floor(i/2)+1)+(i%2?' reaction':' reason')+' · ':(i+1)+' ')+(show?v:ok?'✓':a?'Try again':'Open')+'</span>'+(show?' '+why[i]+' ':'')}).join(' &nbsp; ');out.scrollIntoView({block:'nearest'})}
+function textbox(id,label,hint,n=2){return '<label class="field">'+label+'<textarea id="'+id+'" rows="'+n+'" placeholder="'+hint+'"></textarea></label>'}
+const intro='<p>Midnight FM is a fictional local radio station. Tell the four students they are preparing a two-minute New Year’s Eve show. First they collect ideas in two pairs. Then all four create one tradition and report on its first outing. Use a shared screen, four pens and scrap paper. The cue sheet is optional and stays in this tab until reset or reload.</p><p><b>90 minutes</b> Give each half 45 minutes. For <b>60 minutes</b>, follow the shorter timings in each entry. All four students take part in both versions.</p><p>Open the guide before projecting or on a second device. Slide 11 has the three voices to read aloud twice. The final countdown is visual and silent. The class can supply sound effects. There is no recording or transmission.</p><p>All five exam activities are original miniatures. The speaking images are staged illustrations. Only the documented customs are factual. The callers, town and radio station are fictional.</p>';
+add('Midnight FM','', '<div class="lead"><div class="eyebrow">New Year’s Eve special</div><h1>Midnight <i>FM</i></h1><p>You’re the team behind a New Year’s Eve radio show. Discover how Britain celebrates, invent a tradition for your town, then report live as midnight approaches.</p>'+button('Tune in','go(1)','primary')+'</div><div class="hero" role="img" aria-label="A vintage radio microphone overlooking Westminster and the Thames under fireworks"></div>',intro,['c1']);
+add('The midnight dilemma','Opening vote',title('Where will you be at midnight?','Midnight FM is polling its listeners. Hold up one finger for the first option or two for the second. Give one reason, then vote again. Did anyone switch?')+cycle('vote',[
+['The view',q('Front row for the fireworks, with a two-hour journey home…')+'<p class="versus">or</p>'+q('A perfect view from your sofa, ten seconds behind everyone else?')],
+['The company',q('A party where you know everyone and you’re in charge of the music…')+'<p class="versus">or</p>'+q('A party where you know nobody but everyone knows your name?')],
+['The countdown',q('Give a midnight speech with no warning…')+'<p class="versus">or</p>'+q('Let your friends read your resolutions from five years ago aloud?')]])+row(timer(15,'Make your case')),'<p><b>4 min / 3 min on the short route</b></p><p>Play three rounds or two. When all four agree, invite someone to change one detail that would split the room. Keep it fictional.</p>');
+const clues=[
+['A lump of coal and a tin of shortbread','It’s just past midnight. You want to be the very first person through someone else’s front door.','Scotland','At Hogmanay, Scotland’s New Year’s Eve celebration, the first visitor after midnight may bring gifts for luck. In <b>first-footing</b>, coal can warm the house and shortbread gives everyone something to share.','What would you bring into a flat with central heating?'],
+['An apple standing on three sticks','It’s New Year’s morning. You’ve added nuts and a sprig of greenery. Now you need a short verse.','Wales','In parts of Wales, children traditionally took a decorated apple from door to door. They offered good wishes and might receive <b>calennig</b>, a New Year’s gift of food or money.','What could you say in two lines to earn your breakfast?'],
+['A procession timed to the first bell','A coastal town lights up at midnight. The people in the procession carry the moving lights themselves.','Stonehaven, Scotland','At the <b>Stonehaven Fireballs</b> ceremony, participants swing blazing fireballs as they parade through town. The first stroke of midnight sets them off.','Describe it to a radio listener without saying “fire” or “light”.'],
+['A microphone and twelve very loud notes','It’s 31 December 1923. For the first time, listeners across Britain can hear this particular London sound live on BBC radio.','Westminster, London','The BBC broadcast the sound of <b>Big Ben</b> live for the first time that New Year’s Eve. A familiar public sound could now mark midnight in people’s homes.','Which sound would instantly tell listeners where you live?']
+];
+add('The mystery objects','British New Year customs',title('What have we found?','The studio has four mystery items. Take one turn each. How is your item used at New Year in Britain? Open the archive to check, then try the question together.')+cycle('mystery',clues.map(([obj,clue,place,fact,task],i)=>['Object '+(i+1),q(obj)+fold('Another clue','<p>'+clue+'</p>'),'<h3>'+place+'</h3><p>'+fact+'</p><p class="mint">'+task+'</p>','Open the archive'])),note(7,5,'Give the first guess to a different student each time. Credit a plausible guess even if the place is wrong. Pick one follow-up to try. These are local or historical examples, and families vary.'),['scot','wales','bells','london']);
+add('Good luck at the door','First-footing',title('What would you bring?','Imagine visiting a friend just after midnight. Pick a gift below and make up a good-luck wish to go with it. You have 20 seconds each.')+q('“I’ve brought a spare charger. May your phone always outlast the family group chat.”')+cycle('luck',[['In your pocket','A receipt, a single earbud or a bent paper clip.'],['In the kitchen','A tea bag, the last teaspoon or an empty biscuit tin.'],['By the door','A bus ticket, a wet umbrella or a key that fits nothing.']])+row(timer(20,'Give your toast'))+'<p class="muted">After all four toasts, choose the gift you’d most like to receive. What sold it to you?</p>',note(5,3,'Model “May you always…” as a way to express a wish. Everyone improvises once. On the longer route, pass the same object round and find a different blessing for it each time. The new gifts are the class’s inventions.'),['scot']);
+answers.open={key:['for','until/till','of','than'],why:['Take something for granted.','It wasn’t until or till… that…','In spite of.','No sooner… than…']};
+let gap=i=>'<input id="open'+i+'" class="blank" aria-label="Gap '+(i+1)+'" placeholder="'+(i+1)+'" spellcheck="false" autocomplete="off" oninput="clearMark(\'open\')">';
+add('The last verse','Use of English Part 2',title('When do you cross your arms?','A listener got the actions wrong during a New Year song. Fill each gap with one word. Then open Isla’s explanation and mime the correct move.')+'<div class="letter"><p>I’d always taken it '+gap(0)+' granted that I knew how to join in with <i>Auld Lang Syne</i>. It wasn’t '+gap(1)+' I spent Hogmanay with Isla’s family that I discovered I’d been getting it wrong.</p><p>In spite '+gap(2)+' my efforts to follow everyone else, I crossed my arms as soon as the singing began. No sooner had I done so '+gap(3)+' Isla gently straightened them again.</p></div>'+actions('open')+fold('Isla’s explanation','<p>“Start by joining hands in a circle. In our version, we cross our arms only as the last verse begins.”</p>'),note(5,3,'Give each student one gap. Have them supply the complete phrase, then mime the move without touching. Key 1 for, 2 until or till, 3 of, 4 than. This is one Scottish convention. Other groups may do it differently.'),['scot','c1']);
+const guests=[['A &nbsp; Rowan','I’d made such a fuss about strangers turning up that my flatmate left me off the guest list as a joke. By ten past twelve I’d got a chair by the door. I didn’t want to miss a single knock.'],['B &nbsp; Jules','I was the one who suggested the hill. From there we’d see every display in town. We did, too. I’d give up the whole panorama to have heard just one of the conversations going on down in the square.'],['C &nbsp; Kit','Our neighbour was on duty at midnight, so we did the countdown at six. We’d intended it as a one-off. Now even the people who could stay up all night ask what time we’re starting the early one.'],['D &nbsp; Fran','My grandfather left me his radio. The sound is dreadful, and the kitchen clock is more reliable. Still, for twelve strokes a year, that little box puts him back in his chair.']];
+add('Four midnights','Reading Part 8',title('Four midnights','Four listeners wrote in. Match each statement to a letter, A–D. In pairs, point to the words that convinced you.')+'<div class="reading">'+grid(lines(guests.slice(0,2)),lines(guests.slice(2)))+'</div>'+pickBox('read',['1 Would trade a good view for company','2 Keeps a faulty object for sentimental reasons','3 Turned a favour into a regular event','4 Changed their mind about unexpected visitors'],'ABCD',['B','D','C','A'],['The conversations matter more.','The radio brings back a person.','The early countdown caught on.','Rowan now waits by the door.']),note(6,4,'Give each learner one voice first, then let everyone scan across all four. Ask what “a one-off” and “made such a fuss” tell us. Key B, D, C, A.'),['c1']);
+add('Give it a second life','Language game',title('Can you slip it into a story?','Secretly choose an ending from A–D. Tell a ten-second story and stop just before the last line. The other three guess your ending. Take turns.')+lines([['A','“So much for our quiet night in.”'],['B','“It was only meant to be a one-off.”'],['C','“I wouldn’t have missed it for the world.”'],['D','“It’s just as well we brought a spare.”']])+fold('Meanings and story starters',lines([['So much for…','A plan has come to nothing. Twelve cousins arrived with a karaoke machine.'],['A one-off','Something you do just once. The neighbours now expect a performance every December.'],['Wouldn’t have missed it','It was worth the trouble. We got soaked, but the singing was incredible.'],['Just as well','It was fortunate. A seagull took the first sandwich.']])),note(3,2,'Model one opening, e.g. “We texted the address to the wrong group.” On the short route work in pairs simultaneously. Accept several endings when students justify them.'));
+const photos=['Friends watching fireworks in a crowd','A woman on a video call at home','A visitor with a tin of biscuits','People serving hot drinks outdoors','A sound engineer mixing a live concert','A street cleaning team at dawn'];
+function photo(i){return '<button class="photo" aria-label="Enlarge '+photos[i]+'" onclick="zoomPhoto('+i+')"><span class="pic shot s'+i+'"></span><span class="idphoto">'+'ABC'[i%3]+'</span></button>'}
+function zoomPhoto(i){modal('Picture '+'ABC'[i%3],'<div class="pic shot large s'+i+'" role="img" aria-label="'+photos[i]+'"></div>')}
+function pictureRound(round,h,question,after){let first=round===0?'A':'B',other=round===0?'B':'A';add(h,'Speaking Part 2',title(h,'In pairs, '+first+' chooses two photos and compares them for a minute. '+question)+'<div class="photos">'+[0,1,2].map(n=>photo(n+round*3)).join('')+'</div>'+row(timer(60,first+' speaks')+timer(30,other+' responds'))+'<p><b>'+other+' · 30 seconds</b> &nbsp;'+after+'</p>'+fold('A little help','<p>Whereas the people in… seem to be…, I get the impression that…</p><p>What they may have in common is…</p>'),note(4,3,'Run both pairs at once. Allow a minute for the comparison and 30 seconds for the reply. Tap a photo to enlarge it. Ask the listener to repeat one well-judged comparison. '+(round?'Swap back for a quick reformulation.':'Swap speakers on the next slide.')),['c1'])}
+pictureRound(0,'Who feels closest?','Why might these people have chosen to celebrate this way? How connected might they feel to others?','Which celebration might be hardest to organise? Why?');
+pictureRound(1,'Behind the celebrations','What difficulties might the people be facing? What might make their efforts worthwhile?','Who is most likely to go unthanked? Why?');
+const phoneDemo=lines([
+ ['Caller','“Could we sing <i>Auld Lang Syne</i> in the square at midnight? It would get strangers talking.”'],
+ ['Presenter','“I’m all for it, but hardly anyone knows the words. How would you get round that?”'],
+ ['Caller','“What if a choir sang the verses and taught us just the chorus?”'],
+ ['Presenter','“So the choir leads and the crowd joins in for the chorus. Let’s try it.”']
+]);
+const calls=[
+ ['First-footing','Visit a neighbour just after midnight with a gift for good luck.','We live in a block of flats. Nobody opens the door to a stranger at midnight.'],
+ ['Calennig','Take decorated apples from door to door on New Year’s Day and recite a verse for a small gift.','Most people in our street are still asleep when the children come round.'],
+ ['The midnight chimes','Broadcast a familiar local sound at midnight, as the BBC does with Big Ben.','Our town clock has been silent for years. What else would people recognise?'],
+ ['The fireball procession','Bring the spectacle of Stonehaven’s moving lights to our streets.','The council won’t allow flames, and the budget is £10.']
+];
+let callIndex=0;
+function phoneRound(k){
+  let demo=k<0,box=$('phone');
+  if(!demo)callIndex=(k+calls.length)%calls.length;
+  const [name,plan,snag]=calls[callIndex],isA=callIndex%2===0;
+  box.innerHTML=demo?
+   '<div class="kicker">Model call · Read it in pairs</div>'+phoneDemo+row(button('Try a call','phoneRound(0)','primary')) :
+   '<div class="row"><b>'+name+'</b><span class="push num">Call '+(callIndex+1)+' of '+calls.length+'</span></div>'+
+   '<p><b>'+(isA?'A':'B')+' · Caller</b> Pitch the idea and say why it would work here.</p><p class="serif">'+plan+'</p>'+
+   '<p><b>'+(isA?'B':'A')+' · Presenter</b> Raise this problem and ask for a solution.</p><p class="serif">“'+snag+'”</p>'+
+   '<p class="finishCall"><b>Together</b> Change one detail. The presenter sums up the new plan in one sentence.</p>'+
+   row(button('Next call · swap roles','phoneRound(callIndex+1)','primary')+button('Model call',"modal('A sample phone-in',phoneDemo)")+button('Useful phrases','callHelp()'));
+}
+function callHelp(){modal('Keeping the call going',lines([['Pitch','“How about bringing … to our town? It might be just the thing to …”'],['Challenge','“I can see the appeal. My only reservation is … How would you get round that?”'],['Adapt','“What if we … instead? That way, we could still …”'],['Agree','“So, if I’ve got this right, we’d … Is that the idea?”']]))}
+add('The radio phone-in','The phone-in',title('Could it work in our town?','Listeners call Midnight FM with ideas for a local celebration. In two pairs, act out a call and adapt a British tradition for your town. No phones needed.')+'<div class="broadcast" id="phone"></div><p class="pad">Make two calls per pair. Swap roles for the second call. Compare plans as a class and choose one to try.</p>',note(7,4,'The station wants a local New Year event. Ask the four students to form two pairs and choose A and B in each. Read the model together, then ask what changed and what stayed the same. The crowd still sings, but learns only the chorus.')+'<p>Press <b>Try a call</b>. Both pairs use the same prompt at the same time. Allow about 45 seconds. The caller proposes a custom, the presenter objects, the caller adapts it and the presenter confirms the deal. For instance, first-footers could meet neighbours who have signed up in the lobby. Press <b>Next call</b> to swap. Two calls are enough. Two more are available.</p><p>Hear one pitch per pair. Keep the best idea for the production meeting. On the short route, read the example once as a class and hear just the two final sentences.</p><h3>Model call</h3>'+phoneDemo);
+
+const halfway=slides.length;
+const voices=[
+'I was all set to see the fireworks from our roof. Then the woman next door asked if I’d sit with her dog. She’d been covering my shifts for weeks, so I could hardly say no. At twelve, there we were on the kitchen floor, both doing our best to ignore the bangs. I can’t remember the last time I’d felt that relaxed.',
+'I’d heard the whole street went down to the sea on New Year’s Day. Having just moved in, I reckoned it would save me knocking on forty doors to introduce myself. We chatted for ages, but it’s amazing how hard it is to recognise anyone the next morning without a striped swimming cap. I’ve just waved very enthusiastically at a complete stranger.',
+'I’d spent weeks telling my brother there was no way he could organise a silent disco in the village hall. I went along purely to watch it all fall apart. By half past eleven, even the people washing up were dancing. I’ll have to eat my words. I’ve already asked him if he needs a hand next year.'
+];
+const transcript=voices.map((s,i)=>'<h3>Caller '+(i+1)+'</h3><p>'+s+'</p>').join('');
+const l1=['To meet the neighbours','To see a plan fail','To keep a family tradition alive','To return a favour','To earn some extra money'],l2=['Grudging admiration','Regret about missing a spectacle','Unexpected calm','Embarrassment over a mistake','Relief that a job is over'];
+function abc(a){return a.map((v,i)=>'<p><b>'+'ABCDE'[i]+'</b> &nbsp;'+v+'</p>').join('')}
+add('Three callers','Listening Part 4',title('Three callers','Listen twice to three voicemails. Pick a reason and a reaction per caller. Two options per list are extra.')+grid('<h3>What was their motive?</h3>'+abc(l1),'<h3>How did they feel?</h3>'+abc(l2))+pickBox('listen',['Caller 1 · Reason','Caller 1 · Reaction','Caller 2 · Reason','Caller 2 · Reaction','Caller 3 · Reason','Caller 3 · Reaction'],'ABCDE',['D','C','A','D','B','A'],['She covered shifts.','The kitchen felt peaceful.','A newcomer wanted introductions.','The wave went to a stranger.','He expected a fiasco.','He admits he was wrong.'])+fold('Read the calls after listening',transcript),note(7,5,'These are three separate messages left on the station’s voicemail after New Year. Read them aloud twice, with a pause between voices. Allow a brief comparison between rounds. Key 1 D/C, 2 A/D, 3 B/A. Ask what “eat my words” means. The speakers and events are fictional.')+transcript,['c1']);
+const inserts=[['A','With no hands to watch, we’d have to listen instead. The baker suggested putting her alarm clock beside the microphone.'],['B','We put the clock back on the wall and everyone went home. I took the spare batteries to the shop the following morning.'],['C','Then a child at the back began to count. She got as far as seven before her father joined in, and by four the entire square was shouting.']];
+add('The missing paragraphs','Reading Part 7',title('The night the clock stopped','A presenter recalls a broadcast that went wrong. Put A–C into the two gaps. One is extra. Check the clues on both sides.')+grid('<div class="letter"><p>Our first outdoor broadcast nearly ended before it began. At 11.55 a gust tore both hands off the cardboard clock above the stage.</p><b>[ 1 ]</b><p>It was a lovely idea. Unfortunately, the only sound her little machine produced over the loudspeakers was a faint tick. Nobody in the crowd could hear it.</p><b>[ 2 ]</b><p>For the last three numbers I simply held the microphone out towards them. We’ve done that every year since.</p></div>','<div class="extracts">'+lines(inserts)+'</div>')+pickBox('gapped',['1 First gap','2 Second gap'],'ABC',['A','C'],['“No hands” leads to the baker’s alarm clock and “her little machine”.','“By four” leads to “the last three numbers”. The crowd explains “them”.']),note(6,4,'One pair finds backward links and the other finds forward links. Ask why B feels like an ending. The key is A then C. Can they turn an accident into a tradition of their own?'),['c1']);
+const spins=[
+ ['The midnight parade took 40 minutes to travel 50 metres.','They were supposed to be leading a fun run.','a chance to savour the atmosphere','time to enjoy every moment','at a snail’s pace','extremely slowly'],
+ ['The DJ played the same song eleven times in a row.','The crowd demanded an encore.','give the crowd what they want','respond to popular demand','wear a bit thin','become irritating through repetition'],
+ ['Only six people came to the town’s first silent disco.','Every single one of them stayed until sunrise.','an intimate gathering','a small, friendly event','a dismal turnout','disappointingly few people'],
+ ['A dog took the microphone and the mayor never made her speech.','The clip has been viewed a million times.','steal the show','win more attention than anyone else','descend into chaos','become completely disorganised'],
+ ['The fireworks lasted just nine seconds.','The display cost £900.','short and sweet','pleasingly brief','a bit of a damp squib','far less exciting than expected'],
+ ['The town replaced its fireworks with a recording of someone saying “Bang!”','The money saved paid for free buses home.','a stroke of genius','a brilliantly clever idea','cut corners','save money at the expense of quality']
+];
+const spinExample='<div class="kicker">Fact</div>'+q('The choir sang one note for a whole minute.')+lines([['In favour','“A minute on a single note! A remarkable feat of breath control.”'],['Against','“One note in sixty seconds? Hardly a dazzling display of musical range.”']])+'<p class="mint">Both speakers kept the fact. Which words made you hear it differently?</p>';
+const common=[['Praise','“Against all the odds, …”','despite very little chance of success'],['Praise','“It’s a credit to …”','someone deserves praise'],['Criticise','“It left a lot to be desired.”','it fell well below expectations'],['Criticise','“It was hardly …”','understate a criticism'],['Concede','“Granted, … but …”','admit a point before challenging it'],['Reframe','“If anything, that makes it even more …”','turn a new detail to your advantage']];
+function spinHelp(){modal('Language for the newsroom','<p>Adapt the phrases to fit your story. Change the tense if you need to.</p>'+lines(common.map(([a,b,c])=>[b,c]))+'<h3>More ways to put a spin on it</h3>'+lines(spins.flatMap(s=>[[s[2],s[3]],[s[4],s[5]]])))}
+let currentSpin=0;
+function spinRound(n){
+ currentSpin=n%spins.length;
+ const [fact,twist,plus,pm,minus,mm]=spins[currentSpin],a=currentSpin%2?'2':'1',b=a==='1'?'2':'1';
+ $('spin').innerHTML='<div class="row"><b>News desk</b><span class="push num">Story '+(currentSpin+1)+' of '+spins.length+'</span></div>'+q(fact)+
+ grid('<div class="angle"><div class="kicker">Pair '+a+' · Sell it</div><b>'+plus+'</b><p class="muted">'+pm+'</p></div>','<div class="angle"><div class="kicker">Pair '+b+' · Pan it</div><b>'+minus+'</b><p class="muted">'+mm+'</p></div>')+
+ '<div id="twist" hidden><b>Just in</b> '+twist+' <span class="mint">Partners, defend your side. “Granted, … but …”</span></div>'+
+ row('<button class="primary" id="revealTwist" onclick="revealTwist()">Reveal the twist</button>'+button('Next story · swap sides','spinRound(currentSpin+1)'));
+}
+function revealTwist(){$('twist').hidden=false;$('revealTwist').hidden=true;$('twist').scrollIntoView({block:'nearest'})}
+add('Triumph or fiasco?','Newsroom challenge',title('Triumph or fiasco?','Two stations, one story. Make it sound brilliant or disastrous without changing the facts. Try the phrases below.')+'<div class="broadcast" id="spin"></div><p class="pad">One speaker per pair reports. Reveal the twist. Partners defend their side. Vote for the best comeback.</p>'+row(button('See an example',"modal('Two ways to tell it',spinExample)")+button('Phrase bank','spinHelp()')),note(4,3,'Show the example first. Ask which words carry the judgement. Give both pairs 15 seconds to plan a sentence. Let each first speaker report before you reveal the extra fact. Their partners must make that fact work for their side. No invented evidence. Ask each pair to name a phrase they would borrow from their opponents.')+'<p>For the first twist, one defence might be “Granted, it was downhill, but why rush the best night of the year?” Play again with sides reversed and new opening speakers if time allows. There are six stories to choose from. On the short route, play one and take a quick vote on the cleverest comeback.</p>'+spinExample+'<h3>Useful language</h3>'+lines(common.map(([a,b,c])=>[b,c])));
+
+
+const exampleStory=[
+ ['The custom','Last year the last bus broke down. A baker handed out wooden spoons and everyone played the railings until midnight. Tonight the town of Little Wobble is holding its first Spoon Concerto.'],
+ ['The update','The mayor has mistaken the rehearsal for the real thing and gone home.'],
+ ['Confirmed','The mayor left after the rehearsal.'],
+ ['Rumour','She’s banned wooden spoons because she couldn’t stand the noise.'],
+ ['A listener’s text','“Pat here. I lent out 80 spoons. I’ve got three back and one of those is a fork.”']
+];
+const exampleVoices=[
+ ['1 · Set the scene','“You’re listening to Midnight FM, live from Little Wobble. Last year a bus broke down. Tonight, thanks to one local baker, 80 people are about to play the railings with wooden spoons.”'],
+ ['2 · Bring in the crowd','“Just listen to this.” <i>[Tap a pen on the desk.]</i> “They’ve only been practising for five minutes and it’s already wearing a bit thin. Is that why the mayor’s gone?”'],
+ ['3 · Correct the story','“Well, she has left, but she hasn’t banned spoons. She thought the rehearsal was the real thing. Pat from the bakery has a more pressing problem.”'],
+ ['4 · Read a text and sign off','“Pat writes, ‘I lent out 80 spoons. I’ve got three back and one of those is a fork.’ If you’ve got one, hang on to it. Ten seconds to go! Count with us…”']
+];
+function demoStory(k){modal('The Spoon Concerto',k===0?lines(exampleStory.slice(0,1)):k===1?lines(exampleStory.slice(0,4)):k===2?lines(exampleStory):'<p class="muted">A short example for four voices. Your show can take a different direction.</p>'+lines(exampleVoices))}
+const exampleBtn=(k,txt)=>button(txt,'demoStory('+k+')');
+
+const studio=slides.length;
+const parts=[['town','Our town','e.g. Little Wobble'],['custom','Name of the tradition','e.g. The Great Key Exchange'],['ritual','What happens at midnight?','What does everyone do, and why?'],['cause','How did it start?','An accident, an argument or a very good idea?']];
+const ingredients=[['A wooden spoon','A traffic cone','A single sock','A bicycle bell','A teapot','A suitcase full of receipts','A rubber duck','A very long scarf'],['outside the last bus of the night','in a deserted shopping centre','on the harbour wall','in a village square','at the local swimming pool','under the town clock','in the queue at a bakery','in a hotel lobby'],['to bring good luck to newcomers','to make sure nobody spends midnight alone','to settle a very old argument','to say thanks to the night shift','to leave an embarrassing memory behind','to give a forgotten object a second life','to help neighbours learn each other’s names','to welcome the first visitor of the year']];
+let picks=[0,3,1];
+function shufflePart(i){let a=ingredients[i];picks[i]=(picks[i]+1+Math.floor(Math.random()*(a.length-1)))%a.length;showIdeas()}
+function showIdeas(){$('ideas').innerHTML=ingredients.map((a,i)=>'<div class="item"><div><div class="label">'+['An object','A place','A reason'][i]+'</div><div class="serif">'+a[picks[i]]+'</div></div>'+button('Swap','shufflePart('+i+')','mini')+'</div>').join('')}
+add('Invent a tradition','The production meeting',title('What will your town do at midnight?','Now plan your own show. As a group of four, invent one town and one midnight custom. Use a phone-in idea, swap the prompts or start from scratch. Note your choices here or on paper.')+grid('<div id="ideas"></div>'+row(exampleBtn(0,'See an example')),parts.map(([k,a,h],i)=>textbox(k,a,h,i<2?1:2)).join('')),'<p><b>6 min / 4 min on the short route</b></p><p>Invite one idea from each person before choosing. One student can jot the decisions here or everyone can use paper. The optional Spoon Concerto example develops across the next three slides. Show it only if the class needs a model. A good story needs one clear action and a reason anyone might want to do it.</p>');
+const updates=['Two rival groups have announced different rules. Both claim to be the original organisers.','The town’s oldest resident says the whole thing happened fifty years ago and offers to prove it.','Hundreds of people have turned up one street away. They sound considerably happier.','The local football team has just joined in, still wearing its kit.','A visitor has taken the instructions literally. Everyone else is beginning to copy them.','The mayor has mistaken the rehearsal for the real thing and gone home.','The neighbouring town offers to buy the rights to the tradition.','A dog has gone home with the one object everybody needs.'];
+let order=[],story=-1,onAir=-1;
+function newUpdate(){if(!order.length)order=updates.map((_,i)=>i).filter(i=>i!==story&&i!==onAir);return order.splice(Math.floor(Math.random()*order.length),1)[0]}
+function flash(){story=newUpdate();$('bulletin').textContent=updates[story];$('updatebtn').textContent='Different update'}
+add('Breaking news','The plot twist',title('What could possibly go wrong?','It’s your custom’s first night. Draw an update and decide how it affects your event. Agree on one fact, then invent a rumour that twists it.')+'<div class="broadcast"><div class="kicker">News desk</div><div class="quote" id="bulletin">The first reports are coming in…</div><button id="updatebtn" class="primary" onclick="flash()">Draw an update</button></div>'+textbox('fact','What can we confirm?','We know for certain that…')+textbox('rumour','What’s the rumour?','Apparently…',1)+row(exampleBtn(1,'Example fact and rumour')),note(4,2,'Use the first workable update. Invite one person to make up the rumour, then ask another to correct it politely. If using paper, note both versions.'));
+const cues=[['Voice 1','Where are we and what is everyone waiting for?'],['Voice 2','What sounds will bring the scene to life for listeners?'],['Voice 3','What happened? Which detail is everyone getting wrong?'],['Voice 4','Which listener’s text will you read out? How will you start the countdown?']];
+add('Messages to the studio','Free writing',title('What are listeners saying?','Imagine you’re in the crowd. Write a text to Midnight FM about what just happened. Swap papers, read each other’s texts aloud and pick one or two for the show.')+q('“Pat here. I lent out 80 spoons. I’ve got three back and one of those is a fork.”')+row(exampleBtn(2,'Example from the Spoon Concerto'))+grid(textbox('text1','A message worth reading out','Write here or on paper.'),textbox('text2','Another message for the show','Any length, any tone.'))+fold('A nudge if you need one','<p>What has someone lost? Who deserves an apology? What does the local paper need to correct?</p>'),note(6,4,'Everyone writes at the same time. No word count or required expressions. Read all four and keep any favourites on the cue sheet. The two boxes are optional space for a shortlist. Avoid real names or contact details.'));
+add('The running order','Rehearsal',title('How will you tell the story?','Plan a two-minute broadcast. Give everyone a turn and decide who leads the countdown. Include a listener’s text and correct the rumour. Use the prompts in any order.')+'<div class="grid voices">'+cues.map(([k,v],i)=>textbox('cue'+i,k,v,3)).join('')+'</div>'+row(button('Open cue sheet','showBook()')+button('Save to device','saveShow()')+exampleBtn(3,'Example broadcast')+button('Phrase bank','spinHelp()'))+fold('Handing over','“Let’s go straight to…” / “Can you talk us through what happened?” / “I’m going to have to stop you there…” / “Back to you in the studio.”'),note(4,2,'Invite each pair to borrow a phrase from the newsroom challenge to describe the same incident from different angles. Students can share the questions in any order. Decide who starts, who cues the countdown and whether a late update would be fun. The cue sheet collects typed ideas on this device only.'));
+let liveStart=0,liveTick=null,cd=null,seconds=0;
+function live(){if(liveTick){halt();return}liveStart=Date.now()-seconds*1000;$('status').dataset.live='yes';$('status').textContent='On air';$('startlive').textContent='Pause';liveTick=setInterval(()=>{seconds=Math.floor((Date.now()-liveStart)/1000);$('elapsed').textContent=stamp(seconds)},250)}
+function halt(){$('status').dataset.live='no';clearInterval(liveTick);liveTick=null;$('status').textContent=seconds?'Paused':'Standby';$('startlive').textContent=seconds?'Resume':'Go on air'}
+function rewind(){cancelCD();halt();seconds=0;$('elapsed').textContent='0:00';onAir=-1;$('late').innerHTML='';halt()}
+function late(){onAir=newUpdate();$('late').textContent=updates[onAir]}
+function finish(){if(cd){cancelCD();return}let end=Date.now()+10000;$('countdown').textContent='10';$('launch').textContent='Cancel countdown';cd=setInterval(()=>{let n=Math.ceil((end-Date.now())/1000);if(n>0){$('countdown').textContent=n;return}cancelCD();halt();$('status').textContent='Off air';go(slides.length-1);},100)}
+function cancelCD(){clearInterval(cd);cd=null;$('countdown').textContent='';$('launch').textContent='Start the final 10 seconds'}
+add('On air','New Year’s Eve special',title('You’re live on Midnight FM','Press <b>Go on air</b>. Introduce the custom, report what happened and read a text. All four of you speak. Try <b>Late update</b> for a surprise, then start the countdown and count aloud together.')+'<div class="studio"><div class="air"><span id="status">Standby</span><strong id="elapsed">0:00</strong><span id="countdown"></span></div>'+row('<button class="primary" id="startlive" onclick="live()">Go on air</button>'+button('Late update','late()')+button('Cue sheet','showBook()')+button('Restart','rewind()'))+'<div class="gold" id="late" role="status"></div></div>'+row('<button id="launch" onclick="finish()">Start the final 10 seconds</button>')+'<p class="sm muted">This is a classroom performance. The timer is silent. Nothing is recorded.</p>',note(5,4,'Aim for a two-minute broadcast. Optionally interrupt once with a late update, then count down aloud. If the class would prefer a quieter version, read the messages as a news bulletin. Restart clears only the stopwatch and late update.'));
+add('Happy New Year!','After midnight','<div class="finale"><h2>Happy <i>New Year!</i></h2>'+q('It’s a year later. What has the town kept, and what has the council quietly banned?')+'<p>Suggest one ending each. Pick your favourite and turn it into tomorrow’s headline. Save the show to keep your notes.</p>'+textbox('head','Tomorrow’s front page','Town votes to make midnight an annual event…',1)+row(button('Save the show','saveShow()','primary')+button('View cue sheet','showBook()'))+'</div>',note(3,2,'The written download contains the typed notes and any news updates used. Each student contributes an ending. Let the class choose a headline or combine two. Finish with one expression someone used particularly well. Save before closing the file if you want to keep the written material.'));
+function sheet(){let a=parts.map(([id,n])=>[n,$(id).value]);a.push(['News update',updates[story]],['Confirmed',$('fact').value],['Rumour',$('rumour').value],['Message 1',$('text1').value],['Message 2',$('text2').value],...cues.map(([n,v],i)=>[n,$('cue'+i).value]),['Late update',updates[onAir]],['Headline',$('head').value]);return a.filter(([n,s])=>s?.trim())}
+function showBook(){let a=sheet();modal('Midnight FM cue sheet',(a.length?lines(a.map(([n,v])=>[n,esc(v)])):'<p>Use your paper notes or add ideas to the studio slides. Anything you type there will appear here.</p>')+row(button('Save to device','saveShow()')))}
+function saveShow(){let info=sheet();let s='MIDNIGHT FM\nNew Year’s Eve special\n\n'+(info.length?info.map(([n,v])=>n+'\n'+v).join('\n\n'):cues.map(([n,v])=>n+'\n'+v+'\n\n').join('\n'));let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type:'text/plain;charset=utf-8'}));a.download='Midnight_FM_cue_sheet.txt';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+function go(i){if(i<0||i>=slides.length)return;pauseTimer();if(liveTick)halt();if(cd)cancelCD();many('dialog[open]').forEach(x=>x.close());themeOpen(false);at=i;many('section').forEach((el,j)=>el.hidden=j!==at);many('#nav button').forEach((el,j)=>el.setAttribute('aria-current',j===i));$('back').disabled=!i;$('book').hidden=i<studio;$('chapter').textContent=!i?'New Year’s Eve':i<halfway?'New Year around Britain':'Live on Midnight FM';$('count').textContent=(i+1)+' / '+slides.length;$('track').style.width=((i+1)/slides.length*100)+'%';$('next').innerHTML=(i===slides.length-1?'Home':'Next')+icon('right');$('stage').scrollTop=0;$('stage').focus({preventScroll:true});document.body.dataset.slide=i===0?'cover':i===slides.length-1?'end':'inside';document.documentElement.style.setProperty('--pos',(7+86*i/(slides.length-1))+'%')}
+window.addEventListener('load',()=>{Object.keys(banks).forEach(id=>turn(id));showIdeas();phoneRound(-1);spinRound(0)})
+function themeOpen(on){$('themes').hidden=!on;$('theme').setAttribute('aria-expanded',on)}
+$('stage').innerHTML=slides.map((s,i)=>'<section hidden aria-label="'+esc(s.name)+'" class="'+(i?'':'cover')+'">'+(i?'<div class="eyebrow">'+s.topic+'</div>':'')+s.html+'</section>').join('');
+$('nav').innerHTML=slides.map((s,i)=>(i===1||i===halfway?'<div class="eyebrow">'+(i===1?'British traditions':'Live on Midnight FM')+'</div>':'')+'<button onclick="go('+i+')"><span class="num">'+(i+1)+'</span>'+s.name+'</button>').join('');
+$('menu').onclick=()=>{$('drawer').showModal();$('nav').querySelector('[aria-current=true]').scrollIntoView({block:'nearest'})};$('back').onclick=()=>go(at-1);$('next').onclick=()=>go((at+1)%slides.length);$('book').onclick=showBook;$('teach').onclick=()=>modal(slides[at].name,row(button('Open separate teacher guide','guide()'))+notesHTML(slides[at]));$('allnotes').onclick=()=>{$('drawer').close();guide()};$('theme').onclick=()=>themeOpen($('themes').hidden);
+many('[data-mode]').forEach(el=>el.onclick=()=>{document.documentElement.dataset.theme=el.dataset.mode;many('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',el===b));themeOpen(false)});
+document.addEventListener('click',e=>{if(!e.target.closest('#theme,#themes'))themeOpen(false)});
+many('[data-close]').forEach(x=>x.onclick=()=>x.closest('dialog').close());many('dialog').forEach(x=>x.addEventListener('click',e=>{if(e.target===x){let r=x.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)x.close()}}));
+function size(d){zoom=Math.max(.9,Math.min(1.6,Math.round((zoom+d)*10)/10));document.documentElement.style.setProperty('--s',zoom);$('less').disabled=zoom===.9;$('more').disabled=zoom===1.6;toast('Text '+Math.round(zoom*100)+'%')}
+$('more').onclick=()=>size(.1);$('less').onclick=()=>size(-.1);
+$('full').onclick=async()=>{try{let root=document.documentElement;if(document.fullscreenElement||document.webkitFullscreenElement)await(document.exitFullscreen||document.webkitExitFullscreen).call(document);else await(root.requestFullscreen||root.webkitRequestFullscreen).call(root)}catch{toast('Use your browser’s full-screen control on this device.')}};
+$('reset').onclick=()=>{if(confirm('Clear this session, including scripts and answers? Save your cue sheet first if you want to keep it.')){many('input,textarea').forEach(x=>x.value='');location.reload()}};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')themeOpen(false);if(e.metaKey||e.ctrlKey||e.altKey||e.target.matches('input,textarea,select,[contenteditable]')||document.querySelector('dialog[open]'))return;let n=({ArrowLeft:at-1,ArrowRight:at+1,Home:0,End:slides.length-1})[e.key];if(typeof n==='number'){e.preventDefault();go(n)}});
+
+go(0);
+</script><style>html{--bg:#0e1533;--bar:#080e25;--paper:#182448;--text:#fff8e9;--dim:#c7cfe5;--accent:#ffd188;--good:#71ebd5;--bad:#ffa998;--btn:#146762;--line:#374268;--edge:#dbb77180;--glow:#28397480;--shadow:#05092166;--deco:linear-gradient(90deg,transparent,var(--accent),transparent);--pos:7%;font-size:calc(var(--s)*clamp(16px,1.52vw,26px))}
+html[data-theme=pine]{--bg:#251035;--bar:#1c0c2a;--paper:#382049;--line:#5c3a69;--glow:#57306975;--accent:#ffd19b;--dim:#e5cfe9;--good:#8debd9;--text:#fef4ef;--btn:#913856}
+html[data-theme=paper]{--bg:#fbf4e3;--bar:#fffaf0;--paper:#fffdf6;--text:#171f40;--line:#d5c7ac;--glow:#fffff6;--accent:#80501a;--good:#04645b;--btn:#145b5a;--dim:#414a68;--shadow:#7a736422}
+body{background:radial-gradient(ellipse at 38% 38%,var(--glow),transparent 80%),var(--bg);isolation:isolate}
+main{position:relative;grid-row:2;grid-column:1;z-index:1}
+#frame{grid-area:2/1;min-width:0;pointer-events:none;position:relative;overflow:hidden;isolation:isolate}
+header,footer{border-color:var(--edge);padding-block:7px;box-shadow:0 2px 12px var(--shadow)}
+header .brand{font-family:Lora,serif;font-size:17px;font-weight:400}
+.tuner{flex:1;min-width:0;height:28px;position:relative;margin:0 2vw;border-block:1px solid var(--edge);background:repeating-linear-gradient(90deg,var(--accent) 0 1px,transparent 1px 42px) center top / 100% 14px no-repeat,repeating-linear-gradient(90deg,var(--edge) 0 1px,transparent 1px 7px) center top / 100% 7px no-repeat;mask-image:linear-gradient(to right,transparent,#000 6%,#000 94%,transparent)}
+.tuner div{height:100%;width:3px;background:var(--good);box-shadow:0 0 8px var(--good);position:absolute;left:var(--pos);transition:left .35s ease}
+.tuner div:after{content:"";position:absolute;left:-3px;bottom:0;border-bottom:6px solid var(--good);border-inline:4px solid transparent}
+button{border-radius:4px;font-weight:500;min-height:40px}
+button.primary,button.primary:hover:not(:disabled){background:var(--accent);border:1px solid var(--accent);color:var(--bar);font-weight:620;box-shadow:inset 0 0 0 2px var(--accent),inset 0 0 0 3px #4e320948;padding-inline:1.2em}
+button.primary:hover:not(:disabled){filter:brightness(1.12)}
+#next{display:flex;align-items:center;gap:6px}footer .track{height:3px;background:linear-gradient(90deg,var(--good),var(--accent))}#chapter{font-family:Lora,serif;font-style:italic;margin-left:.65em;font-size:17px}
+#drawer .row:first-child strong{font:1.6em Lora,serif}#drawer .eyebrow{padding-block:.5em;border-block:1px solid var(--edge)}
+section:not(.cover){width:min(86%,58rem);padding:1rem 0}main .eyebrow{display:flex;align-items:center;gap:.8em;color:var(--good);letter-spacing:.18em;margin-bottom:.6rem;font-weight:550;line-height:1.4}
+main .eyebrow:before{content:'✦';color:var(--accent);font:1.4em Georgia,serif}
+main .eyebrow:after{content:'';width:5.8em;height:3px;border-block:1px solid var(--edge)}
+h1,h2,.quote{letter-spacing:-.03em}h2{font-size:clamp(1.93rem,3.55vw,2.52rem)}h1{font-size:clamp(2.5rem,6.35vw,5rem);line-height:1.06}
+.lead{padding:3rem 3vw 3rem 7vw;position:relative}
+.lead h1 i{display:block;color:var(--accent);font-size:1.22em;letter-spacing:-.06em;line-height:1.13}
+.lead h1 i:after{content:"";display:inline-block;width:1.17em;height:.34em;vertical-align:middle;margin-left:.25em;background:linear-gradient(var(--accent),var(--accent)) 0 50%/100% 1px no-repeat,linear-gradient(var(--accent),var(--accent)) 0 18%/80% 1px no-repeat,linear-gradient(var(--accent),var(--accent)) 0 82%/80% 1px no-repeat}
+.lead p{max-width:21em;font-size:1.05rem}
+.lead .eyebrow{margin-bottom:1.25rem}
+.hero{background-position:center 47%;box-shadow:inset 3px 0 var(--accent),inset 8px 0 #07091f99}
+.intro{max-width:48em;margin-bottom:1rem}
+.quote{font-size:1.5rem;line-height:1.33;max-width:33em;margin:.75rem 0}
+.broadcast,.studio{background:var(--paper);border:1px solid var(--edge);padding:1rem 1.4rem;position:relative;box-shadow:inset 0 0 0 5px var(--paper),inset 0 0 0 6px var(--edge),0 8px 28px var(--shadow)}
+.broadcast .row:first-child{margin:0 0 .58rem}.broadcast .row b{font-weight:500;font-size:.95rem}.broadcast .num{color:var(--dim);font-size:.87rem}
+.versus{font:italic 1.16rem Lora,serif;color:var(--good)}
+.mint,.clock{color:var(--good)}.time{display:inline-flex;align-items:center;gap:.7em;margin-right:.65rem}.clock{font-variant-numeric:tabular-nums;font-size:1.1rem}
+.letter{font-size:1.06rem;line-height:1.6}.blank{width:9ch;border-bottom-color:var(--accent);text-align:center}
+.reading,.extracts{font-size:max(16px,.96rem)}
+.reading p+p,.extracts p+p{margin:0}.reading .rule,.extracts .rule{padding:.49rem 0}.reading b,.extracts b{display:inline-block;margin-right:.35em}
+.matches{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:1.55rem;margin-top:.58rem}
+.matches label{display:flex;align-items:center;justify-content:space-between;gap:.6em;border-top:1px solid var(--line);font-size:max(.9rem,16px);padding:.34em 0}
+.matches select{width:4em;flex:none;padding:.25em .42em}.matches+.row{margin:.65rem 0}
+.ok{border-color:var(--good)}.bad{border-color:var(--bad)}
+.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem;width:min(100%,150vh);margin:.1rem auto .3rem}
+button.photo{aspect-ratio:1;padding:0;display:block;position:relative;border:1px solid var(--edge);border-radius:2px;box-shadow:0 5px 15px var(--shadow);overflow:hidden}
+.shot{display:block;width:100%;max-width:none;aspect-ratio:1;background-size:303% 202%;border-radius:0}
+.s0,.s3{background-position-x:.25%}.s1,.s4{background-position-x:50%}.s2,.s5{background-position-x:99.75%}
+.s0,.s1,.s2{background-position-y:.5%}.s3,.s4,.s5{background-position-y:99.5%}
+.shot.large{width:min(100%,66vh);margin:auto}.idphoto{position:absolute;left:.55em;bottom:.55em;padding:.2em .52em;background:#0c1530ed;border:1px solid #efc880;color:#ffdd97;font:1.1rem Lora,serif}
+.photo:hover{outline:2px solid var(--accent)}
+section:has(.photos) .intro{margin-bottom:.55rem}section:has(.photos) .row{margin:.48rem 0}
+section:has(.photos) details{margin-top:.22em}
+#ideas .item{padding:1rem 0}.item .serif{font-size:1.18em}
+.field{display:block;font-size:max(.84rem,16px);color:var(--accent);font-weight:550;margin-top:.55rem}.field textarea{font-weight:400;color:var(--text);display:block;margin-top:.16rem;line-height:1.39;min-height:2.55em;padding:.47em .62em}
+.voices{gap:.65rem 1.4rem}.studio{margin-top:.4rem}.air{display:flex;align-items:center;gap:1.4rem;flex-wrap:wrap}
+#status,.kicker{text-transform:uppercase;letter-spacing:.16em;font-size:.88rem;color:var(--good);font-weight:650}
+#status:before{content:"";display:inline-block;width:.7em;height:.7em;background:currentColor;border-radius:50%;margin-right:.6em}
+#status[data-live=yes]{color:var(--bad)}
+#elapsed,#countdown{font:400 3.5rem/1.26 Lora,serif;font-variant-numeric:tabular-nums}
+#countdown{margin-left:auto;color:var(--good);font-style:italic}#late:not(:empty){border-top:1px solid var(--edge);padding-top:.6em}
+.finale{width:min(100%,43rem);align-self:center;text-align:center}.finale h2{font-size:clamp(2.8rem,6.2vw,4.7rem)}.finale i{color:var(--accent)}.finale .row{justify-content:center}.finale textarea{font-family:Lora,serif;font-size:1.13rem;text-align:center}
+section:has(.finale) .eyebrow{align-self:center}.finale label{margin-top:1.4rem}
+@media(min-width:1000px) and (min-aspect-ratio:17/10){
+section:not(.cover){padding:.55rem 0}main .eyebrow{margin-bottom:.35rem}h2{margin-bottom:.32rem}.intro{margin-bottom:.55rem}.row{margin:.57rem 0}
+.photos{width:min(100%,116vh)}.reading{font-size:max(16px,.91rem)}.reading .rule{padding:.32rem 0}section:has(.photos) .row{margin:.35rem 0}
+section:has(#listen0) p+p{margin-top:.3rem}
+}
+@media(max-width:850px){section:not(.cover){width:89%}.tuner{margin-inline:2vw}.lead{padding-left:6vw}.lead h1{font-size:2.43rem}.lead p{font-size:1rem}.grid{gap:1rem}.intro{max-width:100%}.photos{gap:.65rem}.matches{gap:0 .9rem}}
+@media(max-width:670px){section:not(.cover){width:89%;padding-block:1.2rem}main .eyebrow{max-width:80vw;letter-spacing:.12em}main .eyebrow:after{width:2.5em}h2{font-size:1.89rem}.lead{padding:1.45rem 6vw}.lead h1{font-size:10vw}.lead h1 i{display:inline;font-size:1em}.lead h1 i:after{display:none}.lead p{margin:1rem 0}.hero{background-position:50% 40%;box-shadow:inset 0 -3px var(--accent)}.lead .eyebrow{margin-bottom:.58rem}.matches{grid-template-columns:1fr}.broadcast,.studio{padding:1rem}.broadcast .row:first-child{gap:.38rem}.broadcast .row:first-child b{flex-basis:100%}.broadcast .push{margin:0 auto 0 0}.quote{font-size:1.32rem}.photos{gap:.35rem}.idphoto{font-size:15px;left:2px;bottom:2px}.time{margin:.18em .22rem .18em 0}.grid{gap:.45rem}.air{gap:.55rem}#elapsed,#countdown{font-size:2.25rem}#status{font-size:.77rem}#book{font-size:14px}footer button.primary{padding-inline:10px}#book svg{display:none}.item{flex-wrap:nowrap}.item>:first-child{flex-basis:auto}.mini{font-size:15px}.field textarea{line-height:1.45}}
+@media(max-width:365px){footer button{padding-inline:5px!important}.tuner{margin-inline:3px}header button{min-width:32px;padding-inline:4px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+section:has(#listen0) .grid p+p{margin-top:.25em}
+section:has(#listen0) .grid h3{margin:.2em 0}
+section:has(#listen0) .matches label{padding-block:.23em}
+section:has(#gapped0) .letter{line-height:1.43;font-size:1.01rem}
+section:has(#gapped0) .extracts{line-height:1.42}
+section:has(#listen0) details{margin-top:.2em}
+@media(min-width:1000px){section:has(#gapped0) .matches+.row{margin-bottom:0}}
+.shot.s4{background:url(assets/new-year-lessons/84091ffee9bdfb04.jpg) center center/cover no-repeat}
+#frame .dial{--r:min(9vw,15vh);position:absolute;height:var(--r);width:var(--r);top:0;right:0;color:var(--accent);opacity:.84;background:radial-gradient(circle at 100% 0,transparent 0 42%,currentColor 42.2% 42.7%,transparent 43% 46%,currentColor 46.3% 46.7%,transparent 47% 60%,currentColor 60.2% 60.7%,transparent 61%)}
+#frame .dial:before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 180deg at 100% 0,currentColor 0deg .7deg,transparent 1deg 7.5deg);mask-image:radial-gradient(circle at 100% 0, transparent 47%,black 47.4% 55%,transparent 55.3%)}
+.dial i{display:block;position:absolute;top:0;right:0;transform-origin:top right;transform:rotate(var(--a));width:100%;height:100%}
+.dial i:before{content:"";position:absolute;top:var(--d);right:0;background:currentColor;width:var(--n);height:var(--n);transform:translate(50%,-50%);clip-path:polygon(50% 0,60% 39%,100% 50%,60% 61%,50% 100%,40% 61%,0 50%,40% 39%)}
+.dial i:nth-child(3n){color:var(--good)}
+#frame .dial:last-child{inset:auto auto 0 0;transform:rotate(180deg);--r:min(6.6vw,11vh);opacity:.72}
+body[data-slide=cover] #frame .dial:first-child{right:auto;left:0;transform:scaleX(-1)}
+body[data-slide=cover] #frame .dial:last-child{left:auto;right:50%;transform:scaleY(-1)}
+body[data-slide=end] #frame .dial,body[data-slide=cover] #frame .dial{--r:min(13vw,20vh)}
+#phone .rule{padding:.45em 0}
+#phone .kicker{margin-bottom:.55em}
+#phone p+p,#spin p+p{margin-top:0}
+#phone .serif{font-size:1.13rem;margin:.16em 0 .7em}
+#phone .row:last-child,#spin .row:last-child{margin-bottom:0}
+.finishCall{border-top:1px solid var(--edge);padding-top:.5em}
+#spin .quote{margin:.4em 0 .56em;max-width:none;font-size:1.33rem}
+.angle{padding-left:.84em;border-left:2px solid var(--edge)}
+.angle .kicker{font-size:.77rem;letter-spacing:.11em}
+.angle b{display:block;font:1.08rem Lora,serif;margin:.17em 0}
+.angle .muted{font-size:max(16px,.92rem)}
+#twist{padding-top:.45em;border-top:1px solid var(--edge);margin-top:.62em}
+section:has(#spin)>.row{margin-bottom:0}
+@media(max-width:670px){#frame .dial{--r:15vw}#frame .dial:last-child{display:none}#frame .dial:first-child{opacity:.63}body[data-slide=cover] #frame .dial{display:none}#phone .serif{font-size:1.04rem}.angle+.angle{margin-top:.48em}}
+@media(min-width:1000px){
+section:has(#spin) .pad{margin-top:.58em}
+section:has(#spin) .intro,section:has(#listen0) .intro{max-width:100%}
+section:has(#spin)>.row,section:has(#spin) #spin .row:last-child{margin-top:.42em}
+section:has(#spin) .broadcast{padding-block:.85rem}
+section:has(#rumour)>.row{margin-bottom:0}
+section:has(#spin) #twist{font-size:max(.94rem,16px)}
+}
+</style></body></html>
